@@ -12,6 +12,8 @@
   * [[Block of buildings]]
   * [[Reference Spatial Unit (RSU)]]
 
+## Architecture
+
 ## [[References]]
 
 ## [[Policies]]
