@@ -3,11 +3,14 @@
 ## [[Introduction]]
 
 ## Tutorials
-### [[Quickstart]]
+* [[Quickstart]]
 
 ## Definitions
-### [[Data model]]
-### [[Indicators]]
+* [[Data model]]
+* Indicators
+  * [[Building]]
+  * [[Block of buildings]]
+  * [[Reference Spatial Unit (RSU)]]
 
 ## [[References]]
 
