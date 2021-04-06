@@ -3,8 +3,8 @@
 ## [[Introduction]]
 
 ## Tutorials
-* [[OSM Quickstart]]
-* [[BDTopo 2.2 Quickstart]]
+* [[OSM quickstart]]
+* [[BDTopo 2.2 quickstart]]
 
 ## Data
 * [[Input data]]
