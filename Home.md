@@ -2,10 +2,12 @@
 
 GeoClimate is an opensource geospatial toolbox to compute a set of determinant parameters that affect the urban climate and improve the description of the territories.
 
-* Based on vector GIS layers (OSM and french BD Topo database)
-* Algorithms to prepare, clean, homogenize the input data
-* Algorithms to compute morphological indicators
-* Algorithms to classify the urban tissues and build the Local Climate Zones
+GeoClimate inputs is based on vector GIS layers ([OpenStreetMap](https://www.openstreetmap.org) and french [BD Topo](https://ign.fr/) database).
+
+GeoClimate offers 
+* algorithms to prepare, clean, homogenize the input data
+* algorithms to compute morphological indicators
+* algorithms to classify the urban tissues and build the Local Climate Zones
 
 GeoClimate is developed in [Groovy](https://groovy-lang.org/) language.
 
@@ -20,8 +22,8 @@ GeoClimate is distributed under [LGPL 3](https://www.gnu.org/licenses/lgpl-3.0.e
 ### Fundings
 
 The Geoclimate library has been originally developed within the two following research projects:
-* URCLIM , part of ERA4CS, a project initiated by JPI Climate and co-funded by the European Union under grant agreement No 690462
-* PAENDORA , funded by ADEME
+* [URCLIM] (http://jpi-climate.eu/nl/25223460-URCLIM.html) , part of ERA4CS, a project initiated by JPI Climate and co-funded by the European Union under grant agreement No 690462
+* PAENDORA , funded by [ADEME](https://www.ademe.fr/)
 
 
 ```
