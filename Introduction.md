@@ -15,4 +15,4 @@ More than 100 urban indicators are yet available. At a first stage, those indica
 * to feed the TEB climate model developed by Météo France,
 * to classify the urban tissues and build the Local Climate Zones (LCZ).
 
-Even if Geoclimate has been developed for climate studies, the indicators can be used for other topics such as landscape ecology, land use, habitat conservation planning or any environmental or territory applications.
+Even if Geoclimate has been developed for climate studies, the indicators can be used individually for other topics such as landscape ecology, land use, habitat conservation planning or any environmental or territory applications.
