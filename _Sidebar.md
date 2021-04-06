@@ -6,7 +6,7 @@
 * [[Quickstart]]
 
 ## Definitions
-* [[Data model]]
+* [[Input data]]
 * Indicators
   * [[Building]]
   * [[Block of buildings]]
