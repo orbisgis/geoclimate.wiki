@@ -7,7 +7,7 @@
 
 ## Data
 * [[Input data]]
-* Output
+* Output data
   * [[Building]]
   * [[Block of buildings]]
   * [[Reference Spatial Unit (RSU)]]
