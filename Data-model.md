@@ -1,1 +1,6 @@
-Some words about the data model ... 
+The indicators in GeoClimate are calculated from vector GIS layers that represent the main topographic features. To guarantee the use of the algorithms and their outputs, the GIS layers must follow a set of specifications. These specifications are defined for each layer. 
+They include the name of the columns, the values used by the attributes, the dimension of the geometry... 
+
+Depending on the use of GeoClimate, the number of input GIS layers differs. 
+
+Note that a GIS layer is an abstraction of reality specified by a geographic data model (geometry + attributes). It represents a single geographic subject. It consists in a set of data staged in a tabular way (rows, columns).
