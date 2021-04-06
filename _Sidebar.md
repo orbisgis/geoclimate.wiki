@@ -12,7 +12,7 @@
   * [[Block of buildings]]
   * [[Reference Spatial Unit (RSU)]]
 
-## Method
+## Processing steps
 
 ## Coding implementation
 
