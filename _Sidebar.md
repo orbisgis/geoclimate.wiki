@@ -5,9 +5,9 @@
 ## Tutorials
 * [[Quickstart]]
 
-## Definitions
+## Data
 * [[Input data]]
-* Indicators
+* Output
   * [[Building]]
   * [[Block of buildings]]
   * [[Reference Spatial Unit (RSU)]]
