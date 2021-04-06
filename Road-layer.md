@@ -72,4 +72,3 @@ Lists of all possible values for the `crossing` column.
 | tunnel | Underground passage for roads, railways or similar           | [2](https://wiki.openstreetmap.org/wiki/Key:tunnel) |
 | *null* | Everything but a bridge or a tunnel                          |                                                     |
 
-[back to top](#Input-data-model)
