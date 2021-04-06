@@ -17,7 +17,7 @@ The building layer represents the footprint of the building as a set of Polygons
 |     zindex      | INTEGER |                                                          | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the objects above the ground surface. -4 to -1 value indicates that the object is underground. |
 
 
-### BUILDING type and used
+### type and main_use column values
 
 List of all possible values for the `type` and the `main_use` attributes, in the `BUILDING` layer. We consider that a same value can be used to qualify a `type` or a `main_use`.
 
