@@ -7,6 +7,7 @@
 
 ## Data
 * [[Input data]]
+  * [[Building layer]]
 * Output data
   * [[Building]]
   * [[Block of buildings]]
