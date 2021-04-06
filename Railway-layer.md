@@ -5,7 +5,7 @@ The Railway layer represents any kind of runways for wheeled equipment.
 |    Name     |    Type    |                       Constraints                        | Definition                                                   |
 | :---------: | :--------: | :------------------------------------------------------: | ------------------------------------------------------------ |
 |  the_geom   | LINESTRING |                    X Y dimensions                     | Geometry                                                     |
-| id_rail |  INTEGER   | ![](../resources/images/common/icons/pk.png) Primary Key | Unique Identifier                                            |
+| id_railway |  INTEGER   | Primary Key | Unique Identifier                                            |
 |  id_source  |  VARCHAR   |                        *not null*                        | Identifier of the feature from the input datasource          |
 |    type     |  VARCHAR   |                        *not null*                        | Type of rail                                                 |
 |   zindex    |  INTEGER   |                                                          | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the object is above the ground surface. -4 to -1 value indicates that the object is underground. |
