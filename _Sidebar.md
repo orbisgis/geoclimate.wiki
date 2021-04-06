@@ -8,6 +8,11 @@
 ## Data
 * [[Input data]]
   * [[Building layer]]
+  * [[Road layer]]
+  * [[Railway layer]]
+  * [[Vegetation layer]]
+  * [[Water layer]]
+  * [[Impervious layer]]
 * Output data
   * [[Building]]
   * [[Block of buildings]]
