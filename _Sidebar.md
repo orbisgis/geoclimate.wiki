@@ -17,6 +17,8 @@
   * [[Building]]
   * [[Block of buildings]]
   * [[Reference Spatial Unit (RSU)]]
+  * [[Local Climate Zones]]
+  * [[Urban typologies]]
 
 ## Processing steps
 
