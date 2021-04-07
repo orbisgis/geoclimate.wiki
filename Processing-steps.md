@@ -1,6 +1,6 @@
 To compute the whole indicators and classifications, GeoClimate chains a set of spatial analysis and statistical processes organized in 3 steps (Figure 1). It's important to note that all those processes can be run individually. 
 
-**1. Building new spatial units **
+**1. Building new spatial units**
 
 The first step of the GeoClimate chain concerns the construction of two new spatial units (block and RSU).
 
