@@ -3,6 +3,12 @@ This page shares some maps build from GeoClimate output.
 
 ## Local Climate Zones
 
+| <img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/lcz_angers.png" width=80%>  | <img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/reading_rsu_lcz.png" width=80%>  | 
+| :---:         | :---:      | 
+| Angers city - FR (EPSG 4326)    | Reading city - UK (EPSG 3857)     |
+  
+    
+
 
 ## Fractions at grid scale
 
