@@ -26,3 +26,12 @@ Local Climate zone fractions on a 10 x 10 km domain and 1 x 1 km square cell for
 <img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/lcz_fractions_angers_1_8.png" width=50% height=50%>
 
 <img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/lcz_fractions_angers_8_100.png" width=50% height=50%>
+
+
+## Urban typologies
+
+**Toulouse city - FR (EPSG 3857)** 
+
+|With building area indicator    | With building floor area indicator     | Legend   |
+| :---:         | :---:      |  :---:      | 
+| <img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/toulouse_urban_typo_area_rsu.png" width=80%>  | <img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/toulouse_urban_typo_floor_area_rsu.png " width=80%>  |  <img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/urban_typo_legend.png" width=80%>  | 
