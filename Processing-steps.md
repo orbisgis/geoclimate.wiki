@@ -11,9 +11,12 @@ The construction of RSUs is a major step in GeoClimate. This method consists in 
 
 **2. Compute spatial indicators**
 
+The spatial indicators are computed at three scales : building, block and RSU. Building and block indicators are computed separately. These are indicators that qualify the morphology of the geometry (e.g a form factor) and/or its location in a geographical space (e.g distance  to the nearest road, average distance to other buildings...). Building and block indicators are aggregated at the RSU scale (e.g number of neighbors per building, aspect ratio, mean building height). They are completed by indices such as vegetation, water, road fractions spatially joined from the input layers.
 
 
 **3. Apply classifications**
+
+Classifications use the spatial indicators to identify 
 
 
 ![GeoClimate main processing steps](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_processing_steps.png)
