@@ -24,6 +24,8 @@ They mixed spatial measures at the three scales (building, block and RSU) and st
 Figure 1. Main GeoClimate processing steps
 
 
+GeoClimate integrates a rasterization process that can be used in addition or without the previous chain. The rasterization process 
+
 
 ![GeoClimate grid processing](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_processing_steps_grid.png)
 
