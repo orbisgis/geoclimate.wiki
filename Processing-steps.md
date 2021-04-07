@@ -24,7 +24,7 @@ They mixed spatial measures at the three scales (building, block and RSU) and st
 Figure 1. Main GeoClimate processing steps
 
 
-GeoClimate integrates a rasterization process that can be used in addition or without the previous chain. The rasterization process creates a  grid based on bounding box of the zone layer. The grid is intersected with a set of input data given to a spatial aggregating function that computes for each input the fraction at square cell.
+GeoClimate integrates a rasterization process that can be used in addition or without the previous chain. The rasterization process creates a  grid based on bounding box of the zone layer (Figure 2). The grid is intersected with a set of input data given to a spatial aggregating function that computes for each input the fraction at square cell.
 
 
 ![GeoClimate grid processing](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_processing_steps_grid.png)
