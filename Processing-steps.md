@@ -17,7 +17,7 @@ The spatial indicators are computed at three scales : building, block and RSU. B
 **3. Apply classifications**
 
 Classifications use the spatial indicators to capture urban typologies as Local Climate Zones or the characteristics of urban fabric. 
-They mixed spatial measures and statistical models.
+They mixed spatial measures at the three scales (building, block and RSU) and statistical models to label the RSU geometries.
 
 
 ![GeoClimate main processing steps](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_processing_steps.png)
