@@ -26,7 +26,7 @@
 
 ## Coding implementation
 
-## Gallery
+## [[Gallery]]
 
 ## [[Download]]
 
