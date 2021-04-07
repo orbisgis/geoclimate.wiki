@@ -6,8 +6,12 @@ This page shares some maps build from GeoClimate output.
 | <img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/lcz_angers.png" width=80%>  | <img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/reading_rsu_lcz.png" width=80%>  | 
 | :---:         | :---:      | 
 | Angers city - FR (EPSG 4326)    | Reading city - UK (EPSG 3857)     |
+| <img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/lcz_utrecht.png" width=80%>     | <img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/lcz_washington.png" width=80%>      |
+| Utrecht city - NL (EPSG 3857)    | Washington D.C - USA (EPSG 3857)     |
   
-    
+Legend
+
+<img src="https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/lcz_legend_angers.png">     
 
 
 ## Fractions at grid scale
