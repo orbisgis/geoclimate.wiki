@@ -1,6 +1,6 @@
 # Welcome to the GeoClimate wiki documentation!
 
-GeoClimate is an opensource geospatial toolbox to compute a set of determinant parameters that affect the urban climate and improve the description of the territories.
+GeoClimate is an opensource geospatial toolbox to compute a set of climate related parameters describing a territory.
 
 GeoClimate inputs is based on vector GIS layers ([OpenStreetMap](https://www.openstreetmap.org) and french [BD Topo](https://ign.fr/) database).
 
