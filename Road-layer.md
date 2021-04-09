@@ -3,7 +3,7 @@ The road layer represents any kind of roadways.
 
 |    Name     |    Type    |                       Constraints                        | Definition                                                   |
 | :---------: | :--------: | :------------------------------------------------------: | ------------------------------------------------------------ |
-|  the_geom   | LINESTRING |                    X Y dimensions                    | Geometry                                                     |
+|  the_geom   | LINESTRING or MULTILINESTRING |                    X Y dimensions                    | Geometry                                                     |
 | id_road |  INTEGER   |  Primary Key | Unique Identifier                                            |
 |  id_source  |  VARCHAR   |                        *not null*                        | Identifier of the feature from the input datasource          |
 |    width    |   FLOAT    |                        *not null*                        | Width of the road *(expressed in meters)*                    |
