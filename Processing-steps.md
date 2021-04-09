@@ -20,7 +20,7 @@ Classifications use the spatial indicators to capture urban typologies as Local 
 They mixed spatial measures at the three scales (building, block and RSU) and statistical models to label the RSU geometries.
 
 
-![GeoClimate main processing steps](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_processing_steps.png)
+![GeoClimate main processing steps](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_main_processing_steps.png)
 Figure 1. Main GeoClimate processing steps
 
 
