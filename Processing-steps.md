@@ -2,7 +2,7 @@ To compute the whole indicators and classifications, GeoClimate uses the concept
 
 # Default TU scale calculation
 
-The Workflow is organized in 3 steps (Figure 1). Note that each step or each process within a step can be run individually (cf. [section Coding implementation](https://github.com/orbisgis/geoclimate/wiki/Coding-implementation)).
+The Workflow is organized in 3 steps (Figure 1). Note that each step or each process within a step can be run individually (cf. [section Coding implementation](https://github.com/orbisgis/geoclimate/wiki/Coding-implementation)). Note also that you can use the workflow even though you do not provide all input data. Partitioning and indicators calculations will be limited to the supplied data.
 
 **1. Building new spatial units**
 
