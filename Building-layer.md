@@ -11,10 +11,10 @@ The building layer represents the footprint of the building as a set of Polygons
 |     id_zone     | VARCHAR |                        *not null*                        | Studied zone identifier                                      |
 |   height_wall   |  FLOAT  |                        *not null; > 0*                        | The (corrected) height of the building in meters. Height of the building measured between the ground and the gutter (maximum altitude of the polyline describing the building). *(expressed in meters)* |
 |   height_roof   |  FLOAT  |                        *not null ; > 0 ; >= height_wall*                        | The maximum height of a building is the distance between the top edge of the building (including the roof, but excluding antennas, spires and other equipment mounted on the roof) and the lowest point at the bottom where the building meets the ground. *(expressed in meters)* |
-|     nb_lev      | INTEGER |                        *not null*                        | Number of levels (have to be greater than 0)                 |
-|      type       | VARCHAR |                        *in type list*                        | Value allowing to distinguish the type of building according to its architecture. These values are listed in the  [BUILDING_use_and_type](#BUILDING-use-and-type) section. |
+|     nb_lev      | INTEGER |                        *not null; > 0*                        | Number of levels (have to be greater than 0)                 |
+|      type       | VARCHAR |                        *not null ; in type list*                        | Value allowing to distinguish the type of building according to its architecture. These values are listed in the  [BUILDING_use_and_type](#BUILDING-use-and-type) section. |
 |    main_use     | VARCHAR |                                                          | Main use of the building. The use of a building corresponds to a de facto element, relating to what it is used for. These values are listed in the  [BUILDING_use_and_type](#BUILDING-use-and-type) section. |
-|     zindex      | INTEGER |                                                          | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the objects above the ground surface. -4 to -1 value indicates that the object is underground. |
+|     zindex      | INTEGER |             *not null*                                             | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the objects above the ground surface. -4 to -1 value indicates that the object is underground. |
 
 
 ### type and main_use column values
