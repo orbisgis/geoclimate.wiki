@@ -13,7 +13,7 @@ Geoclimate enables indicators production at 3 different scales:
 2. the block of buildings (aggregation of buildings that are in contact)
 3. the chosen Reference Spatial Unit (RSU)
 
-Note that scale 2 (resp. 3) indicators need scale 1 (resp 2) indicators to be computed.
+Note that scale 2 (resp. 3) indicators need scale 1 (resp. 2) indicators to be computed.
 
 Each indicator will be shortly described and its computation method roughly/simply defined.
 
