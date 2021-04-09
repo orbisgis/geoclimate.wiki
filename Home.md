@@ -1,20 +1,16 @@
 # Welcome to the GeoClimate wiki documentation!
 
-GeoClimate is an opensource geospatial toolbox to compute a set of climate related parameters describing a territory.
+GeoClimate is an opensource geospatial toolbox to compute a set of climate related parameters describing a territory (morphological indicators such as Sky View Factor, urban classifications such as Local Climate Zones, etc.).
 
-GeoClimate inputs is based on vector GIS layers ([OpenStreetMap](https://www.openstreetmap.org) and french [BD Topo](https://ign.fr/) database).
-
-GeoClimate offers 
-* algorithms to prepare, clean, homogenize the input data
-* algorithms to compute morphological indicators
-* algorithms to classify the urban tissues and build the Local Climate Zones
+GeoClimate uses vector-based inputs. Specific workflows have been developed to automatically use [OpenStreetMap](https://www.openstreetmap.org) and the French [BD Topo](https://ign.fr/) databases but the algorithms are data independent, thus allowing the user to connect any vector-based dataset.
 
 GeoClimate is developed in [Groovy](https://groovy-lang.org/) language.
 
+### Open-source philosophy
 
 It can be freely used either for research and education, as well as by experts in a professional use.
 
-GeoClimate is distributed under [LGPL 3](https://www.gnu.org/licenses/lgpl-3.0.en.html) license by the DECIDE GIS team of the Lab-STICC (CNRS).
+GeoClimate is distributed under [LGPL 3](https://www.gnu.org/licenses/lgpl-3.0.en.html) license by the DECIDE GIS team of the Lab-STICC (CNRS). You are welcome:
 * to contribute to GeoClimate please visit the code source repository : https://github.com/orbisgis/geoclimate
 * to contact members of the team, use the email info@orbisgis.org or let an issue : https://github.com/orbisgis/geoclimate/issues
 
