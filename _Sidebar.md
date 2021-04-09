@@ -14,7 +14,7 @@
   * [[Water layer]]
   * [[Impervious layer]]
 * [[Output data]]
-  * [[Building]]
+  * [[Building indicators]]
   * [[Block of buildings]]
   * [[Reference Spatial Unit (RSU)]]
   * [[Local Climate Zones]]
