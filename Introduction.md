@@ -1,18 +1,14 @@
-The climate modelling is based on the type, the use and the shape of the studied area. At the urban scale, the type of land surface (pervious, impervious), the shape and the distribution of the buildings and the streets as well as the building use are the determinant parameters affecting the urban climate. Thus it is necessary to described accurately the urban fabric in order to apply the right energy balance.
+**Urban climate** is affected by key factors such as the type of land surface (vegetation, water, building, impervious, etc.) or the size, the shape, the use and the distribution of the buildings. Thus it is necessary to describe accurately the urban fabric in order to better understand climate processes.
 
-Geoclimate is a Groovy library that implements algorithms to compute geospatial indicators (e.g. density of building, skyview factor, building compactness, road distance, …) based on vector GIS layers.
+Geoclimate computes geospatial indicators which can be currently used:
+* for modeling purpose: to create the input data needed by parametric urban climate models such as Town Energy Balance ([TEB](https://github.com/teb-model/teb)),
+* for planning purpose: to qualify urban tissues according to **climate-related classifications** such as the _urban typology_ presented in [Bocher et al. (2017)](https://hal.archives-ouvertes.fr/hal-01730717v2) or the Local Climate Zones (LCZ).
 
-Geoclimate performs indicator computation at three spatial units.
+Geoclimate performs indicator computation at three spatial unit scales, a spatial unit being a POLYGON or MULTIPOLYGON geometry:
 
-A spatial unit corresponds to a geometry area (POLYGON or/and MULTIPOLYGON). It qualifies the best representing spatial object to compile geographical properties and characteristics. The spatial units stands for a nested spatial relationship where the building is the lowest common feature denominator as described in Bocher et al, 2018.
+1. **building** scale, defined as a collection of features that represent 3D objects with walls and a roof,
+2. **block** scale, defined as a set of buildings touching each other (at least one point in common) or as an isolated building,
+3. Reference Spatial Unit (**RSU**) scale, being the elementary unit to characterize all the characteristics of a piece of land (not only related to buildings but also to vegetation, water, etc.). It can be defined in different ways:
+   * Topographical Unit (TU): it is a continuous and homogeneous way to divide the space using topographic constraints: road and railway center lines, vegetation, impervious and water areas, administrative boundaries.
 
-* the building, a collection of features that represent structures with a roof and walls, such as a house or factory,
-* the block : a set of buildings that touches (at least one point in common),
-* the Reference Spatial Unit, also called RSU, which is a continuous and homogeneous way to divide the space, using topographic constraint such as roads, railways, vegetation and water areas in addition to administrative boundaries.
-
-More than 100 urban indicators are yet available. At a first stage, those indicators have been selected:
-
-* to feed the TEB climate model developed by Météo France,
-* to classify the urban tissues and build the Local Climate Zones (LCZ).
-
-Even if Geoclimate has been developed for climate studies, the indicators can be used individually for other topics such as landscape ecology, land use, habitat conservation planning or any environmental or territory applications.
+Overall, more than **100 urban indicators** are currently calculated (e.g. compactness and road distance at building scale, volume at block scale, building fraction, mean sky view factor at RSU scale, …). Note that Geoclimate has first been developed for climate studies but many indicators could also be useful to analyze landscape ecology, land use, habitat conservation planning or any environmental or territory applications.
