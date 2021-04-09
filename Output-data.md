@@ -1,6 +1,6 @@
 GeoClimate output data consists both in a set of indicators and 2 classifications.
 
-## Indicators
+### Indicators
 
 GeoClimate indicators are used to:
 * measure morphological properties (e.g the form factor), 
@@ -17,7 +17,7 @@ Note that scale 2 (resp. 3) indicators need scale 1 (resp 2) indicators to be co
 
 Each indicator will be shortly described and its computation method roughly/simply defined.
 
-## Classifications
+### Classifications
 
 Two classifications are possible :
 1. The LCZ classification, at the RSU scale
