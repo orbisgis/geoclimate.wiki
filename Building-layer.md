@@ -14,7 +14,7 @@ The building layer represents the footprint of the building as a set of Polygons
 |     nb_lev      | INTEGER |                        *not null; > 0*                        | Number of levels (have to be greater than 0)                 |
 |      type       | VARCHAR |                        *not null ; in type list*                        | Value allowing to distinguish the type of building according to its architecture. These values are listed in the  [BUILDING_use_and_type](#BUILDING-use-and-type) section. |
 |    main_use     | VARCHAR |                   *in type list*                                         | Main use of the building. The use of a building corresponds to a de facto element, relating to what it is used for. These values are listed in the  [BUILDING_use_and_type](#BUILDING-use-and-type) section. |
-|     zindex      | INTEGER |             *not null ; -4 > < 4*                                             | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the objects above the ground surface. -4 to -1 value indicates that the object is underground. |
+|     zindex      | INTEGER |             *not null ; >-4 ; 4<*                                             | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the objects above the ground surface. -4 to -1 value indicates that the object is underground. |
 
 
 ### type and main_use column values
