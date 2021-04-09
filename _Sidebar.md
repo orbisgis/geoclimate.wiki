@@ -20,8 +20,6 @@
   * [[Local Climate Zones]]
   * [[Urban typologies]]
 
-## Coding implementation
-
 ## Tutorials
 * [[OSM quickstart]]
 * [[BDTopo 2.2 quickstart]]
@@ -29,6 +27,8 @@
 ## [[Gallery]]
 
 ## [[Download]]
+
+## Coding implementation
 
 ## [[References]]
 
