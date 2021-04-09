@@ -1,15 +1,15 @@
-The Railway layer represents any kind of runways for wheeled equipment. 
+The Railway layer represents any kind of runways for wheeled equipment. Geometries must be LINESTRING or MULTILINESTRING.
 
 
 
 |    Name     |    Type    |                       Constraints                        | Definition                                                   |
 | :---------: | :--------: | :------------------------------------------------------: | ------------------------------------------------------------ |
-|  the_geom   | LINESTRING |                    X Y dimensions                     | Geometry                                                     |
+|  the_geom   | LINESTRING or MULTILINESTRING |                    X Y dimensions                     | Geometry                                                     |
 | id_railway |  INTEGER   | Primary Key | Unique Identifier                                            |
 |  id_source  |  VARCHAR   |                        *not null*                        | Identifier of the feature from the input datasource          |
-|    type     |  VARCHAR   |                        *not null*                        | Type of rail                                                 |
-|   zindex    |  INTEGER   |                                                          | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the object is above the ground surface. -4 to -1 value indicates that the object is underground. |
-|  crossing   |  VARCHAR   |                                                          | Indicates whether the rail section is located on a `bridge`, in a `tunnel` or neither (value=`crossing`). |
+|    type     |  VARCHAR   |                        *not null*; *in type list*                        | Type of rail                                                 |
+|   zindex    |  INTEGER   |             *not null*; *>= -4*; *<= 4*                                             | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the object is above the ground surface. -4 to -1 value indicates that the object is underground. |
+|  crossing   |  VARCHAR   |                         `bridge` or `null`                | Indicates whether the rail is located on a `bridge` or not (`null`). A [bridge](https://wiki.openstreetmap.org/wiki/Key:bridge) is defined as an artificial construction that spans features such as roads, railways,  waterways or valleys and carries a road, railway or other feature |
 
 
 ### type column values
@@ -25,16 +25,4 @@ List of all possible values for the `type` values.
 | funicular     | Cable railway in which a cable attached to a pair of tram-like vehicles on rails moves them up and down a steep slope, the ascending and descending vehicles counterbalancing each other. | [5](https://wiki.openstreetmap.org/wiki/Tag:railway=funicular) |
 | subway        | Rails used for city public transport that are always completely separated from other traffic, often underground | [6](https://wiki.openstreetmap.org/wiki/Tag:railway=subway)  |
 | tram          | Railway track which is mainly or exclusively used for trams, or where tram tracks are laid within a normal road open to all traffic, often called street running. |  [7](https://wiki.openstreetmap.org/wiki/Tag:railway=tram)   |
-
-
-
-### crossing column values
-
-List of all possible values for the `crossing` values.
-
-|  Term  | Definition                                                   |                       Source                        |
-| :----: | ------------------------------------------------------------ | :-------------------------------------------------: |
-| bridge | Artificial construction that spans features such as roads, railways,  waterways or valleys and carries a road, railway or other feature | [1](https://wiki.openstreetmap.org/wiki/Key:bridge) |
-| tunnel | Underground passage for roads, railways or similar           | [2](https://wiki.openstreetmap.org/wiki/Key:tunnel) |
-| *null* | Everything but a bridge or a tunnel                          |                                                     |
 
