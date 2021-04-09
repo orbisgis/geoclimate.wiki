@@ -1,30 +1,32 @@
-To compute the whole indicators and classifications, GeoClimate chains a set of spatial analysis and statistical processes organized in 3 steps (Figure 1). It's important to note that all those processes can be run individually. 
+To compute the whole indicators and classifications, GeoClimate uses the concept of Workflow to chain a set of spatial analysis and statistical processes. By default, the indicators are calculated at the TU scale (cf. subsection Default TU scale calculation) but optionally the user may aggregate indicators spatially at the scale of a grid of rectangular meshes (cf. subsection Spatial aggregation using a regular grid).
+
+# Default TU scale calculation
+
+The Workflow is organized in 3 steps (Figure 1). Note that each step or each process within a step can be run individually (cf. [section Coding implementation](https://github.com/orbisgis/geoclimate/wiki/Coding-implementation)).
 
 **1. Building new spatial units**
 
 The first step of the GeoClimate chain concerns the construction of two new spatial units (block and RSU).
-
-* a block defined as an aggregation of buildings that are in contact,
-* a RSU (Reference Spatial Unit) is a continuous and homogeneous way to divide the space using topographic constraints sent as input data : road, railway, vegetation, water. 
-The construction of RSUs is a major step in GeoClimate. This method consists in building a planar graph with all input geometries. The planar graph is then traversed to create new polygons. RSU are calculated in 2D and represent a partition of the ground therefore tunnels, bridges are not included. In addition, due to their climate functions, only water and vegetation geometries that have an area greater than a threshold are retained to construct RSUs. The default thresholds are 10 000 m2 for vegetation and 2 500 m2 for water.
-
+* a block is defined as an aggregation of buildings that are in contact,
+* a RSU (Reference Spatial Unit), being the elementary unit to characterize all the characteristics of a piece of land (not only related to buildings but also to vegetation, water, etc.). In the default case described here, Topographical Units (TU) are used and they are defined as a continuous and homogeneous way to divide the space using topographic constraints based on road and railway center lines, vegetation, impervious and water surface boundaries, administrative boundaries. The construction of the TU is a key process in GeoClimate. First, a planar graph is built using all input geometries. The planar graph is then traversed to generate new polygons. Only 2D is considered for partitioning, therefore underground elements (such as tunnels), or overground (such as bridges) are excluded from the input. Water and vegetation surfaces are also excluded from the input data when they are smaller than a certain threshold, set by default to 2'500 m² for water and 10'000 m² for vegetation.
 
 **2. Compute spatial indicators**
 
-The spatial indicators are computed at three scales : building, block and RSU. Building and block indicators are computed separately. These are indicators that qualify the morphology of the geometry (e.g a form factor) and/or its location in a geographical space (e.g distance  to the nearest road, average distance to other buildings...). Building and block indicators are aggregated at the RSU scale (e.g number of neighbors per building, aspect ratio, mean building height). They are completed by indices such as vegetation, water, road fractions spatially joined from the input layers.
-
+The spatial indicators are computed at three scales : building, block and RSU. Buildings are characterized by their location in a geographical space (e.g distance  to the nearest road, average distance to other buildings, number of building neighbor...), building and blocks are characterized by morphological indicators (e.g. a form factor), RSU are characterized by fraction of land type (e.g. vegetation, water, impervious fractions...) and specific climate-oriented indicators (e.g. aspect ratio, mean sky view factor...). Some of the building indicators are also aggregated at block scale (e.g. mean block height) and some of the building and block indicators are aggregated at RSU scale (e.g. mean number of neighbors per building, mean building height...). At the end, more than 100 indicators are calculated.
 
 **3. Apply classifications**
 
-Classifications use the spatial indicators to capture urban typologies as Local Climate Zones or the characteristics of urban fabric. 
-They mixed spatial measures at the three scales (building, block and RSU) and statistical models to label the RSU geometries.
-
+Classifications use the spatial indicators at the three scales and specific statistical model / algorithms to set:
+* the typology of a building based on an architectural approach (Urban Typology by Random Forest - UTRF) such as defined in [Bocher et al. (2017)](https://hal.archives-ouvertes.fr/hal-01730717v2) which is then aggregated at RSU scale
+* the typology of a RSU based on the Local Climate Zones definition ([Stewart et Oke, 2012](https://journals.ametsoc.org/view/journals/bams/93/12/bams-d-11-00019.1.xml?tab_body=pdf))
 
 ![GeoClimate main processing steps](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_main_processing_steps.png)
+
 Figure 1. Main GeoClimate processing steps
 
+# Spatial aggregation using a regular grid
 
-GeoClimate integrates a rasterization process that can be used in addition or without the previous chain. The rasterization process creates a  grid based on bounding box of the zone layer (Figure 2). The grid is intersected with a set of input data given to a spatial aggregating function that computes for each input the fraction at square cell.
+GeoClimate integrates a "rasterization" of the indicators and of the classifications which can be done directly from the input data sources (if the LCZ classification is not needed) or after applications of the chain defined above (if the LCZ classification is needed). The rasterization process creates a grid based on the bounding box of the zone layer. The grid is intersected with a set of input data given to a spatial aggregating function that computes the square cell fraction of each input data and the building height which is a footprint area weighted mean height (Figure 2).
 
 
 ![GeoClimate grid processing](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_processing_grid.png)
