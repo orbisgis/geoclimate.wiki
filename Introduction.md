@@ -1,4 +1,4 @@
-**Local climate** is affected by key factors such as the type of land surface (vegetation, water, building, impervious, etc.) or the size, the shape, the use and the distribution of the buildings. Thus it is necessary to describe accurately the urban fabric in order to better understand climate processes.
+**Local climate** is affected by key factors such as the type of land surface (vegetation, water, building, impervious, etc.) or the size, the shape, the use and the distribution of the buildings. Thus it is necessary to describe accurately the land fabric in order to better understand climate processes.
 
 Geoclimate computes geospatial indicators which can be currently used:
 * for modeling purpose: to create the input data needed by parametric urban climate models such as Town Energy Balance ([TEB](https://github.com/teb-model/teb)),
