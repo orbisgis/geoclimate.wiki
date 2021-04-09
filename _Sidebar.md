@@ -17,8 +17,8 @@
   * [[Building indicators]]
   * [[Block indicators]]
   * [[RSU indicators]]
-  * [[Local Climate Zones]]
-  * [[Urban typologies]]
+  * [[LCZ classification]]
+  * [[UTRF classification]]
 
 ## [[Tutorials]]
 * [[Create LCZ with OSM]]
