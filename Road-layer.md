@@ -11,7 +11,7 @@ The road layer represents any kind of roadways.
 |   surface   |  VARCHAR   |      in [surface list](#surface)           | The surface value is used to provide additional information about the physical surface of roads/footpaths and some other features, particularly regarding material composition and/or structure. |
 |  sidewalk   |  VARCHAR   |      *not null*; in (`one`, `two`, `no`)   | Specify if the road has one, two or no sidewalk(s). Default value should be `no`. |
 |   zindex    |  VARCHAR   |      *not null* ; &ge; -4 ; &le; 4         | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the object is above the ground surface. -4 to -1 value indicates that the object is underground. |
-|  crossing   |  VARCHAR   |                                            | Indicates whether the road is located on a `bridge` or not (`null`). A [bridge](https://wiki.openstreetmap.org/wiki/Key:bridge) is defined as an artificial construction that spans features such as roads, railways,  waterways or valleys and carries a road, railway or other feature |
+|  crossing   |  VARCHAR   |                         `bridge` or `null`                | Indicates whether the road is located on a `bridge` or not (`null`). A [bridge](https://wiki.openstreetmap.org/wiki/Key:bridge) is defined as an artificial construction that spans features such as roads, railways,  waterways or valleys and carries a road, railway or other feature |
 
 
 ### List of type column values<a name="type"></a>
