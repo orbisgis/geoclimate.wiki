@@ -21,8 +21,8 @@
   * [[Urban typologies]]
 
 ## [[Tutorials]]
-* [[OSM quickstart]]
-* [[BDTopo 2.2 quickstart]]
+* [[Create LCZ with OSM]]
+* [[Create LCZ with BDTopo 2.2]]
 
 ## [[Gallery]]
 
