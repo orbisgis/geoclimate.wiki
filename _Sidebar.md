@@ -20,7 +20,7 @@
   * [[Local Climate Zones]]
   * [[Urban typologies]]
 
-## Tutorials
+## [[Tutorials]]
 * [[OSM quickstart]]
 * [[BDTopo 2.2 quickstart]]
 
