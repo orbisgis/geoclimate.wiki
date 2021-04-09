@@ -1,4 +1,4 @@
-GeoClimate output data consists both in a set of indicators and 2 classifications.
+GeoClimate output data consists both in a set of indicators and classifications.
 
 ### Indicators
 
