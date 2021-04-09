@@ -13,7 +13,7 @@
   * [[Vegetation layer]]
   * [[Water layer]]
   * [[Impervious layer]]
-* Output data
+* [[Output data]]
   * [[Building]]
   * [[Block of buildings]]
   * [[Reference Spatial Unit (RSU)]]
