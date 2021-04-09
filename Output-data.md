@@ -6,7 +6,7 @@ GeoClimate indicators are used to:
 * measure morphological properties (e.g the form factor), 
 * describe spatial organizations (e.g. distance measurements, patch metrics, shape index, spatial density, etc). 
 
-They are used to quantify the shape and pattern of urban and landscape structures.
+They quantify the shape and pattern of urban and landscape structures.
 
 Geoclimate enables indicators production at 3 different scales:
 1. the building scale
