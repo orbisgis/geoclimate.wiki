@@ -1,1 +1,0 @@
-This tutorial presents how to create Local Climate Zones with Open Street Maps.
