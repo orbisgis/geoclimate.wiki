@@ -15,8 +15,8 @@
   * [[Impervious layer]]
 * [[Output data]]
   * [[Building indicators]]
-  * [[Block of buildings]]
-  * [[Reference Spatial Unit (RSU)]]
+  * [[Block indicators]]
+  * [[RSU indicators]]
   * [[Local Climate Zones]]
   * [[Urban typologies]]
 
