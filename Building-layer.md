@@ -33,7 +33,7 @@ List of all possible values for the `type` and the `main_use` attributes, in the
 | monument                        | A memorial object, which is especially large, built to remember, show respect to a person or group of people or to commemorate an event. | [8](https://wiki.openstreetmap.org/wiki/Tag:historic=monument) |
 | ruins                           | House that is an abandoned (but still a building)            | [9](https://wiki.openstreetmap.org/wiki/Tag:building=ruins)  |
 | castle                          | Various kinds of structures, most of which were originally built as fortified residences of a lord or noble | [10](https://wiki.openstreetmap.org/wiki/Tag:historic=castle) |
-| agricultural                    | A building, machinery, facilities, related to agricultural production. |                              11                              |
+| agricultural                    | A building, machinery, facilities, related to agricultural production. |                              [11](https://www.eionet.europa.eu/gemet/en/concept/232)                              |
 | farm                            | A farmhouse is the main building of a farm                   | [12](https://wiki.openstreetmap.org/wiki/Tag:building=farm)  |
 | farm_auxiliary                  | A building on a farm that is not a dwelling                  | [13](https://wiki.openstreetmap.org/wiki/Tag:building=farm_auxiliary) |
 | barn                            | An agricultural building used for storage and as a covered workplace | [14](https://wiki.openstreetmap.org/wiki/Tag:building=barn)  |
