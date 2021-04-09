@@ -2,9 +2,7 @@
 
 ## [[Introduction]]
 
-## Tutorials
-* [[OSM quickstart]]
-* [[BDTopo 2.2 quickstart]]
+## [[Processing steps]]
 
 ## Data
 * [[Input data]]
@@ -22,9 +20,11 @@
   * [[Local Climate Zones]]
   * [[Urban typologies]]
 
-## [[Processing steps]]
-
 ## Coding implementation
+
+## Tutorials
+* [[OSM quickstart]]
+* [[BDTopo 2.2 quickstart]]
 
 ## [[Gallery]]
 
