@@ -19,6 +19,6 @@ Each indicator will be shortly described and its computation method roughly/simp
 
 ### Classifications
 
-Two classifications are possible :
+Two classifications are available:
 1. The LCZ classification, at the RSU scale
 2. The Urban Typology, at the building scale
