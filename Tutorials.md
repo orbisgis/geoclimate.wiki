@@ -1,5 +1,7 @@
 Specific workflows have been developed to automatically use OpenStreetMap and the French BD Topo 2.2 version databases.
 
+Two options are available : Command Line Interface (beginner user) and Groovy (intermediate and advanced user)
+
 Several tutorials are available. Please select a tutorial in the table below.
 
 |   Actions   |  Open Street Maps   |   BD Topo 2.2 version | 
