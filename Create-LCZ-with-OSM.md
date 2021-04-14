@@ -46,4 +46,5 @@ In order to perform your first calculations with the configuration file above, u
 
 # Groovy
 
-Under construction
+First, you need to install [Groovy](https://groovy-lang.org/).
+
