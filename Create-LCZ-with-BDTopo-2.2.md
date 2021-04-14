@@ -1,0 +1,35 @@
+This tutorial presents how to create Local Climate Zones with BD Topo 2.2 version.
+
+Two tools are available : Command Line Interface (beginner user) and Groovy (intermediate and advanced user)
+
+# Command Line Interface
+
+You will run the archive Geoclimate.jar in a Command Line Interface.
+
+First, make sure Java is installed in your computer.
+
+You need to download Geoclimate.jar, using this [link](jenkins.orbisgis.org/job/geoclimate-with-dependencies/lastSuccessfulBuild/artifact/geoclimate/target/geoclimate-1.0.0-SNAPSHOT-jar-with-dependencies.jar).
+
+Create a folder in your documents (for instance Documents/Geoclimate) and place Geoclimate.jar in this folder.
+
+In order to run Geoclimate, you need to write a configuration file. This file specifies inputs, methods and outputs of Geoclimate.
+
+An example of configuration file is presented below : 
+
+'Under construction'
+
+You can copy this example in a notebook and name it "my_first_config_file.json" . Place this configuration file in the same folder than Geoclimate.jar .
+
+Open a Command Line Interface and use 
+
+`java -jar Geoclimate.jar -h`
+
+This command presents you the main options of Geoclimate.
+
+In order to perform your first calculations with the configuration file above, use
+
+`java -jar Geoclimate.jar -f my_first_config_file.json`
+
+# Groovy
+
+Under construction
