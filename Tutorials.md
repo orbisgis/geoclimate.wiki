@@ -6,5 +6,5 @@ Several tutorials are available. Please select a tutorial in the table below.
 
 |   Actions   |  Open Street Maps   |   BD Topo 2.2 version | 
 | :---------: | :-----------------: | :-------------------: | 
-| Calculate urban indicators | [CLI](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-OSM#command-line-interface) / [Groovy](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-OSM#groovy) | CLI / Groovy  | 
-| Calculate local climate zone  | CLI / Groovy |    CLI / Groovy     | 
+| Calculate urban indicators | CLI / Groovy | CLI / Groovy  | 
+| Calculate local climate zone  | [CLI](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-OSM#command-line-interface) / [Groovy](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-OSM#groovy) |    CLI / Groovy     | 
