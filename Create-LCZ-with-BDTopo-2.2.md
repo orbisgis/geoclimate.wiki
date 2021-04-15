@@ -4,6 +4,8 @@ Two tools are available : Command Line Interface (beginner user) and Groovy (int
 
 # Command Line Interface
 
+## Get Geoclimate.jar on your computer
+
 You will run the archive Geoclimate.jar in a Command Line Interface.
 
 First, make sure Java is installed in your computer.
@@ -11,6 +13,8 @@ First, make sure Java is installed in your computer.
 You need to download Geoclimate.jar [here](https://github.com/orbisgis/geoclimate/wiki/Download#geoclimate-for-command-line-interface).
 
 Create a folder in your documents (for instance Documents/Geoclimate) and place Geoclimate.jar in this folder.
+
+## Create and understand a configuration file
 
 In order to run Geoclimate, you need to write a configuration file. This file specifies inputs, methods and outputs of Geoclimate.
 
@@ -58,6 +62,8 @@ An example of configuration file is presented below :
 ```
 
 You can copy this example in a notebook and name it "my_first_config_file.json" . Place this configuration file in the same folder than Geoclimate.jar .
+
+## Run Geoclimate
 
 Open a Command Line Interface and use 
 
