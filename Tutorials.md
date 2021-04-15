@@ -6,4 +6,4 @@ Several tutorials are available. Please select a tutorial in the table below.
 
 |   Actions   |  Open Street Maps   |   BD Topo 2.2 version | 
 | :---------: | :-----------------: | :-------------------: | 
-| Calculate Local Climate Zone, TEB inputs and UTRF (default case) (quickstart)  | [CLI](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-OSM#command-line-interface) / [Groovy](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-OSM#groovy) |    [CLI](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-BDTopo-2.2#command-line-interface) / [Groovy](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-BDTopo-2.2#groovy)     | 
+| Calculate Local Climate Zone, TEB inputs and UTRF (default case)  | [CLI](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-OSM#command-line-interface) / [Groovy](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-OSM#groovy) |    [CLI](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-BDTopo-2.2#command-line-interface) / [Groovy](https://github.com/orbisgis/geoclimate/wiki/Create-LCZ-with-BDTopo-2.2#groovy)     | 
