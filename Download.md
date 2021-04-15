@@ -1,6 +1,6 @@
 GeoClimate library uses a set of dependencies to run its algorithms. 
 
-# Download Geoclimate for Command Line Interface (CLI) method 
+# Geoclimate for Command Line Interface (CLI) 
 
 A GeoClimate package is compiled and publish after every change on the code source on our Jenkins build. 
 
