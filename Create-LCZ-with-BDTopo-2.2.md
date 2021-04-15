@@ -12,7 +12,13 @@ First, make sure Java is installed in your computer.
 
 You need to download Geoclimate.jar [here](https://github.com/orbisgis/geoclimate/wiki/Download#geoclimate-for-command-line-interface).
 
-Create a folder in your documents (for instance Documents/Geoclimate) and place Geoclimate.jar in this folder.
+Create a folder in your documents (for instance /home/username/Documents/Geoclimate) and place Geoclimate.jar in this folder.
+
+## Get data from BD Topo 2.2 on your computer
+
+Collect all your BD Topo 2.2 data in one single folder. The required folder are listed [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo_v2/src/test/resources/org/orbisgis/orbisprocess/geoclimate/bdtopo_v2/sample_12174).
+
+Create a subfolder (for instance /home/username/Documents/Geoclimate/BD_TOPO_2.2) and place your BD Topo 2.2 data in this folder.
 
 ## Create and understand a configuration file
 
