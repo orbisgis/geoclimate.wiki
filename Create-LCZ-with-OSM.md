@@ -64,11 +64,9 @@ Go to the folder where Geoclimate.jar is located using this command line :
 
 `cd /home/username/Documents/Geoclimate`
 
-Then, you can run Geoclimate using this command line :
+Then, you can run this command line which presents you the main options of Geoclimate :
 
 `java -jar Geoclimate.jar -h`
-
-This command presents you the main options of Geoclimate.
 
 In order to perform your first calculations with the configuration file above, use
 
