@@ -17,15 +17,15 @@ The table `block_indicators` contains the block identifier (id_block), the ident
 
 
 
-### `BUILDING_DIRECTION_INEQUALITY`
+### `BUILDING_DIRECTION_EQUALITY`
 
-**Description**: Indicates how unequal is the RSU building direction distribution (having `nb_direction` directions of analysis).
+**Description**: Indicates how equal is the block building direction distribution (having `nb_direction` directions of analysis).
 
-**Method**: From the building direction distribution created in the `MAIN_BUILDING_DIRECTION` indicator calculation, an indicator of inequality of the distribution is calculated:
+**Method**: From the building direction distribution created in the `MAIN_BUILDING_DIRECTION` indicator calculation, an indicator of equality of the distribution is calculated:
 
 → `Sum(Min(1/nb_direction, length_dir_i/length_all_dir))`
 
-**Range of values**: [`nb_direction`, `1`] - the lower the value the most unequal is the distribution
+**Range of values**: [`nb_direction`, `1`] - the higher the value the most equal is the distribution
 
 
 
