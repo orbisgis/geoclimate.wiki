@@ -1,4 +1,4 @@
-Below is the list of indicators for the block of buildings.
+The table block indicators contains the block id (id_block), the id of the RSU it belongs to (id_rsu) and a certain number of indicators described below.
 
 
 ### `AREA`
@@ -9,39 +9,15 @@ Below is the list of indicators for the block of buildings.
 
 
 
-### `FLOOR_AREA`
+### `AVG_HEIGHT_ROOF_AREA_WEIGHTED`
 
-**Description**: Total floor area within the block.
+**Description**: Mean building’s roof height within a block (the building height being weighted by the building areas).
 
-**Method**: `Sum(building floor area) `
-
-
-
-### `VOLUME`
-
-**Description**: Volume of buildings composing a block.
-
-**Method**: `Sum(building volume)`
+**Method**: `SUM(Bu_Wall_Height * Bu_Area) / SUM(Bu_Area)`
 
 
 
-### `HOLE_AREA_DENSITY`
-
-**Description**: Density of hole within a block.
-
-**Method**: `Block courtyard area / block area `
-
-
-
-### `MAIN_BUILDING_DIRECTION`
-
-**Description**: Main orientation of the buildings within the blocks (from the North, clockwise).
-
-**Method**: The smallest rectangle enclosing each building is calculated. Then each side of the rectangles are attributed to a direction range (by default every 15° within the [0, 180°[ interval - from North, clockwise). For each direction range, the length of the sides of all rectangles contained in a block are summed. Finally, the mode of this distribution is set as the main building direction within the block.
-
-
-
-### `INEQUALITY_BUILDING_DIRECTION`
+### `BUILDING_DIRECTION_INEQUALITY`
 
 **Description**: Indicates how unequal is the RSU building direction distribution (having `nb_direction` directions of analysis).
 
@@ -53,7 +29,7 @@ Below is the list of indicators for the block of buildings.
 
 
 
-### `UNIQUENESS_BUILDING_DIRECTION`
+### `BUILDING_DIRECTION_UNIQUENESS`
 
 **Description**: Indicates how unique is the RSU main building direction.
 
@@ -80,6 +56,30 @@ Below is the list of indicators for the block of buildings.
 
 
 
+### `FLOOR_AREA`
+
+**Description**: Total floor area within the block.
+
+**Method**: `Sum(building floor area) `
+
+
+
+### `HOLE_AREA_DENSITY`
+
+**Description**: Density of hole within a block.
+
+**Method**: `Block courtyard area / block area `
+
+
+
+### `MAIN_BUILDING_DIRECTION`
+
+**Description**: Main orientation of the buildings within the blocks (from the North, clockwise).
+
+**Method**: The smallest rectangle enclosing each building is calculated. Then each side of the rectangles are attributed to a direction range (by default every 15° within the [0, 180°[ interval - from North, clockwise). For each direction range, the length of the sides of all rectangles contained in a block are summed. Finally, the mode of this distribution is set as the main building direction within the block.
+
+
+
 ### `NET_COMPACTNESS`
 
 **Description**: Net block’s compactness, defined as the ratio between the area of its free external facade and its building volume.
@@ -90,14 +90,6 @@ Below is the list of indicators for the block of buildings.
 
 
 
-### `AVG_HEIGHT_ROOF_AREA_WEIGHTED`
-
-**Description**: Mean building’s roof height within a block (the building height being weighted by the building areas).
-
-**Method**: `SUM(Bu_Wall_Height * Bu_Area) / SUM(Bu_Area)`
-
-
-
 ### `STD_HEIGHT_ROOF_AREA_WEIGHTED`
 
 **Description**: Variability of the building’s roof height within a block (the building heights being weighted by the building areas).
@@ -105,3 +97,11 @@ Below is the list of indicators for the block of buildings.
 **Method**: By default, the indicator of variability is the Standard Deviation (STD) defined as :
 
 → `SUM(Bu_Area*(Bu_Wall_Height - AVG_HEIGHT_ROOF_AREA_WEIGHTED)^2)) / SUM (Bu_Area)`
+
+
+
+### `VOLUME`
+
+**Description**: Volume of buildings composing a block.
+
+**Method**: `Sum(building volume)`
