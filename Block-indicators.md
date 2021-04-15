@@ -1,4 +1,4 @@
-The table block indicators contains the block id (id_block), the id of the RSU it belongs to (id_rsu) and a certain number of indicators described below.
+The table 'block indicators' contains the block identifier (id_block), the identifier of the RSU it belongs to (id_rsu) and a certain number of indicators described below.
 
 
 ### `AREA`
