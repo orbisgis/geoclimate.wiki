@@ -14,7 +14,7 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 **Description**: Footprint fraction within the RSU of [type X building](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values).
 
-**Method**:  `SUM(Bu_AREA_typeX) / RSU_Area`
+**Method**:  `SUM(Bu_AREA of type X) / RSU_Area`
 
 
 
@@ -48,7 +48,7 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 **Description**: RSU average number of neighbors per building.
 
-**Method**: `SUM(Number_Building_Neighbors) / Nb_Building `
+**Method**: `SUM(Number_Building_Neighbors) / Nb_Building`
 
 
 
@@ -90,11 +90,11 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 
 
-### `BUILDING_FRACTION`
+### `BUILDING_FRACTION_LCZ`
 
-**Description**: Fraction of building within the RSU.
+**Description**: Building fraction used for the LCZ classification (by default, total building fraction).
 
-**Method**:  `SUM(Bu_AREA) / RSU_Area`
+**Method**:  `SUM(Bu_Area without superimposition + Bu_Area superimposed by high_vegetation) / RSU_Area`
 
 
 
@@ -104,7 +104,15 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 **Method**: `Nb_Building / Rsu_Area`
 
- 
+
+
+### `BUILDING_TOTAL_FRACTION`
+
+**Description**: Total fraction of building within the RSU (covered and not covered by high vegetation).
+
+**Method**:  `SUM(Bu_Area without superimposition + Bu_Area superimposed by high_vegetation) / RSU_Area`
+
+
 
 ### `BUILDING_VOLUME_DENSITY`
 
@@ -140,6 +148,14 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 - Stewart, Ian D., and Tim R. Oke. "[Local climate zones for urban temperature studies.](https://journals.ametsoc.org/doi/full/10.1175/BAMS-D-11-00019.1)" Bulletin of the American Meteorological Society 93, no. 12 (2012): 1879-1900.
 - Hanna, Steven R., and Rex E. Britter. [Wind flow and vapor cloud dispersion at industrial and urban sites](https://www.wiley.com/en-fr/Wind+Flow+and+Vapor+Cloud+Dispersion+at+Industrial+and+Urban+Sites-p-9780816908639). Vol. 7. John Wiley & Sons, 2010.
+
+
+
+### `FLOOR_AREA_FRACTION_X`
+
+**Description**: Floor area fraction within the RSU of [type X building](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values).
+
+**Method**:  `SUM(Bu_FLOOR_AREA of type X) / RSU_Area`
 
 
 
@@ -186,31 +202,59 @@ Using a grid of regular points, the density of points used for the calculation a
 
 
 
-### `HIGH_VEGETATION_FRACTION`
+### `HIGH_VEGETATION_FRACTION_LCZ`
 
-**Description**: Fraction of "high" vegetation areas within the RSU.
+**Description**: High vegetation fraction used for the LCZ classification (by default, total high_vegetation fraction).
 
-**Method**: `SUM(high vegetation areas) / RSU area`
-
-
-
-### `IMPERVIOUS_FRACTION`
-
-**Description**: Fraction of impervious areas within the RSU. By default, only road fraction are considered as impervious.
-
-**Method**: `SUM(impervious areas) / RSU area`
+**Method**:  `SUM(High_veg_Area without superimposition + High_veg_Area superimposing all other layers) / RSU_Area`
 
 
 
-### `LOW_VEGETATION_FRACTION`
+### `HIGH_VEGETATION_IMPERVIOUS_FRACTION_URB`
 
-**Description**: Fraction of "low" vegetation areas within the RSU
+**Description**: Fraction of high vegetation covering impervious layer such as defined for the UTRF classification.
 
-**Method**: `SUM(low vegetation areas) / RSU area`
+**Method**:  `SUM(Imperv_Area with and without superimposition + Road_Area with and without superimposition) / RSU_Area`
 
-**References**:
 
-- Stewart, Ian D., and Tim R. Oke. "[Local climate zones for urban temperature studies.](https://journals.ametsoc.org/doi/full/10.1175/BAMS-D-11-00019.1)" Bulletin of the American Meteorological Society 93, no. 12 (2012): 1879-1900.
+
+### `HIGH_VEGETATION_PERVIOUS_FRACTION_URB`
+
+**Description**: Fraction of high vegetation covering pervious layer such as defined for the UTRF classification.
+
+**Method**:  `SUM(Perv_Area with and without superimposition + Road_Area with and without superimposition) / RSU_Area`
+
+
+
+### `IMPERVIOUS_FRACTION_LCZ`
+
+**Description**: Impervious fraction used for the LCZ classification (by default, total impervious fraction).
+
+**Method**:  `SUM(Imperv_Area with and without superimposition + Road_Area with and without superimposition) / RSU_Area`
+
+
+
+### `IMPERVIOUS_FRACTION_URB`
+
+**Description**: Impervious fraction used for the UTRF classification.
+
+**Method**:  `SUM(Imperv_Area with and without superimposition + Road_Area with and without superimposition) / RSU_Area`
+
+
+
+### `LOW_VEGETATION_FRACTION_LCZ`
+
+**Description**: Low vegetation fraction used for the LCZ classification.
+
+**Method**:  `SUM(Low_veg_Area without superimposition) / RSU_Area`
+
+
+
+### `LOW_VEGETATION_FRACTION_URB`
+
+**Description**: Low vegetation fraction used for the UTRF classification.
+
+**Method**:  `SUM(Low_veg_Area without superimposition) / RSU_Area`
 
 
 
@@ -242,11 +286,11 @@ Using a grid of regular points, the density of points used for the calculation a
 
 
 
-[back to top](#the-rsu_indicators-table)
+### `PERVIOUS_FRACTION_LCZ`
 
+**Description**: Pervious fraction used for the LCZ classification.
 
-
- [back to top](#the-rsu_indicators-table)
+**Method**:  `SUM(Low_veg_Area with and without high vegetation superimposition + Water_Area with and without high vegetation superimposition + High_veg_Area without superimposition) / RSU_Area`
 
 
 
@@ -269,15 +313,15 @@ Using a grid of regular points, the density of points used for the calculation a
 
 
 
+### `ROAD_FRACTION_URB`
+
+**Description**: Road fraction used for the UTRF classification.
+
+**Method**:  `SUM(Road_Area with and without superimposition) / RSU_Area`
+
+
+
 [back to top](#the-rsu_indicators-table)
-
-
-
-### `ROAD_FRACTION`
-
-**Description**: Fraction of road areas, having a `ZINDEX` = 0, within the RSU.
-
-**Method**: The road surfaces are determined thanks to the road `WIDTH` information. Then the sum of all road areas contained in a RSU (and having a `ZINDEX` = 0) is divided by the RSU area.
 
 
 
@@ -288,6 +332,14 @@ Using a grid of regular points, the density of points used for the calculation a
 **Method**: By default, the indicator of variability is the Standard Deviation (STD) defined as :
 
 → `SUM(Bu_Area*(Bu_Wall_Height - AVG_HEIGHT_ROOF_AREA_WEIGHTED)^2)) / SUM (Bu_Area)`
+
+
+
+### `VEGETATION_FRACTION_URB`
+
+**Description**: Road fraction used for the UTRF classification.
+
+**Method**:  `SUM(High_veg_Area without superimposition + High_veg_Area superimposing all other layers + Low_veg_area without superimposition) / RSU_Area`
 
 
 
@@ -307,36 +359,16 @@ Using a grid of regular points, the density of points used for the calculation a
 
 
 
-### `WATER_FRACTION`
+### `X_FRACTION`
 
-**Description**: Fraction of water areas within the RSU.
+**Description**: Fraction of the X input layer within the RSU which is not superimposed with any other Y input layer (note that the vegetation layer is split into a low_vegetation layer and a high_vegetation layer). Superimposed layer fraction are calculated in 'X_Y_FRACTION' when they are physically relevant (e.g. high_vegetation above impervious). When not relevant (e.g. low_vegetation and impervious), only one of the intersected layers is kept for fraction calculation. By default, superimposition is considered only between high_vegetation and all other layers and otherwise intersected layers are kept in the following priority order: "water", "building", "high_vegetation", "low_vegetation", "road", "impervious".
 
-**Method**: `SUM(water areas) / RSU area `
-
-
+**Method**:  `SUM(X_Area without superimposition) / RSU_Area`
 
 
 
+### `X_Y_FRACTION`
 
+**Description**: Fraction of the X input layer within the RSU which superimposed the Y input layer (note that the vegetation layer is split into a low_vegetation layer and a high_vegetation layer). Superimposed layer fraction are calculated when they are physically relevant (e.g. high_vegetation above impervious). By default, superimposition is considered only between high_vegetation and all other layers and otherwise intersected layers.
 
-### `ALL_VEGETATION_FRACTION`
-
-**Description**: Fraction of “low and high” vegetation areas within the RSU.
-
-**Method**: `SUM(vegetation areas) / RSU area`
-
-
-
-### `PERVIOUS_FRACTION`
-
-**Description**: Fraction of pervious areas within the RSU. By default, only low vegetation and water fractions are considered as pervious surfaces.
-
-**Method**: `SUM(pervious areas) / RSU area`
-
-
-
-### `OVERGROUND_ROAD_FRACTION`
-
-**Description**: Fraction of road areas, having a `ZINDEX` > 0, within the RSU. 
-
-**Method**: The road surfaces are determined thanks to the road `WIDTH` information. Then the sum of all road areas contained in a RSU (and having a `ZINDEX` > 0) is divided by the RSU area.
+**Method**:  `SUM(X_Area superimposing Y) / RSU_Area`
