@@ -1,4 +1,4 @@
-The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain number of indicators described below.
+The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain number of indicators described below. Note that some indicators are generic and thus are described only once with x, y, w, z replacing a generic information (for example `x_FRACTION` is the fraction of input layer x within a RSU). Thus if you look for WATER_FRACTION, look for x_FRACTION, etc.
 
 
 
@@ -10,9 +10,9 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 
 
-### `AREA_FRACTION_X`
+### `AREA_FRACTION_x`
 
-**Description**: Footprint fraction within the RSU of [type X building](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values).
+**Description**: Footprint fraction within the RSU of [type x building](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values).
 
 **Method**:  `SUM(Bu_AREA of type X) / RSU_Area`
 
