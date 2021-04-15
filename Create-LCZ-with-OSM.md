@@ -18,14 +18,19 @@ An example of configuration file is presented below :
 
 ```json
 { "description" :		"Processing OSM data",
+
   "geoclimatedb" : 	{	"folder"		: "/tmp/osm",
 				"name" 			:"geoclimate_db_test;AUTO_SERVER=TRUE",
 				"delete" 		:true},
+
 "input" : 		{	"osm"			: ["Pont-de-Veyle"]},
+
 "output" :		{	"folder"		: "/tmp"},
+
 "parameters": 		{	"rsu_indicators"	: {	"indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"],
 								"svfSimplified": true,
 								"estimateHeight" : true},
+
 				"grid_indicators"	: {	"x_size": 100,
 								"y_size": 100,
 								"rowCol": false,
