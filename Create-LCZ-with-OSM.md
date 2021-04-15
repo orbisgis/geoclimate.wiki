@@ -37,7 +37,7 @@ An example of configuration file is presented below :
                         },
 
 
-  "parameters": 		{	
+  "parameters": 	{	
                                 "rsu_indicators"	: {	
                                                                 "indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"],
 								"svfSimplified": true,
@@ -50,7 +50,8 @@ An example of configuration file is presented below :
 								"rowCol": false,
 								"output" : "geojson",
 								"indicators" :["BUILDING_FRACTION", "BUILDING_HEIGHT", "WATER_FRACTION",
-"VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION", "LCZ_FRACTION"]
+                                                                               "VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION",
+                                                                               "LCZ_FRACTION"]
                                                           }
                        }
 }
