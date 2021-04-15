@@ -12,7 +12,7 @@ First, make sure Java is installed in your computer.
 
 You need to download Geoclimate.jar [here](https://github.com/orbisgis/geoclimate/wiki/Download#geoclimate-for-command-line-interface).
 
-Create a folder in your documents (for instance Documents/Geoclimate) and place Geoclimate.jar in this folder.
+Create a folder in your documents (for instance /home/username/Documents/Geoclimate) and place Geoclimate.jar in this folder.
 
 ## Create and understand a configuration file
 
@@ -22,32 +22,23 @@ An example of configuration file is presented below :
 
 ```json
 { "description" :		"Processing OSM data",
-
-
   "geoclimatedb" : 	{	
                                 "folder"		: "/tmp/osm",
 				"name" 			:"geoclimate_db_test;AUTO_SERVER=TRUE",
 				"delete" 		:true
                         },
-
-
   "input" : 		{	
                                 "osm"			: ["Pont-de-Veyle"]
                         },
-
-
   "output" :		{	
                                 "folder"		: "/tmp"
                         },
-
-
   "parameters": 	{	
                                 "rsu_indicators"	: {	
                                                                 "indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"],
 								"svfSimplified": true,
 								"estimateHeight" : true
                                                           },
-
 				"grid_indicators"	: {	
                                                                 "x_size": 100,
 								"y_size": 100,
@@ -65,7 +56,7 @@ You can copy this example in a notebook and name it "my_first_config_file.json" 
 
 ## Run Geoclimate
 
-Open a Command Line Interface and use 
+Open a Command Line Interface in /home/username/Documents/Geoclimate and use 
 
 `java -jar Geoclimate.jar -h`
 
