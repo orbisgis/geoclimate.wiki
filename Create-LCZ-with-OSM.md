@@ -19,24 +19,41 @@ An example of configuration file is presented below :
 ```json
 { "description" :		"Processing OSM data",
 
-  "geoclimatedb" : 	{	"folder"		: "/tmp/osm",
+
+  "geoclimatedb" : 	{	
+                                "folder"		: "/tmp/osm",
 				"name" 			:"geoclimate_db_test;AUTO_SERVER=TRUE",
-				"delete" 		:true},
+				"delete" 		:true
+                        },
 
-"input" : 		{	"osm"			: ["Pont-de-Veyle"]},
 
-"output" :		{	"folder"		: "/tmp"},
+  "input" : 		{	
+                                "osm"			: ["Pont-de-Veyle"]
+                        },
 
-"parameters": 		{	"rsu_indicators"	: {	"indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"],
+
+  "output" :		{	
+                                "folder"		: "/tmp"
+                        },
+
+
+  "parameters": 		{	
+                                "rsu_indicators"	: {	
+                                                                "indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"],
 								"svfSimplified": true,
-								"estimateHeight" : true},
+								"estimateHeight" : true
+                                                          },
 
-				"grid_indicators"	: {	"x_size": 100,
+				"grid_indicators"	: {	
+                                                                "x_size": 100,
 								"y_size": 100,
 								"rowCol": false,
 								"output" : "geojson",
 								"indicators" :["BUILDING_FRACTION", "BUILDING_HEIGHT", "WATER_FRACTION",
-"VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION", "LCZ_FRACTION"]}}}
+"VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION", "LCZ_FRACTION"]
+                                                          }
+                       }
+}
 ```
 
 You can copy this example in a notebook and name it "my_first_config_file.json" . Place this configuration file in the same folder than Geoclimate.jar .
