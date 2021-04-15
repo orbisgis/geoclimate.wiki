@@ -6,7 +6,7 @@ The building layer represents the footprint of the building as a set of Polygons
 |      Name       |  Type   |                        Constaints                        | Definition                                                   |
 | :-------------: | :-----: | :------------------------------------------------------: | ------------------------------------------------------------ |
 |    the_geom     | POLYGON |                    X Y dimensions                    | Geometry                                                     |
-| id_building | INTEGER |  Primary Key | Unique Identifier                                            |
+| id_build | INTEGER |  Primary Key | Unique Identifier                                            |
 |    id_source    | VARCHAR |                        *not null*                        | Identifier of the feature from the input data source          |
 |     id_zone     | VARCHAR |                        *not null*                        | Studied zone identifier                                      |
 |   height_wall   |  FLOAT  |                        *not null; > 0*                        | The (corrected) height of the building in meters. Height of the building measured between the ground and the gutter (maximum altitude of the polyline describing the building). *(expressed in meters)* |
