@@ -18,7 +18,7 @@ Create a folder in your documents (for instance /home/username/Documents/Geoclim
 
 Collect all your BD Topo 2.2 data in one single folder. The required folder are listed [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo_v2/src/test/resources/org/orbisgis/orbisprocess/geoclimate/bdtopo_v2/sample_12174).
 
-Create a subfolder (for instance /home/username/Documents/Geoclimate/BD_TOPO_2.2) and place your BD Topo 2.2 data in this folder.
+Create a subfolder (for instance /home/username/Documents/Geoclimate/BD_TOPO_v2) and place your BD Topo 2.2 data in this folder.
 
 ## Create and understand a configuration file
 
@@ -38,7 +38,7 @@ An example of configuration file is presented below :
 
 
   "input" : 		{	
-                                "folder"		: "geoclimate/bdtopo_v2/src/test/resources/org/orbisgis/orbisprocess/geoclimate/bdtopo_v2/sample_12174/"
+                                "folder"		: "/home/username/Documents/Geoclimate/BD_TOPO_v2"
                         },
 
 
