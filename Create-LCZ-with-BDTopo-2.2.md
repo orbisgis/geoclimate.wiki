@@ -38,7 +38,7 @@ An example of configuration file is presented below :
 
 
   "input" : 		{	
-                                "folder"		: "/home/username/Documents/Geoclimate/BD_TOPO_v2"
+                                "folder"		: "/home/username/Documents/Geoclimate/BD_TOPO_v2/"
                         },
 
 
