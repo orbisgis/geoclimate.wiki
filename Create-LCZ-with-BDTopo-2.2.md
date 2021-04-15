@@ -71,7 +71,7 @@ You can copy this example in a notebook and name it "my_first_config_file.json" 
 
 ## Run Geoclimate
 
-Open a Command Line Interface and use 
+Open a Command Line Interface in /home/username/Documents/Geoclimate and use 
 
 `java -jar Geoclimate.jar -h`
 
