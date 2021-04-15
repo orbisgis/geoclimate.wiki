@@ -8,7 +8,7 @@ Two tools are available : Command Line Interface (beginner user) and Groovy (int
 
 You will run the archive Geoclimate.jar in a Command Line Interface.
 
-First, make sure Java is installed in your computer.
+First, make sure Java (version 7.x minimum) is installed in your computer.
 
 You need to download Geoclimate.jar [here](https://github.com/orbisgis/geoclimate/wiki/Download#geoclimate-for-command-line-interface).
 
