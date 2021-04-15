@@ -16,7 +16,8 @@ In order to run Geoclimate, you need to write a configuration file. This file sp
 
 An example of configuration file is presented below : 
 
-`{ "description" :		"Processing OSM data",
+```json
+{ "description" :		"Processing OSM data",
   "geoclimatedb" : 	{	"folder"		: "/tmp/osm",
 				"name" 			:"geoclimate_db_test;AUTO_SERVER=TRUE",
 				"delete" 		:true},
@@ -30,7 +31,8 @@ An example of configuration file is presented below :
 								"rowCol": false,
 								"output" : "geojson",
 								"indicators" :["BUILDING_FRACTION", "BUILDING_HEIGHT", "WATER_FRACTION",
-"VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION", "LCZ_FRACTION"]}}}`
+"VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION", "LCZ_FRACTION"]}}}
+```
 
 You can copy this example in a notebook and name it "my_first_config_file.json" . Place this configuration file in the same folder than Geoclimate.jar .
 
