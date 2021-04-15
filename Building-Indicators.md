@@ -1,4 +1,4 @@
-The table 'building_indicators' contains the initial informations being in the input table 'building' (id_build, id_source, height_wall, height_roof, etc. - cf. [building input table](https://github.com/orbisgis/geoclimate/wiki/Building-layer)), the identifier of the block and of the RSU it belongs to (id_rsu, id_block) and a certain number of indicators described below.
+The table `building_indicators` contains the initial informations being in the input table 'building' (id_build, id_source, height_wall, height_roof, etc. - cf. [building input table](https://github.com/orbisgis/geoclimate/wiki/Building-layer)), the identifier of the block and of the RSU it belongs to (id_rsu, id_block) and a certain number of indicators described below.
 
 ### `AREA`
 
