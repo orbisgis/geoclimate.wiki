@@ -16,7 +16,46 @@ In order to run Geoclimate, you need to write a configuration file. This file sp
 
 An example of configuration file is presented below : 
 
-'Under construction'
+```json
+{ "description" :		"Processing OSM data",
+
+
+  "geoclimatedb" : 	{	
+                                "folder"		: "/tmp/osm",
+				"name" 			:"geoclimate_db_test;AUTO_SERVER=TRUE",
+				"delete" 		:true
+                        },
+
+
+  "input" : 		{	
+                                "folder"		: "geoclimate/bdtopo_v2/src/test/resources/org/orbisgis/orbisprocess/geoclimate/bdtopo_v2/sample_12174/"
+                        },
+
+
+  "output" :		{	
+                                "folder"		: "/tmp"
+                        },
+
+
+  "parameters": 	{	
+                                "rsu_indicators"	: {	
+                                                                "indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"],
+								"svfSimplified": true,
+								"estimateHeight" : true
+                                                          },
+
+				"grid_indicators"	: {	
+                                                                "x_size": 100,
+								"y_size": 100,
+								"rowCol": false,
+								"output" : "geojson",
+								"indicators" :["BUILDING_FRACTION", "BUILDING_HEIGHT", "WATER_FRACTION",
+                                                                               "VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION",
+                                                                               "LCZ_FRACTION"]
+                                                          }
+                       }
+}
+```
 
 You can copy this example in a notebook and name it "my_first_config_file.json" . Place this configuration file in the same folder than Geoclimate.jar .
 
