@@ -56,7 +56,13 @@ You can copy this example in a notebook and name it "my_first_config_file.json" 
 
 ## Run Geoclimate
 
-Open a Command Line Interface in /home/username/Documents/Geoclimate and use 
+Open a Command Line Interface. 
+
+Go to the relevant folder using this command line :
+
+'/home/username/Documents/Geoclimate' 
+
+Then, you can run Geoclimate using this command line :
 
 `java -jar Geoclimate.jar -h`
 
