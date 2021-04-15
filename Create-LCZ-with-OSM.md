@@ -60,7 +60,7 @@ Open a Command Line Interface.
 
 Go to the relevant folder using this command line :
 
-'/home/username/Documents/Geoclimate' 
+`cd /home/username/Documents/Geoclimate`
 
 Then, you can run Geoclimate using this command line :
 
