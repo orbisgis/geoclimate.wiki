@@ -8,7 +8,7 @@ You will run the archive Geoclimate.jar in a Command Line Interface.
 
 First, make sure Java is installed in your computer.
 
-You need to download Geoclimate.jar, using this [link](jenkins.orbisgis.org/job/geoclimate-with-dependencies/lastSuccessfulBuild/artifact/geoclimate/target/geoclimate-1.0.0-SNAPSHOT-jar-with-dependencies.jar).
+You need to download Geoclimate.jar, using this [link](http://jenkins.orbisgis.org/job/geoclimate-with-dependencies/lastSuccessfulBuild/artifact/geoclimate/target/geoclimate-1.0.0-SNAPSHOT-jar-with-dependencies.jar).
 
 Create a folder in your documents (for instance Documents/Geoclimate) and place Geoclimate.jar in this folder.
 
