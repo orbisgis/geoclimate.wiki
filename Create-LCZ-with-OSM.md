@@ -12,6 +12,8 @@ First, make sure Java is installed in your computer.
 
 You need to download Geoclimate.jar [here](https://github.com/orbisgis/geoclimate/wiki/Download#geoclimate-for-command-line-interface).
 
+Rename the downloaded file as "Geoclimate.jar".
+
 Create a folder in your documents (for instance /home/username/Documents/Geoclimate) and place Geoclimate.jar in this folder.
 
 ## Create and understand a configuration file
@@ -58,7 +60,7 @@ You can copy this example in a notebook and name it "my_first_config_file.json" 
 
 Open a Command Line Interface. 
 
-Go to the relevant folder using this command line :
+Go to the folder where Geoclimate.jar is located using this command line :
 
 `cd /home/username/Documents/Geoclimate`
 
