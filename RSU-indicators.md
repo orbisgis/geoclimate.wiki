@@ -98,6 +98,10 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 
 
+[back to top](#the-rsu_indicators-table)
+
+
+
 ### `BUILDING_NUMBER_DENSITY` 
 
 **Description**: RSU number of building density.
@@ -223,6 +227,10 @@ Using a grid of regular points, the density of points used for the calculation a
 **Description**: Fraction of high vegetation covering pervious layer such as defined for the UTRF classification.
 
 **Method**:  `SUM(Perv_Area with and without superimposition + Road_Area with and without superimposition) / RSU_Area`
+
+
+
+[back to top](#the-rsu_indicators-table)
 
 
 
