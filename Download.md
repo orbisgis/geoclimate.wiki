@@ -1,14 +1,17 @@
 GeoClimate library uses a set of dependencies to run its algorithms. 
 
+# Download Geoclimate for Command Line Interface (CLI) method 
 
 A GeoClimate package is compiled and publish after every change on the code source on our Jenkins build. 
 
 Go to [geoclimate-1.0.0-SNAPSHOT-jar-with-dependencies](http://jenkins.orbisgis.org/job/geoclimate-with-dependencies/lastSuccessfulBuild/artifact/geoclimate/target/geoclimate-1.0.0-SNAPSHOT-jar-with-dependencies.jar) to download it.
 This version contains all libraries and it's ready to run the command line interface.
 
-For advanced users or developpers, GeoClimate and its dependencies can be grabbed from our [Nexus repository](https://nexus.orbisgis.org) using Maven.
+# Integrate Geoclimate in your libraries
 
-Set in your pom the following informations
+For advanced users or developers, GeoClimate and its dependencies can be grabbed from our [Nexus repository](https://nexus.orbisgis.org) using Maven.
+
+Set in your pom the following information
 
 ```xml
 <dependencies>
