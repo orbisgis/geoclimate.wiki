@@ -41,20 +41,25 @@ An example of configuration file is presented below :
 								"svfSimplified": true,
 								"estimateHeight" : true
                                                           },
-				"grid_indicators"	: {	
-                                                                "x_size": 100,
-								"y_size": 100,
-								"rowCol": false,
-								"output" : "geojson",
-								"indicators" :["BUILDING_FRACTION", "BUILDING_HEIGHT", "WATER_FRACTION",
-                                                                               "VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION",
-                                                                               "LCZ_FRACTION"]
-                                                          }
                        }
 }
 ```
 
 You can copy this example in a notebook and name it "my_first_config_file.json" . Place this configuration file in the same folder than Geoclimate.jar .
+
+### Understand the configuration file
+
+The configuration file is structured in five main parts.
+
+* "description" is a character string that describes your process. You can name your process here.
+
+* "geoclimatedb" manage the database that is created to run Geoclimate.
+
+* "input" specifies the input data you will use. In this example, we specify "osm" for Open Street Maps, and we run Geoclimate for a small village in France called Pont-de-Veyle.
+
+* "output" specifies the format you expect for your output (here "folder") and where you want to create your output files (here in /tmp).
+
+* "parameters" specifies the output you want to calculate based on your reference spatial units ("rsu_indicators"). Here we calculate the LCZ, the TEB inputs and the UTRF ("indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"]). We use the simplified method to calculate the sky view factor ("svfSimplified": true) and the method to estimate the height of buildings in OSM ("estimateHeight" : true).
 
 ## Run Geoclimate
 
