@@ -40,7 +40,7 @@ An example of configuration file is presented below :
                                                                 "indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"],
 								"svfSimplified": true,
 								"estimateHeight" : true
-                                                          },
+                                                          }
                        }
 }
 ```
