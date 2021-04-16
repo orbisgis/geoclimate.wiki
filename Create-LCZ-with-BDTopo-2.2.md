@@ -31,7 +31,7 @@ An example of configuration file is presented below :
 ```json
 { "description" :		"Processing BD Topo v2 data",
   "geoclimatedb" : 	{	
-                                "folder"		: "/tmp/osm",
+                                "folder"		: "/tmp/bd_topo_v2",
 				"name" 			:"geoclimate_db_test;AUTO_SERVER=TRUE",
 				"delete" 		:true
                         },
