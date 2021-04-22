@@ -89,5 +89,5 @@ When Groovy is installed, open the Groovy console using this command line in a t
 
 `groovyConsole`
 
-Once you loaded (or copy/pasted) your script, you can execute it by using the shortcut `Ctrl + R`.
+Once you loaded (or copy/pasted) your script, you can run it by using the shortcut `Ctrl + R`.
 
