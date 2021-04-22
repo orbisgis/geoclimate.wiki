@@ -79,6 +79,8 @@ In order to perform your first calculations with the configuration file above, u
 
 # Groovy
 
+## Get Groovy on your computer
+
 First, make sure that OpenJDK is installed in your computer.
 
 You need to install [Groovy](https://groovy-lang.org/).
@@ -87,8 +89,5 @@ When Groovy is installed, open the Groovy console using this command line in a t
 
 `groovyConsole`
 
-The following console should appear 
+Once you loaded (or copy/pasted) your script, you can execute it by using the shortcut `Ctrl + R`.
 
-![groovy_console](../resources/images/for_users/groovy_console.png)
-
-Once you loaded (or copy/pasted) your script, you can execute it by clicking on ![](../resources/images/for_users/groovy_console_execute.png) (or by using the shortcut `Ctrl + R`).
