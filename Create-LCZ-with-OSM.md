@@ -83,7 +83,7 @@ In order to perform your first calculations with the configuration file above, u
 
 First, make sure that OpenJDK is installed in your computer.
 
-You need to install [Groovy](https://groovy-lang.org/).
+You need to install [Groovy](http://groovy-lang.org/install.html). The easiest way is to use the The Software Development Kit Manager (SDKMAN).
 
 When Groovy is installed, open the Groovy console using this command line in a terminal :
 
