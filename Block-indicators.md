@@ -35,9 +35,9 @@ The table `block_indicators` contains the block identifier (id_block), the ident
 
 **Method**: From the building direction distribution created in the `MAIN_BUILDING_DIRECTION` indicator calculation, an indicator of uniqueness of the main direction is calculated:
 
-→ `Length_First_Dir / (Length_Second_Dir + Length_First_Dir)`
+→ `| Length_First_Dir - Length_Second_Dir | / (Length_Second_Dir + Length_First_Dir)`
 
-**Range of values**: [`0.5`, `1`] - the closer the value from 1, the more unique is the main building direction
+**Range of values**: [`0`, `1`] - the closer the value from 1, the more unique is the main building direction
 
 
 
