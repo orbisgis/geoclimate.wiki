@@ -193,9 +193,9 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 ### `GROUND_SKY_VIEW_FACTOR`
 
-**Description**: RSU ground Sky View Factor such as defined by Stewart et Oke (2012): ratio of the amount of sky hemisphere visible from ground level to that of an unobstructed hemisphere.
+**Description**: RSU ground Sky View Factor such as defined by Stewart et Oke (2012): ratio of the amount of sky hemisphere visible from ground level to that of an unobstructed hemisphere. In our case, only buildings are considered as obstructing the atmosphere.
 
-**Method**: The calculation is based on the [ST_SVF](http://www.h2gis.org/docs/dev/ST_SVF/) function of H2GIS using the following parameters: ray length = 100, number of directions = 60. Using a uniform grid mesh of 10 m resolution, the SVF obtained has a standard deviation of the estimate of 0.03 when compared with the most accurate method (according to [Bernard et al. (2018)](https://dx.doi.org/10.3390/cli6030060)).
+**Method**: The calculation is based on the [ST_SVF](http://www.h2gis.org/docs/dev/ST_SVF/) function of H2GIS using only buildings as obstacles and with the following parameters: ray length = 100, number of directions = 60. Using a uniform grid mesh of 10 m resolution, the SVF obtained has a standard deviation of the estimate of 0.03 when compared with the most accurate method (according to [Bernard et al. (2018)](https://dx.doi.org/10.3390/cli6030060)).
 
 Using a grid of regular points, the density of points used for the calculation actually depends on building density (higher the building density, lower the density of points). To avoid this phenomenon and have the same density of points per free ground surface, we use an H2GIS function to distribute randomly points within free surfaces (ST_GeneratePoints). This density of points is set by default to 0.008, based on the median of [Bernard et al. (2018)](https://dx.doi.org/10.3390/cli6030060) dataset.
 
