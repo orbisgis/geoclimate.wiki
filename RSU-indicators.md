@@ -375,6 +375,14 @@ Using a grid of regular points, the density of points used for the calculation a
 
 
 
+### `WATER_FRACTION_LCZ`
+
+**Description**: Water fraction used for the LCZ classification.
+
+**Method**:  `SUM(Water_Area with and without superimposition) / RSU_Area`
+
+
+
 ### `X_FRACTION`
 
 **Description**: Fraction of the X input layer within the RSU which is not superimposed with any other Y input layer (note that the vegetation layer is split into a low_vegetation layer and a high_vegetation layer). Superimposed layer fraction are calculated in 'X_Y_FRACTION' when they are physically relevant (e.g. high_vegetation above impervious). When not relevant (e.g. low_vegetation and impervious), only one of the intersected layers is kept for fraction calculation. By default, superimposition is considered only between high_vegetation and all other layers and otherwise intersected layers are kept in the following priority order: "water", "building", "high_vegetation", "low_vegetation", "road", "impervious".
