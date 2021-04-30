@@ -44,6 +44,14 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 
 
+### `AVG_NB_LEV_AREA_WEIGHTED`
+
+**Description**: RSU average number of levels per building (the building levels being weighted by the building areas).
+
+**Method**: `SUM(Number_Building_Level * Bu_Area) / SUM(Bu_Area)`
+
+
+
 ### `AVG_NUMBER_BUILDING_NEIGHBOR`
 
 **Description**: RSU average number of neighbors per building.
