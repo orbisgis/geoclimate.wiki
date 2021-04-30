@@ -78,7 +78,7 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 **Range of values**: [0, 1] - the higher the value, the more unique is the main building direction
 
-**Method**: `Length_First_Dir / (Length_Second_Dir + Length_First_Dir) `
+**Method**: ` | Length_First_Dir - Length_Second_Dir | / (Length_Second_Dir + Length_First_Dir) `
 
 
 
