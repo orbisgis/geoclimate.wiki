@@ -45,17 +45,18 @@ Possible values for the `surface` column are the following:
 
 |    Term     | Definition                                                   |                        Source                        |
 | :---------: | ------------------------------------------------------------ | :--------------------------------------------------: |
-| cobblestone | Any cobbled surface.                                         | [1](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dcobblestone) |
-|  compacted  | A mixture of larger (e.g., gravel) and smaller (e.g., sand) parts, compacted. | [2](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dcompacted) |
-|  concrete   | Cement based concrete surface.                               | [3](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dconcrete) |
-|    grass    | Grass covered ground.                                        | [4](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dgrass) |
-|   gravel    | Surface composed of broken/crushed rock larger than sand grains and thinner than pebblestone. | [5](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dgravel) |
-|   ground    | Surface of the ground itself with no specific fraction of rock. | [6](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dground) |
-|    metal    | Metallic surface.                                            | [7](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dmetal) |
-|     mud     | Wet unpaved surface.                                         | [8](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dmud) |
-|    paved    | Surface with coating. Generic term for a highway with a stabilized and hard surface. | [9](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dpaved) |
-| pebblestone | Surface made of rounded rock as pebblestone findable alongside body of water. | [10](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dpebblestone) |
-|    sand     | Small to very small fractions of rock as findable alongside body of water. | [11](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dsand) |
-|   unpaved   | Generic term to qualify the surface of a highway that is predominantly unsealed along its length; i.e., it has a loose covering ranging from compacted stone chippings to ground. | [12](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dunpaved) |
-|    water    | Used to qualify the surface of ferry route that uses water (waterbodies, watercourses, seas,...) as a traffic surface. | [13](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dwater) |
-|    wood     | Highway made of wooden surface.                              | [14](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dwood) |
+| asphalt | Any asphalt surface.                                         | [1](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dasphalt) |
+| cobblestone | Any cobbled surface.                                         | [2](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dcobblestone) |
+|  compacted  | A mixture of larger (e.g., gravel) and smaller (e.g., sand) parts, compacted. | [3](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dcompacted) |
+|  concrete   | Cement based concrete surface.                               | [4](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dconcrete) |
+|    grass    | Grass covered ground.                                        | [5](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dgrass) |
+|   gravel    | Surface composed of broken/crushed rock larger than sand grains and thinner than pebblestone. | [6](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dgravel) |
+|   ground    | Surface of the ground itself with no specific fraction of rock. | [7](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dground) |
+|    metal    | Metallic surface.                                            | [8](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dmetal) |
+|     mud     | Wet unpaved surface.                                         | [9](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dmud) |
+|    paved    | Surface with coating. Generic term for a highway with a stabilized and hard surface. | [10](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dpaved) |
+| pebblestone | Surface made of rounded rock as pebblestone findable alongside body of water. | [11](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dpebblestone) |
+|    sand     | Small to very small fractions of rock as findable alongside body of water. | [12](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dsand) |
+|   unpaved   | Generic term to qualify the surface of a highway that is predominantly unsealed along its length; i.e., it has a loose covering ranging from compacted stone chippings to ground. | [13](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dunpaved) |
+|    water    | Used to qualify the surface of ferry route that uses water (waterbodies, watercourses, seas,...) as a traffic surface. | [14](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dwater) |
+|    wood     | Highway made of wooden surface.                              | [15](https://wiki.openstreetmap.org/wiki/Tag:surface%3Dwood) |
