@@ -18,8 +18,9 @@ GeoClimate is distributed under [LGPL 3](https://www.gnu.org/licenses/lgpl-3.0.e
 ### Fundings
 
 The Geoclimate library has been originally developed within the two following research projects:
-* [URCLIM] (http://jpi-climate.eu/nl/25223460-URCLIM.html) , part of ERA4CS, a project initiated by JPI Climate and co-funded by the European Union under grant agreement No 690462
+* [URCLIM](http://jpi-climate.eu/nl/25223460-URCLIM.html) , part of ERA4CS, a project initiated by JPI Climate and co-funded by the European Union under grant agreement No 690462
 * PAENDORA , funded by [ADEME](https://www.ademe.fr/)
+* [CENSE](https://anr.fr/Projet-ANR-16-CE22-0012), funded by [ANR](https://anr.fr)
 
 
 ```
