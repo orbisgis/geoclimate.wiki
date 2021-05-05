@@ -49,8 +49,7 @@ An example of configuration file is presented below :
                 "TEB",
                 "URBAN_TYPOLOGY"
             ],
-            "svfSimplified": true,
-            "estimateHeight": true
+            "svfSimplified": true
         }
     }
 }
