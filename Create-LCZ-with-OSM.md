@@ -1,6 +1,6 @@
-This tutorial presents how to create Local Climate Zones with Open Street Maps.
+This tutorial presents how to create Local Climate Zones with OpenStreetMap data.
 
-Two tools are available : Command Line Interface (beginner user) and Groovy (intermediate and advanced user)
+Two tools are available to run GeoClimate algorithms: Command Line Interface (beginner user) and Groovy (intermediate and advanced user)
 
 # Command Line Interface
 
@@ -23,37 +23,44 @@ In order to run Geoclimate, you need to write a configuration file. This file sp
 An example of configuration file is presented below : 
 
 ```json
-{ "description" :		"Processing OSM data",
-  "geoclimatedb" : 	{	
-                                "folder"		: "/tmp/osm",
-				"name" 			:"geoclimate_db_test;AUTO_SERVER=TRUE",
-				"delete" 		:true
-                        },
-  "input" : 		{	
-                                "osm"			: ["Pont-de-Veyle"]
-                        },
-  "output" :		{	
-                                "folder"		: "/tmp"
-                        },
-  "parameters": 	{	
-                                "rsu_indicators"	: {	
-                                                                "indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"],
-								"svfSimplified": true,
-								"estimateHeight" : true
-                                                          }
-                       }
+{
+    "description": "Processing OSM data",
+    "geoclimatedb": {
+        "folder": "/tmp/osm",
+        "name": "geoclimate_db_test;AUTO_SERVER=TRUE",
+        "delete": true
+    },
+    "input": {
+        "osm": [
+            "Pont-de-Veyle"
+        ]
+    },
+    "output": {
+        "folder": "/tmp"
+    },
+    "parameters": {
+        "rsu_indicators": {
+            "indicatorUse": [
+                "LCZ",
+                "TEB",
+                "URBAN_TYPOLOGY"
+            ],
+            "svfSimplified": true,
+            "estimateHeight": true
+        }
+    }
 }
 ```
 
-You can copy this example in a notebook and name it "my_first_config_file.json" . Place this configuration file in the same folder than Geoclimate.jar .
+You can copy this example in a notebook and name it "my_first_config_file.json". Place this configuration file in the same folder than Geoclimate.jar .
 
 ### Understand the configuration file
 
 The configuration file is structured in five main parts.
 
-* "description" is a character string that describes your process. You can name your process here.
+* "description" is a text that describes your process. You can name your process here.
 
-* "geoclimatedb" manage the database that is created to run Geoclimate.
+* "geoclimatedb" is used to configure the local H2GIS database used by Geoclimate to run the processes.
 
 * "input" specifies the input data you will use. In this example, we specify "osm" for Open Street Maps, and we run Geoclimate for a small village in France called Pont-de-Veyle.
 
