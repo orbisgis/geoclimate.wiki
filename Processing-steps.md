@@ -35,7 +35,7 @@ Figure 2. Processing steps to aggregate indicators at grid scale
 
 
 
-# Default Road traffic calculation
+# Default road traffic calculation
 
 
 
