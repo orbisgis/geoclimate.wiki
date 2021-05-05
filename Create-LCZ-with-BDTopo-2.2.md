@@ -29,25 +29,30 @@ In order to run Geoclimate, you need to write a configuration file. This file sp
 An example of configuration file is presented below : 
 
 ```json
-{ "description" :		"Processing BD Topo v2 data",
-  "geoclimatedb" : 	{	
-                                "folder"		: "/tmp/bd_topo_v2",
-				"name" 			:"geoclimate_db_test;AUTO_SERVER=TRUE",
-				"delete" 		:true
-                        },
-  "input" : 		{	
-                                "folder"		: "/home/username/Documents/Geoclimate/BD_TOPO_v2/"
-                        },
-  "output" :		{	
-                                "folder"		: "/tmp"
-                        },
-  "parameters": 	{	
-                                "rsu_indicators"	: {	
-                                                                "indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"],
-								"svfSimplified": true,
-								"estimateHeight" : true
-                                                          }
-                       }
+{
+    "description": "Processing BD Topo v2 data",
+    "geoclimatedb": {
+        "folder": "/tmp/bd_topo_v2",
+        "name": "geoclimate_db_test;AUTO_SERVER=TRUE",
+        "delete": true
+    },
+    "input": {
+        "folder": "/home/username/Documents/Geoclimate/BD_TOPO_v2/"
+    },
+    "output": {
+        "folder": "/tmp"
+    },
+    "parameters": {
+        "rsu_indicators": {
+            "indicatorUse": [
+                "LCZ",
+                "TEB",
+                "URBAN_TYPOLOGY"
+            ],
+            "svfSimplified": true,
+            "estimateHeight": true
+        }
+    }
 }
 ```
 
