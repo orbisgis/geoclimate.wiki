@@ -37,6 +37,11 @@ Figure 2. Processing steps to aggregate indicators at grid scale
 
 # Default road traffic calculation
 
+GeoClimate offers a processing chain to compute road traffic data based on the table Tool 2.5 from [Good Practice Guide for Strategic Noise Mapping and the Production of Associated Data on Noise Exposure Version 2 13th January 200](http://sicaweb.cedex.es/docs/documentacion/Good-Practice-Guide-for-Strategic-Noise-Mapping.pdf). The chain uses the GeoClimate road table model and a configuration file that contains :
+* a list of relations between the Tool 2.5 road types and the input road table types
+* the Tool 2.5 flow data by road types for the 3 periods day, night, evening
+* the maximum speed value according the road types, 
+* the CNOSSOS-EU pavement codes according the GeoClimate surface value
 
 
 ![GeoClimate road traffic processing](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_processing_road_traffic.png )
