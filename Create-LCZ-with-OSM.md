@@ -16,7 +16,7 @@ Rename the downloaded file as "Geoclimate.jar".
 
 Create a folder in your documents (for instance /home/username/Documents/Geoclimate) and place Geoclimate.jar in this folder.
 
-## Create and understand a configuration file
+## Create and understand the configuration file
 
 In order to run Geoclimate, you need to write a configuration file. This file specifies inputs, methods and outputs of Geoclimate.
 
