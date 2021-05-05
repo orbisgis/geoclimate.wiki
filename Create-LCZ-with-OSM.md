@@ -70,7 +70,7 @@ The configuration file is structured in five main parts.
 
 ## Run Geoclimate
 
-Open a Command Line Interface. 
+On your machine, open a terminal. 
 
 Go to the folder where Geoclimate.jar is located using this command line :
 
@@ -84,7 +84,9 @@ In order to perform your first calculations with the configuration file above, u
 
 `java -jar Geoclimate.jar -f my_first_config_file.json`
 
-# Groovy
+where the f option is used to set the path of the configuration file.
+
+# Groovy console
 
 ## Get Groovy on your computer
 
