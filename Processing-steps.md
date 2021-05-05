@@ -32,3 +32,14 @@ GeoClimate integrates a "rasterization" of the indicators and of the classificat
 ![GeoClimate grid processing](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_processing_grid.png)
 
 Figure 2. Processing steps to aggregate indicators at grid scale 
+
+
+
+# Default Road traffic calculation
+
+
+
+![GeoClimate road traffic processing](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_processing_road_traffic.png )
+
+
+Figure 3. Processing steps to compute a road traffic flow based on road types 
