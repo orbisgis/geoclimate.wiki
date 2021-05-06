@@ -21,8 +21,8 @@
   * [[UTRF classification]]
 
 ## [[Tutorials]]
-* [[Create LCZ with OSM]]
-* [[Create LCZ with BDTopo 2.2]]
+* [[Default case with OSM]]
+* [[Default case with BDTopo 2.2]]
 
 ## [[Gallery]]
 
