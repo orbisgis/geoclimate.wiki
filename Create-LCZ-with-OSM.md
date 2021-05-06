@@ -8,7 +8,7 @@ Two tools are available to run GeoClimate algorithms: Command Line Interface (be
 
 You will run the archive Geoclimate.jar in a Command Line Interface.
 
-First, make sure Java (version 7.x minimum) is installed in your computer.
+First, make sure Java (version 8 minimum) is installed in your computer.
 
 You need to download Geoclimate.jar [here](https://github.com/orbisgis/geoclimate/wiki/Download#geoclimate-for-command-line-interface).
 
