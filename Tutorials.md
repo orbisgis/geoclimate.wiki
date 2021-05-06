@@ -2,7 +2,7 @@ Specific workflows have been developed to automatically use OpenStreetMap and th
 
 Two options are available : Command Line Interface (CLI) (beginner user) and Groovy (intermediate and advanced user)
 
-Several tutorials are available. Please select a tutorial in the table below.
+Several tutorials are available for linux distributions (Windows 10 version is under construction). Please select a tutorial in the table below.
 
 |   Actions   |  Open Street Maps   |   BD Topo 2.2 version | 
 | :---------: | :-----------------: | :-------------------: | 
