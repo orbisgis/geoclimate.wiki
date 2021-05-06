@@ -87,6 +87,6 @@ In order to perform your first calculations with the configuration file above, u
 
 `java -jar Geoclimate.jar -f my_first_config_file.json`
 
-# Groovy
+# Groovy console
 
 First, you need to install [Groovy](https://groovy-lang.org/).
