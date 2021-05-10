@@ -115,6 +115,6 @@ def process = Geoclimate.BDTOPO_V2.workflow
 process.execute(configurationFile:'/home/francois/Documents/Coding/Geoclimate/my_first_config_file_bdtopov2.json')
 ```
 
-This script will run Geoclimate using the configuration file `my_first_config_file_bdtopov2.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2#create-and-understand-the-configuration-file) for more explanations.
+This script will run Geoclimate using the configuration file `my_first_config_file_bdtopov2.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2#create-and-understand-a-configuration-file) for more explanations.
 
 You can run your script by using the shortcut `Ctrl + R`.
