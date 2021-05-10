@@ -37,7 +37,7 @@ An example of configuration file is presented below :
         "delete": true
     },
     "input": {"bdtopo_v2":	{
-        "folder": {"path": "/home/francois/Documents/Espace_geek/Geoclimate/BD_TOPO_v2/"}
+        "folder": {"path": "/home/username/Documents/Geoclimate/BD_TOPO_v2/"}
 				}
     },
     "output": {
@@ -116,7 +116,7 @@ In the Groovy console, you can copy/paste the following script :
 import org.orbisgis.orbisprocess.geoclimate.Geoclimate
 
 def process = Geoclimate.BDTOPO_V2.workflow
-process.execute(configurationFile:'/home/francois/Documents/Coding/Geoclimate/my_first_config_file_bdtopov2.json')
+process.execute(configurationFile:'/home/username/Documents/Geoclimate/my_first_config_file_bdtopov2.json')
 ```
 
 This script will run Geoclimate using the configuration file `my_first_config_file_bdtopov2.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2#create-and-understand-a-configuration-file) for more explanations.
