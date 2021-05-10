@@ -19,6 +19,7 @@
   * [[RSU indicators]]
   * [[LCZ classification]]
   * [[UTRF classification]]
+  * [[Road indicators]]
 
 ## [[Tutorials]]
 * [[Default case with OSM]]
