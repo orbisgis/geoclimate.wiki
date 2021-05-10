@@ -110,7 +110,7 @@ def process = Geoclimate.OSM.workflow
 process.execute(configurationFile:'/home/username/Documents/Geoclimate/my_first_config_file_osm.json')
 ```
 
-This script will run Geoclimate using the configuration file `my_first_config_file_osm.json`. 
+This script will run Geoclimate using the configuration file `my_first_config_file_osm.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-OSM#create-and-understand-the-configuration-file) for more explanations.
 
 You can run your script by using the shortcut `Ctrl + R`.
 
