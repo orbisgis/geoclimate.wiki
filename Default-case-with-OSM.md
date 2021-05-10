@@ -86,6 +86,10 @@ In order to perform your first calculations with the configuration file above, u
 
 where the f option is used to set the path of the configuration file.
 
+If everything runs well, you will obtain a message : `The OSM workflow has been successfully executed`
+
+The results of your calculations are located in you `\tmp` folder.
+
 # Groovy console
 
 ## Get Groovy on your computer
@@ -116,3 +120,4 @@ This script will run Geoclimate using the configuration file `my_first_config_fi
 
 You can run your script by using the shortcut `Ctrl + R`.
 
+The results of your calculations are located in you `\tmp` folder.
