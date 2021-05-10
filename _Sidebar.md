@@ -21,7 +21,7 @@
   * [[UTRF classification]]
   * [[Road indicators]]
 
-## [[Tutorials]]
+## [[Tutorials for Linux]]
 * [[Default case with OSM]]
 * [[Default case with BDTopo 2.2]]
 
