@@ -82,7 +82,7 @@ Then, you can run this command line which presents you the main options of Geocl
 
 In order to perform your first calculations with the configuration file above, use
 
-`java -jar Geoclimate.jar -f my_first_config_file.json`
+`java -jar Geoclimate.jar -f my_first_config_file.json -w OSM`
 
 where the f option is used to set the path of the configuration file.
 
