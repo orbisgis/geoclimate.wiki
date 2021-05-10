@@ -57,7 +57,7 @@ An example of configuration file is presented below :
 }
 ```
 
-You can copy this example in a notebook and name it "my_first_config_file.json" . Place this configuration file in the same folder than Geoclimate.jar .
+You can copy this example in a notebook and name it "my_first_config_file_bdtopov2.json" . Place this configuration file in the same folder than Geoclimate.jar .
 
 ### Understand the configuration file
 
@@ -91,4 +91,30 @@ In order to perform your first calculations with the configuration file above, u
 
 # Groovy console
 
-First, you need to install [Groovy](https://groovy-lang.org/).
+## Get Groovy on your computer
+
+First, make sure that OpenJDK is installed in your computer.
+
+You need to install [Groovy](http://groovy-lang.org/install.html) 3.0.7. The easiest way is to use the The Software Development Kit Manager (SDKMAN).
+
+## Run Geoclimate
+
+When Groovy is installed, open the Groovy console using this command line in a terminal :
+
+`groovyConsole`
+
+In the Groovy console, you can copy/paste the following script :
+
+```json
+@GrabResolver(name='orbisgis', root='https://nexus.orbisgis.org/repository/orbisgis/')
+@Grab(group='org.orbisgis.orbisprocess', module='geoclimate', version='1.0.0-SNAPSHOT')
+
+import org.orbisgis.orbisprocess.geoclimate.Geoclimate
+
+def process = Geoclimate.BDTOPO_V2.workflow
+process.execute(configurationFile:'/home/francois/Documents/Coding/Geoclimate/my_first_config_file_bdtopov2.json')
+```
+
+This script will run Geoclimate using the configuration file `my_first_config_file_bdtopov2.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2#create-and-understand-the-configuration-file) for more explanations.
+
+You can run your script by using the shortcut `Ctrl + R`.
