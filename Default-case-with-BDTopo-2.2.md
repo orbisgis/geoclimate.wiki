@@ -89,7 +89,9 @@ In order to perform your first calculations with the configuration file above, u
 
 `java -jar Geoclimate.jar -f my_first_config_file_bdtopov2.json -w BDTOPO_V2.2`
 
-`The BDTOPO_V2.2 workflow has been successfully executed`
+If everything runs well, you will obtain a message : `The BDTOPO_V2.2 workflow has been successfully executed`
+
+The results of your calculations are located in you `\tmp` folder.
 
 # Groovy console
 
@@ -120,3 +122,5 @@ process.execute(configurationFile:'/home/francois/Documents/Coding/Geoclimate/my
 This script will run Geoclimate using the configuration file `my_first_config_file_bdtopov2.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2#create-and-understand-a-configuration-file) for more explanations.
 
 You can run your script by using the shortcut `Ctrl + R`.
+
+The results of your calculations are located in you `\tmp` folder.
