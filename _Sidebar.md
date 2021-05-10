@@ -25,6 +25,10 @@
 * [[Default case with OSM]]
 * [[Default case with BDTopo 2.2]]
 
+## [[Tutorials for Windows]]
+* [[Default case with OSM]]
+* [[Default case with BDTopo 2.2]]
+
 ## [[Gallery]]
 
 ## [[Download]]
