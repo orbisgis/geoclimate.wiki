@@ -94,6 +94,8 @@ First, make sure that OpenJDK is installed in your computer.
 
 You need to install [Groovy](http://groovy-lang.org/install.html) 3.0.7. The easiest way is to use the The Software Development Kit Manager (SDKMAN).
 
+## Run Geoclimate
+
 When Groovy is installed, open the Groovy console using this command line in a terminal :
 
 `groovyConsole`
