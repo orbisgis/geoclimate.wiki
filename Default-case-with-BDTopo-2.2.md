@@ -36,8 +36,9 @@ An example of configuration file is presented below :
         "name": "geoclimate_db_test;AUTO_SERVER=TRUE",
         "delete": true
     },
-    "input": {
-        "folder": "/home/username/Documents/Geoclimate/BD_TOPO_v2/"
+    "input": {"bdtopo_v2":	{
+        "folder": {"path": "/home/francois/Documents/Espace_geek/Geoclimate/BD_TOPO_v2/"}
+				}
     },
     "output": {
         "folder": "/tmp"
