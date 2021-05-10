@@ -52,7 +52,7 @@ An example of configuration file is presented below :
 }
 ```
 
-You can copy this example in a notebook and name it "my_first_config_file.json". Place this configuration file in the same folder than Geoclimate.jar .
+You can copy this example in a notebook and name it "my_first_config_file_osm.json". Place this configuration file in the same folder than Geoclimate.jar .
 
 ### Understand the configuration file
 
@@ -82,7 +82,7 @@ Then, you can run this command line which presents you the main options of Geocl
 
 In order to perform your first calculations with the configuration file above, use
 
-`java -jar Geoclimate.jar -f my_first_config_file.json -w OSM`
+`java -jar Geoclimate.jar -f my_first_config_file_osm.json -w OSM`
 
 where the f option is used to set the path of the configuration file.
 
@@ -98,5 +98,19 @@ When Groovy is installed, open the Groovy console using this command line in a t
 
 `groovyConsole`
 
-Once you loaded (or copy/pasted) your script, you can run it by using the shortcut `Ctrl + R`.
+In the Groovy console, you can copy/paste the following script :
+
+```json
+@GrabResolver(name='orbisgis', root='https://nexus.orbisgis.org/repository/orbisgis/')
+@Grab(group='org.orbisgis.orbisprocess', module='geoclimate', version='1.0.0-SNAPSHOT')
+
+import org.orbisgis.orbisprocess.geoclimate.Geoclimate
+
+def process = Geoclimate.OSM.workflow
+process.execute(configurationFile:'/home/username/Documents/Geoclimate/my_first_config_file_osm.json')
+```
+
+This script will run Geoclimate using the configuration file `my_first_config_file_osm.json`. 
+
+You can run your script by using the shortcut `Ctrl + R`.
 
