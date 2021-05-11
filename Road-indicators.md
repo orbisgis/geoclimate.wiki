@@ -1,4 +1,4 @@
-GeoClimate offers a processing chain to compute road traffic data based on the table Tool 2.5 (WG-AEN method) described in [Good Practice Guide for Strategic Noise Mapping and the Production of Associated Data on Noise Exposure Version 2 13th January 2006](http://sicaweb.cedex.es/docs/documentacion/Good-Practice-Guide-for-Strategic-Noise-Mapping.pdf). The chain uses the GeoClimate road layer and a configuration file that contains informations to establish relations between the WG-AEN referential and the road layer features :
+GeoClimate offers a processing chain to compute road traffic indicators based on the table Tool 2.5 (WG-AEN method) described in [Good Practice Guide for Strategic Noise Mapping and the Production of Associated Data on Noise Exposure Version 2 13th January 2006](http://sicaweb.cedex.es/docs/documentacion/Good-Practice-Guide-for-Strategic-Noise-Mapping.pdf). The chain uses the GeoClimate road layer and a configuration file that contains informations to establish relations between the WG-AEN referential and the road layer features :
 * a mapping from WG-AEN road types to the road layer types (WG type)
 * the CNOSSOS-EU pavement codes according the surface values available in the road layer (WG pavement)
 * the Tool 2.5 flow data by WG-AEN road types for the 3 periods day, night, evening (WG data flow)
@@ -8,9 +8,9 @@ GeoClimate offers a processing chain to compute road traffic data based on the t
 
 Figure 3. Processing steps to compute a road traffic flow based on WG-AEN referential 
 
-For each road geometry, the row values are wrapped to the WG-AEN referential to identify the WG type, pavement and direction.Those values are then are intersected with the WG data flow to compute the number of light and heavy vehicles per hour for the 3 time periods :  day (06:00-18:00), evening (ev) (18:00-22:00) and night (22:00-06:00).
+For each road geometry, the road layer generic fields "type", "surface", "oneway" and "maxspeed" are wrapped to the WG type, pavement and direction defined in the WG-AEN referential.Those values are then are intersected with the WG data flow to compute the number of light and heavy vehicles per hour for the 3 time periods :  day (06:00-18:00), evening (ev) (18:00-22:00) and night (22:00-06:00).
 
-The result is stored in a new layer (Road traffic) that contains for each road  : 
+The 16 resulting indicators are stored in the "road_indicators" table: 
 
 * the WG-AEN road type,
 * the pavement code,
