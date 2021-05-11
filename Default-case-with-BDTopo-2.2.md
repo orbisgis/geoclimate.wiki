@@ -14,13 +14,13 @@ You need to download Geoclimate.jar [here](https://github.com/orbisgis/geoclimat
 
 Rename the downloaded file as "Geoclimate.jar".
 
-Create a folder in your documents (for instance /home/username/Documents/Geoclimate) and place Geoclimate.jar in this folder.
+Create a folder in your documents (for instance /home/mydirectory/Geoclimate) and place Geoclimate.jar in this folder.
 
 ## Get data from BD Topo 2.2 on your computer
 
 Collect all your BD Topo 2.2 data in one single folder. The required folder are listed [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo_v2/src/test/resources/org/orbisgis/orbisprocess/geoclimate/bdtopo_v2/sample_12174).
 
-Create a subfolder (for instance /home/username/Documents/Geoclimate/BD_TOPO_v2) and place your BD Topo 2.2 data in this folder.
+Create a subfolder (for instance /home/mydirectory/Geoclimate/BD_TOPO_v2) and place your BD Topo 2.2 data in this folder.
 
 ## Create and understand a configuration file
 
@@ -37,7 +37,7 @@ An example of configuration file is presented below :
         "delete": true
     },
     "input": {"bdtopo_v2":	{
-        "folder": {"path": "/home/username/Documents/Geoclimate/BD_TOPO_v2/"}
+        "folder": {"path": "/home/mydirectory/Geoclimate/BD_TOPO_v2/"}
 				}
     },
     "output": {
@@ -67,7 +67,7 @@ The configuration file is structured in five main parts.
 
 * "geoclimatedb" manage the database that is created to run Geoclimate.
 
-* "input" specifies the input data you will use. In this example, we specify "folder" for BD Topo 2.2 version, and we specify where the BD Topo 2.2 files are located on the computer ("/home/username/Documents/Geoclimate/BD_TOPO_v2/").
+* "input" specifies the input data you will use. In this example, we specify "folder" for BD Topo 2.2 version, and we specify where the BD Topo 2.2 files are located on the computer ("/home/mydirectory/Geoclimate/BD_TOPO_v2/").
 
 * "output" specifies the format you expect for your output (here "folder") and where you want to create your output files (here in /tmp).
 
@@ -79,7 +79,7 @@ Open a Command Line Interface.
 
 Go to the folder where Geoclimate.jar is located using this command line :
 
-`cd /home/username/Documents/Geoclimate`
+`cd /home/mydirectory/Geoclimate`
 
 Then, you can run this command line which presents you the main options of Geoclimate :
 
@@ -116,7 +116,7 @@ In the Groovy console, you can copy/paste the following script :
 import org.orbisgis.orbisprocess.geoclimate.Geoclimate
 
 def process = Geoclimate.BDTOPO_V2.workflow
-process.execute(configurationFile:'/home/username/Documents/Geoclimate/my_first_config_file_bdtopov2.json')
+process.execute(configurationFile:'/home/mydirectory/Geoclimate/my_first_config_file_bdtopov2.json')
 ```
 
 This script will run Geoclimate using the configuration file `my_first_config_file_bdtopov2.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2#create-and-understand-a-configuration-file) for more explanations.
