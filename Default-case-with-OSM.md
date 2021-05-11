@@ -14,7 +14,7 @@ You need to download Geoclimate.jar [here](https://github.com/orbisgis/geoclimat
 
 Rename the downloaded file as "Geoclimate.jar".
 
-Create a folder in your documents (for instance /home/username/Documents/Geoclimate) and place Geoclimate.jar in this folder.
+Create a folder in your documents (for instance /home/mydirectory/Geoclimate) and place Geoclimate.jar in this folder.
 
 ## Create and understand the configuration file
 
@@ -74,7 +74,7 @@ On your machine, open a terminal.
 
 Go to the folder where Geoclimate.jar is located using this command line :
 
-`cd /home/username/Documents/Geoclimate`
+`cd /home/mydirectory/Geoclimate`
 
 Then, you can run this command line which presents you the main options of Geoclimate :
 
@@ -113,7 +113,7 @@ In the Groovy console, you can copy/paste the following script :
 import org.orbisgis.orbisprocess.geoclimate.Geoclimate
 
 def process = Geoclimate.OSM.workflow
-process.execute(configurationFile:'/home/username/Documents/Geoclimate/my_first_config_file_osm.json')
+process.execute(configurationFile:'/home/mydirectory/Geoclimate/my_first_config_file_osm.json')
 ```
 
 This script will run Geoclimate using the configuration file `my_first_config_file_osm.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-OSM#create-and-understand-the-configuration-file) for more explanations.
