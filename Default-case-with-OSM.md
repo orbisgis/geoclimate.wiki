@@ -92,6 +92,8 @@ If everything runs well, you will obtain a message : `The OSM workflow has been 
 
 The results of your calculations are located in you `\tmp` folder.
 
+![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/results_osm.png)
+
 # Groovy console
 
 ## Get Groovy on your computer
@@ -105,6 +107,8 @@ You need to install [Groovy](http://groovy-lang.org/install.html) 3.0.7. The eas
 When Groovy is installed, open the Groovy console using this command line in a terminal :
 
 `groovyConsole`
+
+![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307.png)
 
 In the Groovy console, you can copy/paste the following script :
 
@@ -120,6 +124,12 @@ process.execute(configurationFile:'/home/mydirectory/Geoclimate/my_first_config_
 
 This script will run Geoclimate using the configuration file `my_first_config_file_osm.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-OSM#create-and-understand-the-configuration-file) for more explanations.
 
-You can run your script by using the shortcut `Ctrl + R`.
+![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307_osm.png)
+
+You can run your script by using the shortcut `Ctrl + R` or clicking on ![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_execute.png).
+
+![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307_osm_final.png)
 
 The results of your calculations are located in you `\tmp` folder.
+
+![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/results_osm.png)
