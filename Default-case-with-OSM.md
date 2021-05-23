@@ -80,6 +80,8 @@ Then, you can run this command line which presents you the main options of Geocl
 
 `java -jar Geoclimate.jar -h`
 
+![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/geoclimate_cli.png)
+
 In order to perform your first calculations with the configuration file above, use
 
 `java -jar Geoclimate.jar -f my_first_config_file_osm.json -w OSM`
