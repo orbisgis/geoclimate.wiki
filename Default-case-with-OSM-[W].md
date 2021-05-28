@@ -26,7 +26,7 @@ An example of configuration file is presented below :
 {
     "description": "Processing OSM data",
     "geoclimatedb": {
-        "folder": "C:\temp\osm",
+        "folder": "C:\\temp",
         "name": "geoclimate_db_test;AUTO_SERVER=TRUE",
         "delete": true
     },
@@ -36,7 +36,7 @@ An example of configuration file is presented below :
         ]
     },
     "output": {
-        "folder": "C:\temp"
+        "folder": "C:\\temp"
     },
     "parameters": {
         "rsu_indicators": {
