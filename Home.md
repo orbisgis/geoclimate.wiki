@@ -10,7 +10,8 @@ GeoClimate is developed in [Groovy](https://groovy-lang.org/) language.
 
 It can be freely used either for research and education, as well as by experts in a professional use.
 
-GeoClimate is distributed under [LGPL 3](https://www.gnu.org/licenses/lgpl-3.0.en.html) license by the DECIDE GIS team of the Lab-STICC (CNRS). You are welcome:
+GeoClimate is distributed under [LGPL 3](https://www.gnu.org/licenses/lgpl-3.0.en.html) license by the DECIDE GIS team of the Lab-STICC (CNRS). 
+You are welcome:
 * to contribute to GeoClimate please visit the code source repository : https://github.com/orbisgis/geoclimate
 * to contact members of the team, use the email info@orbisgis.org or let an issue : https://github.com/orbisgis/geoclimate/issues
 
