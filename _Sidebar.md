@@ -22,8 +22,8 @@
   * [[Road indicators]]
 
 ## [[Tutorials for Linux]]
-* [[Default case with OSM]]
-* [[Default case with BDTopo 2.2]]
+* [[Default case with OSM [L] ]]
+* [[Default case with BDTopo 2.2 [L] ]]
 
 ## [[Tutorials for Windows]]
 
