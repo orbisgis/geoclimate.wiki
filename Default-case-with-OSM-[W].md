@@ -14,7 +14,7 @@ You need to download Geoclimate.jar [here](https://github.com/orbisgis/geoclimat
 
 Rename the downloaded file as "Geoclimate.jar".
 
-Create a folder in your documents (for instance /home/mydirectory/Geoclimate) and place Geoclimate.jar in this folder.
+Create a folder in your documents (for instance C:\\mydirectory\Geoclimate) and place Geoclimate.jar in this folder.
 
 ## Create and understand the configuration file
 
