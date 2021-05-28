@@ -70,11 +70,11 @@ The configuration file is structured in five main parts.
 
 ## Run Geoclimate
 
-On your machine, open a terminal. 
+On your machine, open a command prompt. 
 
 Go to the folder where Geoclimate.jar is located using this command line :
 
-`cd /home/mydirectory/Geoclimate`
+`cd mydirectory\Geoclimate`
 
 Then, you can run this command line which presents you the main options of Geoclimate :
 
@@ -90,7 +90,7 @@ where the f option is used to set the path of the configuration file.
 
 If everything runs well, you will obtain a message : `The OSM workflow has been successfully executed`
 
-The results of your calculations are located in you `\tmp` folder.
+The results of your calculations are located in you `C:\temp` folder.
 
 ![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/results_osm.png)
 
