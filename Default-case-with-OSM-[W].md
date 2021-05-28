@@ -14,7 +14,7 @@ You need to download Geoclimate.jar [here](https://github.com/orbisgis/geoclimat
 
 Rename the downloaded file as "Geoclimate.jar".
 
-Create a folder in your documents (for instance C:\\mydirectory\Geoclimate) and place Geoclimate.jar in this folder.
+Create a folder in your documents (for instance C:\mydirectory\Geoclimate) and place Geoclimate.jar in this folder.
 
 ## Create and understand the configuration file
 
@@ -26,7 +26,7 @@ An example of configuration file is presented below :
 {
     "description": "Processing OSM data",
     "geoclimatedb": {
-        "folder": "/tmp/osm",
+        "folder": "C:\temp\OSM",
         "name": "geoclimate_db_test;AUTO_SERVER=TRUE",
         "delete": true
     },
@@ -36,7 +36,7 @@ An example of configuration file is presented below :
         ]
     },
     "output": {
-        "folder": "/tmp"
+        "folder": "C:\temp"
     },
     "parameters": {
         "rsu_indicators": {
