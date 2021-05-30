@@ -98,7 +98,7 @@ The results of your calculations are located in you `C:\temp` folder.
 
 ## Get Groovy on your computer
 
-First, make sure that OpenJDK is installed in your computer.
+First, make sure that Java Development Kit (JDK) and Java Runtime Environment (JRE) are installed in your computer.
 
 You need to install [Groovy](https://groovy.apache.org/download.html) 3.0.7. 
 
