@@ -64,7 +64,7 @@ The configuration file is structured in five main parts.
 
 * "input" specifies the input data you will use. In this example, we specify "osm" for Open Street Maps, and we run Geoclimate for a small village in France called Pont-de-Veyle.
 
-* "output" specifies the format you expect for your output (here "folder") and where you want to create your output files (here in /tmp).
+* "output" specifies the format you expect for your output (here "folder") and where you want to create your output files (here in C:\\temp).
 
 * "parameters" specifies the output you want to calculate based on your reference spatial units ("rsu_indicators"). Here we calculate the LCZ, the TEB inputs and the UTRF ("indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"]). We use the simplified method to calculate the sky view factor ("svfSimplified": true) and the method to estimate the height of buildings in OSM ("estimateHeight" : true).
 
