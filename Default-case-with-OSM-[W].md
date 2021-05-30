@@ -100,13 +100,11 @@ The results of your calculations are located in you `C:\temp` folder.
 
 First, make sure that OpenJDK is installed in your computer.
 
-You need to install [Groovy](http://groovy-lang.org/install.html) 3.0.7. The easiest way is to use the The Software Development Kit Manager (SDKMAN).
+You need to install [Groovy](https://groovy.apache.org/download.html) 3.0.7. 
 
 ## Run Geoclimate
 
-When Groovy is installed, open the Groovy console using this command line in a terminal :
-
-`groovyConsole`
+When Groovy is installed, open the Groovy console using the research tool of windows :
 
 ![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307.png)
 
