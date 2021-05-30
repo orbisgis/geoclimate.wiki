@@ -14,13 +14,13 @@ You need to download Geoclimate.jar [here](https://github.com/orbisgis/geoclimat
 
 Rename the downloaded file as "Geoclimate.jar".
 
-Create a folder in your documents (for instance /home/mydirectory/Geoclimate) and place Geoclimate.jar in this folder.
+Create a folder in your documents (for instance C:\mydirectory\Geoclimate) and place Geoclimate.jar in this folder.
 
 ## Get data from BD Topo 2.2 on your computer
 
 Collect all your BD Topo 2.2 data in one single folder. The required folder are listed [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo_v2/src/test/resources/org/orbisgis/orbisprocess/geoclimate/bdtopo_v2/sample_12174).
 
-Create a subfolder (for instance /home/mydirectory/Geoclimate/BD_TOPO_v2) and place your BD Topo 2.2 data in this folder.
+Create a subfolder (for instance C:\mydirectory\Geoclimate\BD_TOPO_v2) and place your BD Topo 2.2 data in this folder.
 
 ## Create and understand a configuration file
 
@@ -32,16 +32,16 @@ An example of configuration file is presented below :
 {
     "description": "Processing BD Topo v2 data",
     "geoclimatedb": {
-        "folder": "/tmp/bd_topo_v2",
+        "folder": "C:\\temp",
         "name": "geoclimate_db_test;AUTO_SERVER=TRUE",
         "delete": true
     },
     "input": {"bdtopo_v2":	{
-        "folder": {"path": "/home/mydirectory/Geoclimate/BD_TOPO_v2/"}
+        "folder": {"path": "C:\\mydirectory\\Geoclimate\\BD_TOPO_v2"}
 				}
     },
     "output": {
-        "folder": "/tmp"
+        "folder": "C:\\temp"
     },
     "parameters": {
         "rsu_indicators": {
@@ -66,19 +66,19 @@ The configuration file is structured in five main parts.
 
 * "geoclimatedb" manage the database that is created to run Geoclimate.
 
-* "input" specifies the input data you will use. In this example, we specify "folder" for BD Topo 2.2 version, and we specify where the BD Topo 2.2 files are located on the computer ("/home/mydirectory/Geoclimate/BD_TOPO_v2/").
+* "input" specifies the input data you will use. In this example, we specify "folder" for BD Topo 2.2 version, and we specify where the BD Topo 2.2 files are located on the computer ("C:\mydirectory\Geoclimate\BD_TOPO_v2").
 
-* "output" specifies the format you expect for your output (here "folder") and where you want to create your output files (here in /tmp).
+* "output" specifies the format you expect for your output (here "folder") and where you want to create your output files (here in C:\\temp).
 
 * "parameters" specifies the output you want to calculate based on your reference spatial units ("rsu_indicators"). Here we calculate the LCZ, the TEB inputs and the UTRF ("indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"]). We use the simplified method to calculate the sky view factor ("svfSimplified": true).
 
 ## Run Geoclimate
 
-Open a Command Line Interface. 
+On your machine, open a command prompt. 
 
 Go to the folder where Geoclimate.jar is located using this command line :
 
-`cd /home/mydirectory/Geoclimate`
+`cd mydirectory\Geoclimate`
 
 Then, you can run this command line which presents you the main options of Geoclimate :
 
@@ -92,7 +92,7 @@ In order to perform your first calculations with the configuration file above, u
 
 If everything runs well, you will obtain a message : `The BDTOPO_V2.2 workflow has been successfully executed`
 
-The results of your calculations are located in you `\tmp` folder.
+The results of your calculations are located in you `C:\temp` folder.
 
 ![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/results_bdtopov2.png)
 
@@ -100,15 +100,13 @@ The results of your calculations are located in you `\tmp` folder.
 
 ## Get Groovy on your computer
 
-First, make sure that OpenJDK is installed in your computer.
+First, make sure that Java Development Kit (JDK) and Java Runtime Environment (JRE) are installed in your computer.
 
-You need to install [Groovy](http://groovy-lang.org/install.html) 3.0.7. The easiest way is to use the The Software Development Kit Manager (SDKMAN).
+You need to install [Groovy](https://groovy.apache.org/download.html) 3.0.7, using for instance this [link](https://groovy.jfrog.io/artifactory/dist-release-local/groovy-windows-installer/groovy-3.0.7/).
 
 ## Run Geoclimate
 
-When Groovy is installed, open the Groovy console using this command line in a terminal :
-
-`groovyConsole`
+When Groovy is installed, open the Groovy console using the research tool of windows :
 
 ![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307.png)
 
@@ -121,7 +119,7 @@ In the Groovy console, you can copy/paste the following script :
 import org.orbisgis.orbisprocess.geoclimate.Geoclimate
 
 def process = Geoclimate.BDTOPO_V2.workflow
-process.execute(configurationFile:'/home/mydirectory/Geoclimate/my_first_config_file_bdtopov2.json')
+process.execute(configurationFile:'C:\\mydirectory\\Geoclimate\\my_first_config_file_bdtopov2.json')
 ```
 
 This script will run Geoclimate using the configuration file `my_first_config_file_bdtopov2.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2#create-and-understand-a-configuration-file) for more explanations.
@@ -132,6 +130,6 @@ You can run your script by using the shortcut `Ctrl + R` or clicking on ![](http
 
 ![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307_bdtopov2_final.png)
 
-The results of your calculations are located in you `\tmp` folder.
+The results of your calculations are located in you `C:\temp` folder.
 
 ![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/results_bdtopov2.png)
