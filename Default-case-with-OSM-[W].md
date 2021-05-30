@@ -100,7 +100,7 @@ The results of your calculations are located in you `C:\temp` folder.
 
 First, make sure that Java Development Kit (JDK) and Java Runtime Environment (JRE) are installed in your computer.
 
-You need to install [Groovy](https://groovy.apache.org/download.html) 3.0.7. 
+You need to install [Groovy](https://groovy.apache.org/download.html) 3.0.7, using for instance this [link](https://groovy.jfrog.io/artifactory/dist-release-local/groovy-windows-installer/groovy-3.0.7/)
 
 ## Run Geoclimate
 
@@ -117,7 +117,7 @@ In the Groovy console, you can copy/paste the following script :
 import org.orbisgis.orbisprocess.geoclimate.Geoclimate
 
 def process = Geoclimate.OSM.workflow
-process.execute(configurationFile:'/home/mydirectory/Geoclimate/my_first_config_file_osm.json')
+process.execute(configurationFile:'C:\\mydirectory\Geoclimate\my_first_config_file_osm.json')
 ```
 
 This script will run Geoclimate using the configuration file `my_first_config_file_osm.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-OSM#create-and-understand-the-configuration-file) for more explanations.
@@ -128,6 +128,6 @@ You can run your script by using the shortcut `Ctrl + R` or clicking on ![](http
 
 ![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307_osm_final.png)
 
-The results of your calculations are located in you `\tmp` folder.
+The results of your calculations are located in you `C:\temp` folder.
 
 ![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/results_osm.png)
