@@ -9,4 +9,4 @@ GeoClimate are organized in 3 modules (Figure 1).
 
 ![GeoClimate modules implementation](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_implementation.png)
 
-Figure 1. The main GeoClimate modules
+Figure 1. The GeoClimate modules
