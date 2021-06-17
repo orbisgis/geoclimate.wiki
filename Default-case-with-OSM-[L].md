@@ -43,6 +43,21 @@ An example of configuration file is presented below :
             "svfSimplified": true,
             "estimateHeight": true
         }
+        "grid_indicators": {
+            "x_size": 100,
+	    "y_size": 100,
+	    "rowCol": false,
+	    "output" : "geojson",
+	    "indicators" :[
+                 "BUILDING_FRACTION", 
+                 "BUILDING_HEIGHT", 
+                 "WATER_FRACTION",
+                 "VEGETATION_FRACTION", 
+                 "ROAD_FRACTION", 
+                 "IMPERVIOUS_FRACTION", 
+                 "LCZ_FRACTION"
+             ]
+         }
     }
 }
 ```
