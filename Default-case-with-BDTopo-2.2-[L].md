@@ -31,11 +31,6 @@ An example of configuration file is presented below :
 ```json
 {
     "description": "Processing BD Topo v2 data",
-    "geoclimatedb": {
-        "folder": "/tmp/bd_topo_v2",
-        "name": "geoclimate_db_test;AUTO_SERVER=TRUE",
-        "delete": true
-    },
     "input": {"bdtopo_v2":	{
         "folder": {"path": "/home/mydirectory/Geoclimate/BD_TOPO_v2/"}
 				}
@@ -60,11 +55,9 @@ You can copy this example in a notebook and name it "my_first_config_file_bdtopo
 
 ### Understand the configuration file
 
-The configuration file is structured in five main parts.
+The configuration file is structured in four main parts.
 
 * "description" is a character string that describes your process. You can name your process here.
-
-* "geoclimatedb" manage the database that is created to run Geoclimate.
 
 * "input" specifies the input data you will use. In this example, we specify "folder" for BD Topo 2.2 version, and we specify where the BD Topo 2.2 files are located on the computer ("/home/mydirectory/Geoclimate/BD_TOPO_v2/").
 
