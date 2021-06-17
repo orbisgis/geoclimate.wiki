@@ -25,11 +25,6 @@ An example of configuration file is presented below :
 ```json
 {
     "description": "Processing OSM data",
-    "geoclimatedb": {
-        "folder": "C:\\temp",
-        "name": "geoclimate_db_test;AUTO_SERVER=TRUE",
-        "delete": true
-    },
     "input": {
         "osm": [
             "Pont-de-Veyle"
@@ -56,11 +51,9 @@ You can copy this example in a notebook and name it "my_first_config_file_osm.js
 
 ### Understand the configuration file
 
-The configuration file is structured in five main parts.
+The configuration file is structured in four main parts.
 
 * "description" is a text that describes your process. You can name your process here.
-
-* "geoclimatedb" is used to configure the local H2GIS database used by Geoclimate to run the processes.
 
 * "input" specifies the input data you will use. In this example, we specify "osm" for Open Street Maps, and we run Geoclimate for a small village in France called Pont-de-Veyle.
 
