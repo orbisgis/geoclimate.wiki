@@ -42,7 +42,7 @@ An example of configuration file is presented below :
             ],
             "svfSimplified": true,
             "estimateHeight": true
-        }
+        },
         "grid_indicators": {
             "x_size": 100,
 	    "y_size": 100,
