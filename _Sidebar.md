@@ -31,9 +31,9 @@
 
 ## [[Gallery]]
 
-## [[Download]]
-* [[Geoclimate for Command Line Interface ]]
-* [[Integrate Geoclimate in your libraries]]
+## [[Download GeoClimate]]
+* [[for Command Line Interface ]]
+* [[for integration in your libraries]]
 
 ## [[Coding implementation]]
 
