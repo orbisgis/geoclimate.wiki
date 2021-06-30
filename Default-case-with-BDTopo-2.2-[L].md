@@ -43,7 +43,7 @@ An example of configuration file is presented below :
             "indicatorUse": [
                 "LCZ",
                 "TEB",
-                "URBAN_TYPOLOGY"
+                "UTRF"
             ],
             "svfSimplified": true
         },
@@ -74,13 +74,13 @@ The configuration file is structured in four main parts.
 
 * "description" is a character string that describes your process. You can name your process here.
 
-* "input" specifies the input data you will use. In this example, we specify "folder" for BD Topo 2.2 version, and we specify where the BD Topo 2.2 files are located on the computer ("/home/mydirectory/Geoclimate/BD_TOPO_v2/").
+* "input" specifies the input data you will use. In this example, we specify "folder" for BDTopo 2.2 version, and we specify where the BD Topo 2.2 files are located on the computer ("/home/mydirectory/Geoclimate/BD_TOPO_v2/").
 
 * "output" specifies the format you expect for your output (here "folder") and where you want to create your output files (here in /tmp).
 
 * "parameters" specifies the output you want to calculate based on your reference spatial units ("rsu_indicators") or on a grid ("grid_indicators"). 
 
-* At RSU scale, we calculate the LCZ, the TEB inputs and the UTRF ("indicatorUse": ["LCZ", "TEB", "URBAN_TYPOLOGY"]). We use the simplified method to calculate the sky view factor ("svfSimplified": true).
+* At RSU scale, we calculate the LCZ, the TEB inputs and the UTRF ("indicatorUse": ["LCZ", "TEB", "UTRF"]). We use the simplified method to calculate the sky view factor ("svfSimplified": true).
 
 * With the grid approach, we specify the grid dimensions in meters ("x_size" and "y_size") and the output format ("output" : "geojson"). Then, we specify the indicators we want to calculate for each cell of the grid ("BUILDING_FRACTION", "BUILDING_HEIGHT", "WATER_FRACTION", "VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION", "LCZ_FRACTION").
 
