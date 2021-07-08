@@ -31,6 +31,8 @@
 * [[Default case with BDTopo 2.2]]
 * [[Bounding box case [W] ]]
 
+## [[Frequently Asked Questions]]
+
 ## [[Gallery]]
 
 ## [[Download]]
