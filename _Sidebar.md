@@ -24,10 +24,12 @@
 ## [[Tutorials for Linux]]
 * [[Default case with OSM [L] ]]
 * [[Default case with BDTopo 2.2 [L] ]]
+* [[Bounding box case [L] ]]
 
 ## [[Tutorials for Windows]]
 * [[Default case with OSM [W] ]]
 * [[Default case with BDTopo 2.2]]
+* [[Bounding box case [W] ]]
 
 ## [[Gallery]]
 
