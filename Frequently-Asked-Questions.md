@@ -11,7 +11,7 @@ See https://docs.oracle.com/cd/E15523_01/web.1111/e13814/jvm_tuning.htm#PERFM160
 
 
 
-**How GeoClimate with proxy configuration** 
+**How to use GeoClimate with proxy configuration** 
 
 Depending on networking environments, particularly corporate ones, you must have to deal with proxy configuration.
 
