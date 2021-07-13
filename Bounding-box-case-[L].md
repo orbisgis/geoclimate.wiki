@@ -2,7 +2,7 @@
 
 # Bounding box method with OSM
 
-In the default case, the area of interest in specified using a city name. You also have the possibility to calculate all the GeoClimate outputs inside a given rectangle (i.e. a bounding box).
+In the default case, the area of interest is specified using a city name. You also have the possibility to calculate all the GeoClimate outputs inside a given rectangle (i.e. a bounding box).
 
 The configuration file below use this bounding box method with OSM. 
 
