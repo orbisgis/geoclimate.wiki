@@ -49,7 +49,7 @@ The only difference with the default case is that geographic coordinates replace
     }
 }
 ```
-In order to determinate the coordinates of your bounding box, you can use the [bboxfinder](http://bboxfinder.com/) website. Make sure your coordinate are in latitude / longitude ("Lat / Lng") format. You can choose the coordinate options on the bottom right of the bboxfinder website.
+In order to determinate the coordinates of your bounding box, you can use the [bboxfinder](http://bboxfinder.com/) website. Make sure your coordinates are in latitude / longitude ("Lat / Lng") format. You can choose the coordinates options on the bottom right of the bboxfinder website.
 
 
 # Bounding box method with BDTOPO v2.2
