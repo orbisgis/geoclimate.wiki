@@ -118,9 +118,9 @@ In the Groovy console, you can copy/paste the following script :
 
 ```groovy
 @GrabResolver(name='orbisgis', root='https://nexus.orbisgis.org/repository/orbisgis/')
-@Grab(group='org.orbisgis.orbisprocess', module='geoclimate', version='1.0.0-SNAPSHOT')
+@Grab(group='org.orbisgis.geoclimate', module='geoclimate', version='1.0.0-SNAPSHOT')
 
-import org.orbisgis.orbisprocess.geoclimate.Geoclimate
+import org.orbisgis.geoclimate.Geoclimate
 
 def process = Geoclimate.OSM.workflow
 process.execute(configurationFile:'C:\\mydirectory\\Geoclimate\\my_first_config_file_osm.json')
