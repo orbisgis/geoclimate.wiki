@@ -56,7 +56,8 @@ In order to determine the coordinates of your bounding box, you can use the [bbo
 
 The configuration file below uses a bounding box method with BDTOPO v2.2.
 
-This bounding box represents the envelop of the city of Redon.
+This bounding box represents the envelope of the city of Redon.
+The coordinates of the envelope are expressed as [minY, minX, maxY, maxX].
 
 Note that the projection system here is 2154 and not "Lat / Lng" anymore.
 
