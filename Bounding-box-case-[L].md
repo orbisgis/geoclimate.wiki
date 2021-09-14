@@ -4,6 +4,8 @@ In the default case, the area of interest is specified using a city name. You al
 
 The only difference with the default case is that geographic coordinates replace the city name. All the other elements of the configuration file remain unchanged.
 
+The coordinates of the bounding box are expressed as [minY, minX, maxY, maxX].
+
 # Bounding box method with OSM
 
 A bounding box has been determined for the city of Pont-de-Veyle, with the following coordinates : 46.257330,4.870033,46.269970,4.905224
@@ -57,8 +59,6 @@ In order to determine the coordinates of your bounding box, you can use the [bbo
 The configuration file below uses a bounding box method with BDTOPO v2.2.
 
 This bounding box represents the envelope of the city of Redon.
-
-The coordinates of the envelope are expressed as [minY, minX, maxY, maxX].
 
 Note that the EPSG code for the projection system here is 2154 and not "Lat / Lon" anymore.
 
