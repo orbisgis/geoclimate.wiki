@@ -49,7 +49,7 @@ The configuration file below uses this bounding box method with OSM.
     }
 }
 ```
-In order to determine the coordinates of your bounding box, you can use the [bboxfinder](http://bboxfinder.com/) website. Make sure your coordinates are in latitude / longitude ("Lat / Lng") format. You can choose the coordinates options on the bottom right of the bboxfinder website.
+In order to determine the coordinates of your bounding box, you can use the [bboxfinder](http://bboxfinder.com/) website. Make sure your coordinates are in latitude / longitude ("Lat / Lon") format. You can choose the coordinates options on the bottom right of the bboxfinder website.
 
 
 # Bounding box method with BDTOPO v2.2
@@ -60,7 +60,7 @@ This bounding box represents the envelope of the city of Redon.
 
 The coordinates of the envelope are expressed as [minY, minX, maxY, maxX].
 
-Note that the EPSG code for the projection system here is 2154 and not "Lat / Lng" anymore.
+Note that the EPSG code for the projection system here is 2154 and not "Lat / Lon" anymore.
 
 
 ```json
