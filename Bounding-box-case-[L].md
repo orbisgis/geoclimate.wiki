@@ -60,7 +60,7 @@ This bounding box represents the envelope of the city of Redon.
 
 The coordinates of the envelope are expressed as [minY, minX, maxY, maxX].
 
-Note that the projection system here is 2154 and not "Lat / Lng" anymore.
+Note that the EPSG code for the projection system here is 2154 and not "Lat / Lng" anymore.
 
 
 ```json
