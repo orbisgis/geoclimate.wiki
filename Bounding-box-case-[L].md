@@ -65,7 +65,7 @@ Note that the EPSG code for the projection system here is 2154 and not "Lat / Lo
 
 ```json
 {
-    "description": "Processing OSM data",
+    "description": "Processing BDTopo v 2.2 data",
     "input": {
         "bdtopo_v2": {
             "folder": {
