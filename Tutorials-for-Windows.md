@@ -6,4 +6,4 @@ Several tutorials are **under construction** for Windows 10. Please select a tut
 
 |   Actions   |  OpenStreetMap   |   BDTopo 2.2 version | 
 | :---------: | :-----------------: | :-------------------: | 
-| Default case : Calculate LCZ, TEB inputs and UTRF | [CLI]() / [Groovy]() |    [CLI]() / [Groovy]()     | 
+| Default case : Calculate LCZ, TEB inputs and UTRF | [CLI](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-OSM-%5BW%5D#command-line-interface) / [Groovy](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-OSM-%5BW%5D#groovy-console) |    [CLI](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2-%5BW%5D#command-line-interface) / [Groovy](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2-%5BW%5D#groovy-console)     | 
