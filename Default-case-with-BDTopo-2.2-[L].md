@@ -132,7 +132,7 @@ In the Groovy console, you can copy/paste the following script :
 
 import org.orbisgis.geoclimate.Geoclimate
 
-def process = Geoclimate.BDTOPO_V2.workflow
+def process = Geoclimate.BDTopo_V2.workflow
 process.execute(configurationFile:'/home/mydirectory/Geoclimate/my_first_config_file_bdtopov2.json')
 ```
 
