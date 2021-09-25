@@ -27,7 +27,7 @@
 * [[Bounding box case (L)]]
 
 ## [[Tutorials for Windows]]
-* [[Default case with OSM (W)]]
+* [[Default case with OSM (W)] [Default case with OSM for Windows]]
 * [[Default case with BDTopo 2.2 (W)]]
 * [[Bounding box case (W)]]
 
