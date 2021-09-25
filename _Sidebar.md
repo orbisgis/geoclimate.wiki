@@ -23,7 +23,7 @@
 
 ## [[Tutorials for Linux]]
 * [[Default case with OSM (L)]]
-* [[Default case with BDTopo 2.2 [L] ]]
+* [[Default case with BDTopo 2.2 (L)]]
 * [[Bounding box case [L] ]]
 
 ## [[Tutorials for Windows]]
