@@ -23,7 +23,7 @@
 
 ## [[Tutorials for Linux]]
 * [Default case with OSM](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-OSM-for-Linux)
-* [[Default case with BDTopo 2.2 (L)]]
+* [Default case with BDTopo 2.2](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2-for-Linux)
 * [[Bounding box case (L)]]
 
 ## [[Tutorials for Windows]]
