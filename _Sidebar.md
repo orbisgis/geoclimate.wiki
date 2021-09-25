@@ -29,7 +29,7 @@
 ## [[Tutorials for Windows]]
 * [Default case with OSM](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-OSM-for-Windows)
 * [Default case with BDTopo 2.2](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2-for-Windows)
-* [[Bounding box case (W)]]
+* [Bounding box case](https://github.com/orbisgis/geoclimate/wiki/Bounding-box-case-for-Windows)
 
 ## [[Frequently Asked Questions]]
 
