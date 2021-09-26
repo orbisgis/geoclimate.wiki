@@ -96,7 +96,7 @@ Then, you can run this command line which presents you the main options of Geocl
 
 `java -jar Geoclimate.jar -h`
 
-![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/geoclimate_cli.png)
+![Groovy CLI](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/geoclimate_cli.png)
 
 In order to perform your first calculations with the configuration file above, use
 
@@ -106,7 +106,7 @@ If everything runs well, you will obtain a message : `The BDTOPO_V2.2 workflow h
 
 The results of your calculations are located in you `\tmp` folder.
 
-![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/results_bdtopov2.png)
+![Results BDTopo](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/results_bdtopov2.png)
 
 # Groovy console
 
@@ -122,7 +122,7 @@ When Groovy is installed, open the Groovy console using this command line in a t
 
 `groovyConsole`
 
-![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307.png)
+![Groovy Console](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307.png)
 
 In the Groovy console, you can copy/paste the following script :
 
@@ -138,12 +138,12 @@ process.execute(configurationFile:'/home/mydirectory/Geoclimate/my_first_config_
 
 This script will run Geoclimate using the configuration file `my_first_config_file_bdtopov2.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2#create-and-understand-a-configuration-file) for more explanations.
 
-![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307_bdtopov2.png)
+![Groovy BDTopo](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307_bdtopov2.png)
 
-You can run your script by using the shortcut `Ctrl + R` or clicking on ![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_execute.png).
+You can run your script by using the shortcut `Ctrl + R` or clicking on ![Execute](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_execute.png).
 
-![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307_bdtopov2_final.png)
+![Final BDTopo](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_307_bdtopov2_final.png)
 
 The results of your calculations are located in you `\tmp` folder.
 
-![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/results_bdtopov2.png)
+![Results BDTopo end](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/results_bdtopov2.png)
