@@ -128,6 +128,6 @@ process.execute(configurationFile:'C:\\mydirectory\\Geoclimate\\my_first_config_
 
 This script will run Geoclimate using the configuration file `my_first_config_file_osm.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-OSM#create-and-understand-the-configuration-file) for more explanations.
 
-You can run your script by using the shortcut `Ctrl + R` or clicking on ![](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_execute.png).
+You can run your script by using the shortcut `Ctrl + R` or clicking on ![Groovy execute](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/images/groovy_console_execute.png).
 
 The results of your calculations are located in you `C:\temp` folder.
