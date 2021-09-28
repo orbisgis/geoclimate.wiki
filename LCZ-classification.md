@@ -1,3 +1,5 @@
+**WARNING: The article describing the full method of the LCZ attribution is currently under writing. You will soon find more informations on the [References](https://github.com/orbisgis/geoclimate/wiki/References) page.**
+
 GeoClimate computes the Local Climate Zones (LCZ) at the RSU's scale.
 
 The LCZ, introduced by *Stewart* & *Oke* ([2012](http://journals.ametsoc.org/doi/abs/10.1175/BAMS-D-11-00019.1), [2014](http://onlinelibrary.wiley.com/doi/10.1002/joc.3746/abstract)), is a classification scheme used to segment the climate area's of cities( and other).
@@ -6,11 +8,12 @@ The LCZ, introduced by *Stewart* & *Oke* ([2012](http://journals.ametsoc.org/doi
 
 A LCZ type is assigned to a RSU. This "assignment" is performed according to the 7 indicators used for LCZ classification (`sky_view_factor`, `aspect_ratio`, `building_surface_fraction`, `impervious_surface_fraction`, `pervious_surface_fraction`, `height_of_roughness_elements` and `terrain_roughness_class`). Each LCZ type has a given range for each of the 7 indicators. Then the method to find the LCZ type that is the most appropriate for a given RSU is based on the minimum distance (`MIN_DISTANCE`) to each LCZ (in the 7 dimensions space). In order to calculate this distance, each dimension is normalized according to the mean and the standard deviation (or median and absolute median deviation) of the interval values. Some of the indicators may be more important (or reliable) than the other for the LCZ identification. In order to manage this point, a map containing weights may be passed and will be used to multiply the distance due to a given indicator.
 
-The distance of each RSU to each of the LCZ types is calculated in the normalized interval. The two LCZ types being the closest to the RSU indicators (`LCZ_PRIMARY` and `LCZ_SECONDARY`) are associated to this RSU. An indicator of uncertainty based on the *Perkin Skill Score* (`PSS`) method is also associated to this "assignment".
+The distance of each RSU to each of the LCZ types is calculated in the normalized interval. The two LCZ types being the closest to the RSU indicators (`LCZ_PRIMARY` and `LCZ_SECONDARY`) are associated to this RSU. Three indicators are also used to show the degree of certainty of the allocated LCZ class:
+- *MIN_DISTANCE*: it is the distance from a RSU point to the closest LCZ type (the lower the more certain the LCZ_PRIMARY value)
+- *LCZ_UNIQUENESS_VALUE*: indicates how sure is the LCZ type attributed as primary value (the closest from 1 the more certain the LCZ_PRIMARY value)
+- *LCZ_EQUALITY_VALUE*: indicates whether the LCZ type of a RSU could be any LCZ type (the closest from 0 the more certain the LCZ_PRIMARY value).
 
-
-
-The LCZ classification source code is available [here](https://github.com/orbisgis/geoclimate/blob/v1.0.0-RC1/geoindicators/src/main/groovy/org/orbisgis/orbisprocess/geoclimate/geoindicators/TypologyClassification.groovy).
+Note that this method is only valid for most of the built LCZ types. For LCZ types 8, 10 and all land-cover LCZ types, the method is slightly different and will be further described in the article available soon in the [References](https://github.com/orbisgis/geoclimate/wiki/References) page (the LCZ classification source code is available [here](https://github.com/orbisgis/geoclimate/blob/v1.0.0-RC1/geoindicators/src/main/groovy/org/orbisgis/orbisprocess/geoclimate/geoindicators/TypologyClassification.groovy) for those who can not wait).
 
 ## Output LCZ layer
 
@@ -21,7 +24,8 @@ The LCZ classification source code is available [here](https://github.com/orbisg
 | LCZ_PRIMARY                                                       | integer          | Main LCZ type                |
 | LCZ_SECONDARY                                                       | integer          | Secondary LCZ type           |
 | MIN_DISTANCE                                               | double precision | Minimum distance to each LCZ |
-| PSS                                                        | double precision | *Perkin Skill Score*         |
+| LCZ_UNIQUENESS_VALUE                                       | double precision | Indicates how unique is the attributed LCZ type         |
+| LCZ_EQUALITY_VALUE                                       | double precision | indicates whether the LCZ type of a RSU could be any LCZ type         |
 
 
 
