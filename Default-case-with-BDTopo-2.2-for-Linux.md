@@ -127,8 +127,8 @@ When Groovy is installed, open the Groovy console using this command line in a t
 In the Groovy console, you can copy/paste the following script :
 
 ```groovy
-@GrabResolver(name='orbisgis', root='https://nexus.orbisgis.org/repository/orbisgis/')
-@Grab(group='org.orbisgis.geoclimate', module='geoclimate', version='1.0.0-SNAPSHOT')
+@GrabResolver(name='orbisgis', root='https://oss.sonatype.org/content/repositories/snapshots')
+@Grab(group='org.orbisgis.geoclimate', module='geoclimate', version='0.0.2-SNAPSHOT')
 
 import org.orbisgis.geoclimate.Geoclimate
 
