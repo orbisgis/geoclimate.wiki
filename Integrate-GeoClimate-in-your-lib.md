@@ -7,14 +7,14 @@ Set in your pom the following information
 <dependency>
   <groupId>org.orbisgis.orbisprocess</groupId>
   <artifactId>geoclimate</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
+  <version>0.0.2-SNAPSHOTT</version>
 </dependency
 </dependencies>
 
 <repositories>
-        <repository>
+         <repository>
             <id>orbisgis-release</id>
-            <url>http://nexus.orbisgis.org/repository/orbisgis-release</url>
+            <url>https://oss.sonatype.org/content/repositories/releases/</url>
             <snapshots>
                 <enabled>false</enabled>
             </snapshots>
@@ -24,10 +24,10 @@ Set in your pom the following information
         </repository>
         <repository>
             <id>orbisgis-snapshot</id>
-            <url>http://nexus.orbisgis.org/repository/orbisgis-snapshot</url>
+            <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
             <snapshots>
-                <enabled>true</enabled>
                 <updatePolicy>always</updatePolicy>
+                <enabled>true</enabled>
             </snapshots>
             <releases>
                 <enabled>false</enabled>
