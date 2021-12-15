@@ -1,4 +1,4 @@
-For advanced users or developers, GeoClimate and its dependencies can be grabbed from our [Nexus repository](https://nexus.orbisgis.org) using Maven.
+For advanced users or developers, GeoClimate and its dependencies can be grabbed from [https://oss.sonatype.org](https://oss.sonatype.org) using Maven.
 
 Set in your pom the following information
 
