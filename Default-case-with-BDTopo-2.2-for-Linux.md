@@ -18,7 +18,7 @@ Create a folder in your documents (for instance /home/mydirectory/Geoclimate) an
 
 ## Get data from BD Topo 2.2 on your computer
 
-Collect all your BD Topo 2.2 data in one single folder. The required files are listed [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo_v2/src/test/resources/org/orbisgis/geoclimate/bdtopo_v2/sample_12174).
+Collect all your BD Topo 2.2 data in one single folder. The required files are the ones listed [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo_v2/src/test/resources/org/orbisgis/geoclimate/bdtopo_v2/sample_12174) plus the layers "PISTE_AERODROME", "RESERVOIR", "SURFACE_ACTIVITE", "SURFACE_ROUTE" (for each layer, the '.dbf', '.shp', '.shx' and '.shp' formats are needed).
 
 Create a subfolder (for instance /home/mydirectory/Geoclimate/BD_TOPO_v2) and place your BD Topo 2.2 data in this folder.
 
