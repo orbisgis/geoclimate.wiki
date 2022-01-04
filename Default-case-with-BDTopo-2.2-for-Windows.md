@@ -32,7 +32,8 @@ An example of configuration file is presented below :
 {
     "description": "Processing BD Topo v2 data",
     "input": {"bdtopo_v2":	{
-        "folder": {"path": "C:\\mydirectory\\Geoclimate\\BD_TOPO_v2"}
+        "folder": {"path": "C:\\mydirectory\\Geoclimate\\BD_TOPO_v2",
+                   "id_zones":["12174"]}
 				}
     },
     "output": {
@@ -74,7 +75,7 @@ The configuration file is structured in four main parts.
 
 * "description" is a character string that describes your process. You can name your process here.
 
-* "input" specifies the input data you will use. In this example, we specify "folder" for BD Topo 2.2 version, and we specify where the BD Topo 2.2 files are located on the computer ("C:\mydirectory\Geoclimate\BD_TOPO_v2").
+* "input" specifies the input data you will use. In this example, we specify "folder" for BDTopo 2.2 version, where the BD Topo 2.2 files are located on the computer ("/home/mydirectory/Geoclimate/BD_TOPO_v2/") and which communes (insee codes) should be run. If you want all communes of your data to be run, remove "id_zones":["12174"].
 
 * "output" specifies the format you expect for your output (here "folder") and where you want to create your output files (here in C:\\temp).
 
