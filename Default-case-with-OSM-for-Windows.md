@@ -26,7 +26,7 @@ An example of configuration file is presented below :
 {
     "description": "Processing OSM data",
     "input": {
-        "osm": [
+        "locations": [
             "Pont-de-Veyle"
         ]
     },
