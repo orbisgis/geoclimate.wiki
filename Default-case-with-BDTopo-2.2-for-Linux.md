@@ -31,11 +31,11 @@ An example of configuration file is presented below :
 ```json
 {
     "description": "Processing BD Topo v2 data",
-    "input": {"bdtopo_v2":	{
+    "input": {
         "folder": {"path": "/home/mydirectory/Geoclimate/BD_TOPO_v2/",
-                   "id_zones":["12174"]
+                   "locations":["12174"]
                    }
-				}
+				
     },
     "output": {
         "folder": "/tmp"
