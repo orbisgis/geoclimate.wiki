@@ -16,7 +16,7 @@ The configuration file below uses this bounding box method with OSM.
 {
     "description": "Processing OSM data",
     "input": {
-        "osm": [
+        "locations": [
             [46.257330,4.870033,46.269970,4.905224]
         ]
     },
@@ -67,10 +67,9 @@ Note that the EPSG code for the projection system here is 2154 and not "Lat / Lo
 {
     "description": "Processing BDTopo v 2.2 data",
     "input": {
-        "bdtopo_v2": {
             "folder": {
                 "path": "C:\\home\\mydirectory\\Geoclimate\\BD_TOPO_v2\\",
-                "id_zones": [
+                "locations": [
                     [
                         6737756.724564202,
                         316124.01010211144,
@@ -78,8 +77,7 @@ Note that the EPSG code for the projection system here is 2154 and not "Lat / Lo
                         321921.09550058335
                     ]
                 ]
-            }
-        }
+            }        
     },
     "output": {
         "folder": "C:\\temp"
