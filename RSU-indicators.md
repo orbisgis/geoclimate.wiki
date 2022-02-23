@@ -353,7 +353,7 @@ Using a grid of regular points, the density of points used for the calculation a
 
 ### `VEGETATION_FRACTION_URB`
 
-**Description**: Road fraction used for the UTRF classification.
+**Description**: Vegetation fraction used for the UTRF classification.
 
 **Method**:  `SUM(High_veg_Area without superimposition + High_veg_Area superimposing all other layers + Low_veg_area without superimposition) / RSU_Area`
 
