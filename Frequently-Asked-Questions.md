@@ -9,9 +9,19 @@ java -Xmx1024m -jar geoclimate.jar -f myconfigFile.json
 ```
 See https://docs.oracle.com/cd/E15523_01/web.1111/e13814/jvm_tuning.htm#PERFM160
 
+### How to increase the size of the data downloaded from OSM ?
+In the "input" section of your configuration file, you need to add the "timeout", "maxsize" and "area" keywords and the corresponding value of your choice:
+```json 
+"input" : [
+                        "locations" : ["Pont-de-Veyle"],
+                        "timeout" : 900,
+                        "maxsize":1073741824,
+                        "area": 1000
+]
+```
+For more information about "timeout" and "maxsize" keywords, have a look [here](https://github.com/orbisgis/geoclimate/pull/680) and for "area" look [here](https://github.com/orbisgis/geoclimate/pull/667).
 
-
-### How to use GeoClimate with proxy configuration
+### How to use GeoClimate with proxy configuration ?
 
 Depending on networking environments, particularly corporate ones, you must have to deal with proxy configuration.
 
