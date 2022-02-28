@@ -137,3 +137,11 @@ The table `building_indicators` contains the initial informations being in the i
 **Method**: The building volume is calculated considering that all buildings have either horizontal or gable roofs. In this case, the building volume can be calculated using the following equation: 
 
 → `Area * ((Wall height + Roof height)/2)`
+
+
+### `POP`
+
+**Description**: Number of people according the building's floor area.
+
+**Method**: `This indicator estimates the number of people using a census count population table currently extracted from the https://www.worldpop.org website. It uses a gridded population layer at 100 meters resolution. 
+The population is only estimated for the types building and residential. `
