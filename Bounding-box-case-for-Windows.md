@@ -17,7 +17,7 @@ The configuration file below uses this bounding box method with OSM.
     "description": "Processing OSM data",
     "input": {
         "locations": [
-            [46.257330,4.870033,46.269970,4.905224]
+            [[46.257330,4.870033,46.269970,4.905224]]
         ]
     },
     "output": {
