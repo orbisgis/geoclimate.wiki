@@ -33,7 +33,7 @@ Note that this method is only valid for most of the built LCZ types. For LCZ typ
 
 Each LCZ value is encoded using the following Type code.
 
-For each of them, we give the LCZ class name and an hexadecimal color code to build map (default .sld file format can be downloaded at [this adress](https://github.com/maxcollombin/geoclimate/tree/deddb11d2796b7d17eb7fca9b1424ac29d5df75d/geoindicators/src/main/resources/styles)).
+For each of them, we give the LCZ class name and an hexadecimal color code to build map (default .sld file format can be downloaded at [this adress](https://github.com/orbisgis/geoclimate/tree/master/geoindicators/src/main/resources/styles)).
 
 | Type  |       Type definition       |                       Hexa Color code                        |
 | :---: | :-------------------------: | :----------------------------------------------------------: |
