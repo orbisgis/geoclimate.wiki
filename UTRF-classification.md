@@ -1,6 +1,6 @@
 Based on ([Tornay *et al*. 2017](https://doi.org/10.1016/j.uclim.2017.03.002)) method, GeoClimate classifies the RSU areas according urban classes. 
 
-The Urban Typology by Random Forest (UTRF) is defined in table below with a proposed color to map them.
+The Urban Typology by Random Forest (UTRF) is defined in table below with a proposed color to map them (default .sld file format can be downloaded at [this adress](https://github.com/orbisgis/geoclimate/tree/master/geoindicators/src/main/resources/styles)).
 
 |  Type   |            Type definition            |                       Hexa Color code                        |
 | :-----: | :-----------------------------------: | :----------------------------------------------------------: |
