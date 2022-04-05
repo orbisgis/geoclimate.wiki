@@ -70,7 +70,7 @@ The configuration file is structured in four main parts.
 
 * "description" is a text that describes your process. You can name your process here.
 
-* "input" specifies the input data you will use. In this example, we specify "osm" for OpenStreetMap, and we run Geoclimate for a small village in France called Pont-de-Veyle.
+* "input" specifies the input data you will use. In this example, we run Geoclimate for a small village in France called Pont-de-Veyle.
 
 * "output" specifies the format you expect for your output (here "folder") and where you want to create your output files (here in /tmp).
 
