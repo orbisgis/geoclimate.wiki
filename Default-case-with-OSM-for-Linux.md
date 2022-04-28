@@ -55,6 +55,7 @@ An example of configuration file is presented below :
                  "VEGETATION_FRACTION", 
                  "ROAD_FRACTION", 
                  "IMPERVIOUS_FRACTION", 
+                 "LCZ_PRIMARY",
                  "LCZ_FRACTION"
              ]
          }
@@ -78,7 +79,7 @@ The configuration file is structured in four main parts.
 
 * At RSU scale, we calculate the LCZ, the TEB inputs and the UTRF ("indicatorUse": ["LCZ", "TEB", "UTRF"]). We use the simplified method to calculate the sky view factor ("svfSimplified": true) and the method to estimate the height of buildings in OSM ("estimateHeight" : true).
 
-* With the grid approach, we specify the grid dimensions in meters ("x_size" and "y_size") and the output format ("output" : "geojson"). Then, we specify the indicators we want to calculate for each cell of the grid ("BUILDING_FRACTION", "BUILDING_HEIGHT", "WATER_FRACTION", "VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION", "LCZ_FRACTION").
+* With the grid approach, we specify the grid dimensions in meters ("x_size" and "y_size") and the output format ("output" : "geojson"). Then, we specify the indicators we want to calculate for each cell of the grid ("BUILDING_FRACTION", "BUILDING_HEIGHT", "WATER_FRACTION", "VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION", "LCZ_PRIMARY", "LCZ_FRACTION").
 
 ## Run Geoclimate
 
