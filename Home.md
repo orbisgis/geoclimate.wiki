@@ -6,6 +6,14 @@ GeoClimate uses vector-based inputs. Specific workflows have been developed to a
 
 GeoClimate is developed in [Groovy](https://groovy-lang.org/) language.
 
+**Note :**
+
+**The documentation is inline with the current GeoClimate code source.**
+
+**If you are using a released version of GeoClimate please read the documentation packaged with the version you are using.**
+
+
+
 ### Open-source philosophy
 
 It can be freely used either for research and education, as well as by experts in a professional use.
@@ -30,7 +38,7 @@ The GeoClimate library has been originally developed within the two following re
 
 Note
 
-    The official documentation is available in English only.
+    The official documentation is available in English only. 
 
     If you observe some mistakes or errors, please contact us at info@orbisgis.org or let an issue here.
 
