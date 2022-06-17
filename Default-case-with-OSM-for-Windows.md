@@ -112,7 +112,7 @@ The results of your calculations are located in you `C:\temp` folder.
 
 First, make sure that Java Development Kit (JDK) and Java Runtime Environment (JRE) are installed in your computer.
 
-You need to install [Groovy](https://groovy.apache.org/download.html) 3.0.7, using for instance this [link](https://groovy.jfrog.io/artifactory/dist-release-local/groovy-windows-installer/groovy-3.0.7/).
+You need to install [Groovy](https://groovy.apache.org/download.html) 3.0.11, using for instance this [link](https://groovy.jfrog.io/artifactory/dist-release-local/groovy-windows-installer/groovy-3.0.11/groovy-3.0.11.msi).
 
 ## Run Geoclimate
 
