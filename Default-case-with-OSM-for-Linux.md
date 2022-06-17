@@ -113,7 +113,7 @@ The results of your calculations are located in you `\tmp` folder.
 
 First, make sure that OpenJDK is installed in your computer.
 
-You need to install [Groovy](http://groovy-lang.org/install.html) 3.0.7. The easiest way is to use the The Software Development Kit Manager (SDKMAN).
+You need to install [Groovy](http://groovy-lang.org/install.html) 3.0.11. The easiest way is to use the The Software Development Kit Manager (SDKMAN).
 
 ## Run Geoclimate
 
