@@ -67,17 +67,15 @@ Note that the EPSG code for the projection system here is 2154 and not "Lat / Lo
 {
     "description": "Processing BDTopo v 2.2 data",
     "input": {
-            "folder": {
-                "path": "C:\\home\\mydirectory\\Geoclimate\\BD_TOPO_v2\\",
-                "locations": [
+            "folder": "C:\\home\\mydirectory\\Geoclimate\\BD_TOPO_v2\\",
+            "locations": [
                     [
                         6737756.724564202,
                         316124.01010211144,
                         6743486.0484706545,
                         321921.09550058335
                     ]
-                ]
-            }        
+                ]    
     },
     "output": {
         "folder": "C:\\temp"
