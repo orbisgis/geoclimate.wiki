@@ -21,6 +21,16 @@ In the "input" section of your configuration file, you need to add the "timeout"
 ```
 For more information about "timeout" and "maxsize" keywords, have a look [here](https://github.com/orbisgis/geoclimate/pull/680) and for "area" look [here](https://github.com/orbisgis/geoclimate/pull/667).
 
+### How to force the SRID with the BDTopo workflow ?
+Sometimes the prj file does not contain any information about the EPSG code as defined here https://www.ogc.org/standards/wkt-crs. If the input files set to GeoClimate doesn't have a SRID then GeoClimate abort the process. To fix this problem you can either modify the prj or set a srid parameter as below. SRID value will be forced for all input geometries. Make sure you are in the right coordinate reference system before using this parameter.
+```json 
+"input" : [
+                        "locations" : ["Pont-de-Veyle"],
+                        "srid" : 2154,
+]
+```
+
+
 ### How to use GeoClimate with proxy configuration ?
 
 Depending on networking environments, particularly corporate ones, you must have to deal with proxy configuration.
