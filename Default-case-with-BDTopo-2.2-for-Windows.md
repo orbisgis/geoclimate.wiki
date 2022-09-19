@@ -32,8 +32,8 @@ An example of configuration file is presented below :
 {
     "description": "Processing BD Topo v2 data",
     "input": {
-        "folder": {"path": "C:\\mydirectory\\Geoclimate\\BD_TOPO_v2",
-                   "locations":["12174"]}
+        "folder":"C:\\mydirectory\\Geoclimate\\BD_TOPO_v2",
+        "locations":["12174"]
 				},
     "output": {
         "folder": "C:\\temp"
