@@ -4,12 +4,13 @@
 
 **For specific features in GeoClimate**
 
+Description and evaluation of the method used to estimate the missing building height in OSM data. 
+> _Bernard, J., Bocher, E., Le Saux Wiederhold, E., Leconte, F., and Masson, V.: Estimation of missing building height in OpenStreetMap data: a French case study using GeoClimate 0.0.1, Geosci. Model Dev., 15, 7505–7532, [https://doi.org/10.5194/gmd-15-7505-2022](https://doi.org/10.5194/gmd-15-7505-2022), 2022._
+
 The Sky View Factor calculation at Reference Spatial Unit (RSU): 
 
 > _Bernard, J., Bocher,E., Petit,G., Palominos.S. (2018). Sky View Factor Calculation in Urban Context: Computational Performance and Accuracy Analysis of Two Open and Free GIS Tools. Climate, MDPI, Urban Overheating - Progress on Mitigation Science and Engineering Applications, 6 (3), pp.60. [https://www.mdpi.com/2225-1154/6/3/60](https://www.mdpi.com/2225-1154/6/3/60)_
 
-**There are currently 2 other publications pending:**
-* one corresponding to the presentation and evaluation of the method used to estimate the missing building height in OSM data. 
-See https://gmd.copernicus.org/preprints/gmd-2021-428/
-* one corresponding to the presentation of the method used to calculate the Local Climate Zone using OSM and BDTopo V2
+**There is currently an other publication pending:**
+* Presentation of the method used to calculate the Local Climate Zone using OSM and BDTopo V2
  
