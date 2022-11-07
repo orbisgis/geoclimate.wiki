@@ -32,7 +32,7 @@ An example of configuration file is presented below :
 {
     "description": "Processing BD Topo v2 data",
     "input": {
-        "folder":  "/home/mydirectory/Geoclimate/BD_TOPO_v2/"
+        "folder":  "/home/mydirectory/Geoclimate/BD_TOPO_v2/",
         "locations":["12174"]    
     },
     "output": {
