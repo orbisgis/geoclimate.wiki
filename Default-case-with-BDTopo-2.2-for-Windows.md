@@ -131,7 +131,7 @@ In the Groovy console, you can copy/paste the following script :
 import org.orbisgis.geoclimate.Geoclimate
 
 def process = Geoclimate.BDTopo_V2.workflow
-process.execute(configurationFile:'C:\\mydirectory\\Geoclimate\\my_first_config_file_bdtopov2.json')
+process.execute(input:'C:\\mydirectory\\Geoclimate\\my_first_config_file_bdtopov2.json')
 ```
 
 This script will run Geoclimate using the configuration file `my_first_config_file_bdtopov2.json`. Please see [here](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2#create-and-understand-a-configuration-file) for more explanations.
