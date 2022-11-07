@@ -53,16 +53,16 @@ if nothing works, please contact your system administrator ;-)
 
 Using the groovyConsole, you may meet this error:
 > Exception thrown
-groovy.lang.GroovyRuntimeException: Conflicting module versions. Module [groovy-sql is loaded in version 3.0.9 and you are trying to load version 3.0.7
+groovy.lang.GroovyRuntimeException: Conflicting module versions. Module [groovy-sql is loaded in version 3.0.14 and you are trying to load version 3.0.11
 
-What groovy tries to tell you is that you should use groovy 3.0.7. To solve that we recommend:
+What groovy tries to tell you is that you should use groovy 3.0.11. To solve that we recommend:
 1. Download sdk
 2. display the list of groovy installed versions:
 > sdk list groovy
 3. if the default one is not the one you want, you need to do:
-> sdk default groovy 3.0.7 (for example)
+> sdk default groovy 3.0.11 (for example)
 4. if this version is not install you will have to install it:
-> sdk install groovy 3.0.7
+> sdk install groovy 3.0.11
 
 If you want to install a version not directly dowloadable (for example 3.0.0-rc-2):
 http://apache.crihan.fr/dist/groovy/3.0.0-rc-2/sources/apache-groovy-src-3.0.0-rc-2.zip
