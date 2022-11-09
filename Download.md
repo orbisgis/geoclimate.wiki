@@ -1,4 +1,4 @@
-GeoClimate library uses a set of dependencies to run its algorithms. A GeoClimate package containing all these dependencies is compiled and publish after every change on the code source on our Jenkins build. 
+GeoClimate library uses a set of dependencies to run its algorithms. A GeoClimate package containing all these dependencies is compiled and published after every change on the source code on our Jenkins build. 
 
 Go to [GeoClimate releases page](https://github.com/orbisgis/geoclimate/releases) to download the last stable jar package.
 This version is ready to run the command line interface. Note that if you want to use the last unstable jar package, you can get the [snapshot version](https://nightly.link/orbisgis/geoclimate/workflows/CI_snapshot/master/geoclimate-0.0.2-SNAPSHOT.zip).
