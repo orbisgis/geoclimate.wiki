@@ -59,3 +59,4 @@ List of all possible values for the `type` and the `main_use` attributes, in the
 | government                      | Building built to house government offices                   | [37](https://wiki.openstreetmap.org/wiki/Tag:building=government) |
 | townhall                        | Building that may serve as an administrative center, or may be merely a community meeting place | [38](https://wiki.openstreetmap.org/wiki/Tag:amenity=townhall) |
 | office                          | Office block typically houses companies, but offices may be also rented by any other kind of organization like charities, government, any NGO etc. | [39](https://wiki.openstreetmap.org/wiki/Tag:building=office) |
+| dam                          | A barrier built across a river or stream to impound the water. | [40](https://wiki.openstreetmap.org/wiki/Tag:waterway=dam) |
