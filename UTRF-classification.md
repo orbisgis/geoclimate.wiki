@@ -23,6 +23,6 @@ The Urban Typology by Random Forest (UTRF) is defined in table below with a prop
 | ID_RSU | INTEGER          | RSU's unique id              |
 | THE_GEOM | GEOMETRY          | RSU'S geometry            |
 | TYPO_MAJ    | VARCHAR          | Main urban typology               |
-| UNIQUENESS_VALUE | DOUBLE          | The value  of the uniqueness main class for the RSU        |
+| UNIQUENESS_VALUE | DOUBLE          | The value  of the uniqueness main class for the RSU defined as (FRACTION TYPO_MAJ - FRACTION TYPO_SECOND) / (FRACTION TYPO_MAJ + FRACTION TYPO_SECOND)      |
 
 
