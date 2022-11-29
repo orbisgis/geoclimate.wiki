@@ -24,7 +24,7 @@ Note that this method is only valid for most of the built LCZ types. For LCZ typ
 | LCZ_PRIMARY                                                       | integer          | Main LCZ type                |
 | LCZ_SECONDARY                                                       | integer          | Secondary LCZ type           |
 | MIN_DISTANCE                                               | double precision | Minimum distance to each LCZ |
-| LCZ_UNIQUENESS_VALUE                                       | double precision | Indicates how unique is the attributed LCZ type         |
+| LCZ_UNIQUENESS_VALUE                                       | double precision | Indicates how unique is the attributed LCZ type. Only valid for LCZ1 to LCZ7 and LCZ9. LCZ_UNIQUENESS_VALUE = (DISTANCE LCZ_PRIMARY - DISTANCE LCZ_SECONDARY) / (DISTANCE LCZ_PRIMARY - DISTANCE LCZ_SECONDARY) |
 | LCZ_EQUALITY_VALUE                                       | double precision | indicates whether the LCZ type of a RSU could be any LCZ type         |
 
 
