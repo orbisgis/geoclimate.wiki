@@ -13,7 +13,7 @@ The distance of each RSU to each of the LCZ types is calculated in the normalize
 - *LCZ_UNIQUENESS_VALUE*: indicates how sure is the LCZ type attributed as primary value (the closest from 1 the more certain the LCZ_PRIMARY value)
 - *LCZ_EQUALITY_VALUE*: indicates whether the LCZ type of a RSU could be any LCZ type (the closest from 0 the more certain the LCZ_PRIMARY value).
 
-Note that this method is only valid for most of the built LCZ types. For LCZ types 8, 10 and all land-cover LCZ types, the method is slightly different and will be further described in the article available soon in the [References](https://github.com/orbisgis/geoclimate/wiki/References) page (the LCZ classification source code is available [here](https://github.com/orbisgis/geoclimate/blob/v1.0.0-RC1/geoindicators/src/main/groovy/org/orbisgis/orbisprocess/geoclimate/geoindicators/TypologyClassification.groovy) for those who can not wait).
+Note that this method is only valid for most of the built LCZ types. For LCZ types 8, 10 and all land-cover LCZ types, the method is slightly different and will be further described in the article available soon in the [References](https://github.com/orbisgis/geoclimate/wiki/References) page (the LCZ classification source code is available [here](https://github.com/orbisgis/geoclimate/blob/v1.0.0-RC1/geoindicators/src/main/groovy/org/orbisgis/orbisprocess/geoclimate/geoindicators/TypologyClassification.groovy) for those who can not wait). For LCZ types 8, 10 and all land-cover LCZ types, `LCZ_SECONDARY`, `MIN_DISTANCE`, `LCZ_UNIQUENESS_VALUE`, `LCZ_EQUALITY_VALUE` are set to null.
 
 ## Output LCZ layer
 
