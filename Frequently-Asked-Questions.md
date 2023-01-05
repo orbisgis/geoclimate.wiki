@@ -69,3 +69,25 @@ http://apache.crihan.fr/dist/groovy/3.0.0-rc-2/sources/apache-groovy-src-3.0.0-r
 
 Then in a terminal, you point the folder where you have unzip your groovy version and you give him an alias (e.g. 3.0.0-rc-2SNAP):
 sdk install groovy 3.0.0-rc-2SNAP /home/decide/Software/groovy-3.0.0-rc-2
+
+
+### How to custom log messages with GeoClimate CLI ?
+
+GeoClimate CLI introduces a -l command to custom the messages printed by GeoClimate.
+
+```java
+//Shows info messages
+java  -jar geoclimate.jar -f myconfigFile.json -l info
+
+//Shows debug messages
+java  -jar geoclimate.jar -f myconfigFile.json -l debug
+
+//Shows trace messages
+java  -jar geoclimate.jar -f myconfigFile.json -l trace
+
+//Turn off all messages
+java  -jar geoclimate.jar -f myconfigFile.json -l off
+```
+Note that the log level info, debug, trace, off is applied for all loggers loaded by GeoClimate including third party libraries.
+
+The default log level is set to info.
