@@ -27,7 +27,7 @@ You are welcome:
 
 ### Fundings
 
-The GeoClimate library has been originally developed within the two following research projects:
+The GeoClimate library has been originally developed within the following research projects:
 
 * [URCLIM](http://jpi-climate.eu/nl/25223460-URCLIM.html) (2017 -2021), part of ERA4CS, a project initiated by JPI Climate and co-funded by the European Union under grant agreement No 690462, 
 * PAENDORA (2017 -2021), funded by [ADEME](https://www.ademe.fr/)
