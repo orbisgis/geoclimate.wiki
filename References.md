@@ -3,6 +3,8 @@
 > Bocher, Erwan and Bernard, Jérémy and Le Saux Wiederhold, Elisabeth and Leconte, François and Petit, Gwendall and Palominos, Sylvain and Noûs, Camille. "GeoClimate : a Geospatial processing toolbox for environmental and climate studies". Journal of Open Source Software [https://joss.theoj.org/papers/10.21105/joss.03541](https://joss.theoj.org/papers/10.21105/joss.03541)
 
 **For specific features in GeoClimate**
+Description and evaluation of the algorithm used to classify the Local Climate Zones according to Stewart and Oke (2012) referential.
+> Bernard, J., Bocher, E., Gousseff, M., Leconte, F., and Le Saux Wiederhold, E.: A generic algorithm to automatically classify urban fabric according to the Local Climate Zone system: implementation in GeoClimate 0.0.1 and application to French cities, EGUsphere [preprint], https://doi.org/10.5194/egusphere-2023-371, 2023
 
 Description and evaluation of the method used to estimate the missing building height in OSM data. 
 > _Bernard, J., Bocher, E., Le Saux Wiederhold, E., Leconte, F., and Masson, V.: Estimation of missing building height in OpenStreetMap data: a French case study using GeoClimate 0.0.1, Geosci. Model Dev., 15, 7505–7532, [https://doi.org/10.5194/gmd-15-7505-2022](https://doi.org/10.5194/gmd-15-7505-2022), 2022._
