@@ -54,10 +54,17 @@ The configuration file below is the config file you may use to calculate WRF inp
 
 ```json
 {
-    "description": "Processing BD Topo v2 data",
+    "description": "Processing BDTopo v 2.2 data",
     "input": {
-        "folder":  "/home/mydirectory/Geoclimate/BD_TOPO_v2/",
-        "locations":["12174"]    
+            "folder": "/home/mydirectory/Geoclimate/BD_TOPO_v2/",
+            "locations": [
+                    [
+                        6737756.724564202,
+                        316124.01010211144,
+                        6743486.0484706545,
+                        321921.09550058335
+                    ]
+                ]  
     },
     "output": {
         "folder": "/tmp"
