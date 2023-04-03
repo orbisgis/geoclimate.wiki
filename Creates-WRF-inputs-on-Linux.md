@@ -1,0 +1,93 @@
+**The bounding box method for OSM and BDTOPO v2.2 is presented in other pages. Please make sure you have tried it on your computer before starting the calculation of WRF inputs.**
+
+In the bounding box method, the number of indicators calculated at the grid scale is limited to a short list. To calculate the WRF inputs, you just need to add some more indicators to the list (they can be found at #704).
+
+# Creates WRF inputs with OSM data
+
+The configuration file below is the config file you may use to calculate WRF inputs for Pont-de-Veyle using OSM data.
+
+```json
+{
+    "description": "Processing OSM data",
+    "input": {
+        "locations": [
+            [46.257330,4.870033,46.269970,4.905224]
+        ]
+    },
+    "output": {
+        "folder": "/tmp"
+    },
+    "parameters": {
+        "rsu_indicators": {
+            "indicatorUse": [
+                "LCZ",
+                "TEB",
+                "UTRF"
+            ],
+            "svfSimplified": true,
+            "estimateHeight": true
+        },
+        "grid_indicators": {
+            "x_size": 100,
+	    "y_size": 100,
+	    "rowCol": false,
+	    "output" : "geojson",
+	    "indicators" :["BUILDING_FRACTION",
+                           "BUILDING_HEIGHT",
+                           "BUILDING_HEIGHT_WEIGHTED",
+                           "BUILDING_TYPE_FRACTION",
+                           "WATER_FRACTION",
+                           "VEGETATION_FRACTION", 
+                           "ROAD_FRACTION",
+                           "IMPERVIOUS_FRACTION",
+                           "FREE_EXTERNAL_FACADE_DENSITY",
+                           "BUILDING_SURFACE_DENSITY",
+                           "BUILDING_HEIGHT_DIST",
+                           "FRONTAL_AREA_INDEX",
+                           "SEA_LAND_FRACTION"]
+         }
+    }
+}
+```
+
+# Creates WRF inputs with BDTOPO v2.2
+
+```json
+{
+    "description": "Processing BD Topo v2 data",
+    "input": {
+        "folder":  "/home/mydirectory/Geoclimate/BD_TOPO_v2/",
+        "locations":["12174"]    
+    },
+    "output": {
+        "folder": "/tmp"
+    },
+    "parameters": {
+        "rsu_indicators": {
+            "indicatorUse": [
+                "LCZ",
+                "TEB",
+                "UTRF"
+            ],
+            "svfSimplified": true
+        },
+        "grid_indicators": {
+            "x_size": 100,
+	    "y_size": 100,
+	    "rowCol": false,
+	    "output" : "geojson",
+	    "indicators" :["BUILDING_HEIGHT",
+                           "BUILDING_HEIGHT_WEIGHTED",
+                           "BUILDING_TYPE_FRACTION",
+                           "WATER_FRACTION",
+                           "VEGETATION_FRACTION", 
+                           "ROAD_FRACTION",
+                           "IMPERVIOUS_FRACTION",
+                           "FREE_EXTERNAL_FACADE_DENSITY",
+                           "BUILDING_SURFACE_DENSITY",
+                           "BUILDING_HEIGHT_DIST",
+                           "FRONTAL_AREA_INDEX",
+                           "SEA_LAND_FRACTION"]
+         }
+    }
+}
