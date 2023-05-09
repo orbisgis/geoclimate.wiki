@@ -13,6 +13,10 @@ The Sky View Factor calculation at Reference Spatial Unit (RSU):
 
 > _Bernard, J., Bocher,E., Petit,G., Palominos.S. (2018). Sky View Factor Calculation in Urban Context: Computational Performance and Accuracy Analysis of Two Open and Free GIS Tools. Climate, MDPI, Urban Overheating - Progress on Mitigation Science and Engineering Applications, 6 (3), pp.60. [https://www.mdpi.com/2225-1154/6/3/60](https://www.mdpi.com/2225-1154/6/3/60)_
 
+The R package used to compare various LCZ classifications : 
+
+> Gousseff, M., Bocher,E., Bernard, J.,Le Saux Wiederhold, E. (2023). lczexplore : an R package to explore Local Climate Zone classifications. Journal of Open Source Software, pre-print https://github.com/openjournals/joss-papers/blob/joss.05445/joss.05445/10.21105.joss.05445.pdf
+
 **There is currently an other publication pending:**
 * Presentation of the method used to calculate the Local Climate Zone using OSM and BDTopo V2
  
