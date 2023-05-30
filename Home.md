@@ -2,7 +2,7 @@
 
 GeoClimate is an opensource geospatial toolbox to compute a set of climate related parameters describing a territory (morphological indicators such as Sky View Factor, urban classifications such as Local Climate Zones, etc.).
 
-GeoClimate uses vector-based inputs. Specific workflows have been developed to automatically use [OpenStreetMap](https://www.openstreetmap.org) and the French [BD Topo 2.2 version](https://ign.fr/) databases but the algorithms are data independent, thus allowing the user to connect any vector-based dataset.
+GeoClimate uses vector-based inputs. Specific workflows have been developed to automatically use [OpenStreetMap](https://www.openstreetmap.org) and the French [BD Topo 2.2 an 3.0 versions](https://ign.fr/) databases but the algorithms are data independent, thus allowing the user to connect any vector-based dataset.
 
 GeoClimate is developed in [Groovy](https://groovy-lang.org/) language.
 
