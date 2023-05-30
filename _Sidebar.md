@@ -31,7 +31,7 @@
 
 ## [[Tutorials for Windows]]
 * [Default case with OSM](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-OSM-for-Windows)
-* [Default case with BDTopo](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-2.2-for-Windows)
+* [Default case with BDTopo](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-BDTopo-for-Windows)
 * [Bounding box case](https://github.com/orbisgis/geoclimate/wiki/Bounding-box-case-for-Windows)
 * [Creates WRF inputs from LCZ](https://github.com/orbisgis/geoclimate/wiki/Creates-WRF-inputs-from-LCZ-on-Windows)
 * [Creates WRF inputs](https://github.com/orbisgis/geoclimate/wiki/Creates-WRF-inputs-on-Windows)
