@@ -20,7 +20,7 @@ Create a folder in your documents (for instance /home/mydirectory/Geoclimate) an
 
 Collect all your BDTopodata in one single folder (the folder can contain many subfolders, the algorithm will find all needed data by itself as long as you use the raw data supplied by the IGN). Currently, the required files are the ones listed 
 - [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo/src/test/resources/org/orbisgis/geoclimate/bdtopo/v2/sample_12174) for BDTopo 2.2
-- [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo/src/test/resources/org/orbisgis/geoclimate/bdtopo/v3/sample_12174) for BDTopo 3.0.
+- [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo/src/test/resources/org/orbisgis/geoclimate/bdtopo/v3/sample_12174) for BDTopo 3.0
 
 For each layer, the '.dbf', '.shp', '.shx' and '.shp' formats are needed.
 
