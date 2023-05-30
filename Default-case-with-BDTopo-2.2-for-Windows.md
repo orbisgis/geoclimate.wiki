@@ -1,4 +1,4 @@
-This tutorial presents how to create Local Climate Zones with BD Topo 2.2 version.
+This tutorial presents how to create Local Climate Zones with BDTopo 2.2 or 3.0 version.
 
 Two tools are available : Command Line Interface (beginner user) and Groovy (intermediate and advanced user)
 
@@ -16,9 +16,13 @@ Rename the downloaded file as "Geoclimate.jar".
 
 Create a folder in your documents (for instance C:\mydirectory\Geoclimate) and place Geoclimate.jar in this folder.
 
-## Get data from BD Topo 2.2 on your computer
+## Get data from BD Topo on your computer
 
-Collect all your BD Topo 2.2 data in one single folder (the folder can contain many subfolders, the algorithm will find all needed data by itself as long as you use the raw data supplied by the IGN). Currently, the required files are the ones listed [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo_v2/src/test/resources/org/orbisgis/geoclimate/bdtopo_v2/sample_12174) plus the layers "PISTE_AERODROME", "RESERVOIR", "SURFACE_ACTIVITE", "SURFACE_ROUTE" (for each layer, the '.dbf', '.shp', '.shx' and '.shp' formats are needed).
+Collect all your BDTopo data in one single folder (the folder can contain many subfolders, the algorithm will find all needed data by itself as long as you use the raw data supplied by the IGN). Currently, the required files are the ones listed 
+- [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo/src/test/resources/org/orbisgis/geoclimate/bdtopo/v2/sample_12174) for BDTopo 2.2
+- [here](https://github.com/orbisgis/geoclimate/tree/master/bdtopo/src/test/resources/org/orbisgis/geoclimate/bdtopo/v3/sample_12174) for BDTopo 3.0
+
+For each layer, the '.dbf', '.shp', '.shx' and '.shp' formats are needed.
 
 Create a subfolder (for instance C:\mydirectory\Geoclimate\BD_TOPO_v2) and place your BD Topo 2.2 data in this folder.
 
