@@ -3,7 +3,7 @@ The vegetation layer represents any kind of land areas that qualify a natural fe
 |     Name     |  Type   |                       Constraints                        | Definition                                          |
 | :----------: | :-----: | :------------------------------------------------------: | --------------------------------------------------- |
 |   the_geom   | POLYGON |                    X Y dimensions                    | Geometry                                            |
-| id_vegetation | INTEGER | Primary Key | Unique Identifier                                   |
+| id_veget | INTEGER | Primary Key | Unique Identifier                                   |
 |  id_source   | VARCHAR |                        *not null*                        | Identifier of the feature from the input datasource |
 |     type     | VARCHAR |                        *not null*                        | Type of vegetation.                                 |
 | height_class | VARCHAR |                        *not null*                        | Height class (`low` or `high`)                      |
