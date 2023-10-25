@@ -7,6 +7,8 @@ The vegetation layer represents any kind of land areas that qualify a natural fe
 |  id_source   | VARCHAR |                        *not null*                        | Identifier of the feature from the input datasource |
 |     type     | VARCHAR |                        *not null*                        | Type of vegetation.                                 |
 | height_class | VARCHAR |                        *not null*                        | Height class (`low` or `high`)                      |
+|   zindex    |  INTEGER   |      *not null* ; &ge; 0 ; &le; 1         | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 indicates that the object is above the ground surface. e.g on top of a building. |
+
 
 ### type column values
 
