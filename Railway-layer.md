@@ -10,6 +10,7 @@ The Railway layer represents any kind of runways for wheeled equipment. Geometri
 |    type     |  VARCHAR   |                        *not null*; *in type list*                        | Type of rail                                                 |
 |   zindex    |  INTEGER   |             *not null*; *>= -4*; *<= 4*                                             | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the object is above the ground surface. -4 to -1 value indicates that the object is underground. |
 |  crossing   |  VARCHAR   |                         `bridge` or `null`                | Indicates whether the rail is located on a `bridge` or not (`null`). A [bridge](https://wiki.openstreetmap.org/wiki/Key:bridge) is defined as an artificial construction that spans features such as roads, railways,  waterways or valleys and carries a road, railway or other feature |
+|  usage   |  VARCHAR   |                         `null` ;   *in usage list*               | Indicates the usage of the rail way |
 
 
 ### type column values
@@ -26,3 +27,7 @@ List of all possible values for the `type` values.
 | subway        | Rails used for city public transport that are always completely separated from other traffic, often underground | [6](https://wiki.openstreetmap.org/wiki/Tag:railway=subway)  |
 | tram          | Railway track which is mainly or exclusively used for trams, or where tram tracks are laid within a normal road open to all traffic, often called street running. |  [7](https://wiki.openstreetmap.org/wiki/Tag:railway=tram)   |
 
+### usage column values
+
+The list of all possible values for the `usage` column is closed from OSM definition (https://wiki.openstreetmap.org/wiki/Key:usage).
+Supported values are :  main, branch, industrial, military, tourism, scientific, test
