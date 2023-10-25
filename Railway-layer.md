@@ -11,6 +11,7 @@ The Railway layer represents any kind of runways for wheeled equipment. Geometri
 |   zindex    |  INTEGER   |             *not null*; *>= -4*; *<= 4*                                             | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the object is above the ground surface. -4 to -1 value indicates that the object is underground. |
 |  crossing   |  VARCHAR   |                         `bridge` or `null`                | Indicates whether the rail is located on a `bridge` or not (`null`). A [bridge](https://wiki.openstreetmap.org/wiki/Key:bridge) is defined as an artificial construction that spans features such as roads, railways,  waterways or valleys and carries a road, railway or other feature |
 |  usage   |  VARCHAR   |                         `null` ;   *in usage list*               | Indicates the usage of the rail way |
+|  width   |  float   |                         `not null`                | Width of the rail way (expressed in meters). A default value is used corresponding to the standard gauge (1.435) plus 1 meter for balasting. |
 
 
 ### type column values
