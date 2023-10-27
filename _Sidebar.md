@@ -13,6 +13,8 @@
   * [[Vegetation layer]]
   * [[Water layer]]
   * [[Impervious layer]]
+  * [[Urban areas layer]]
+
 * [[Output data]]
   * [[Building indicators]]
   * [[Block indicators]]
