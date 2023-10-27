@@ -15,17 +15,17 @@ The impervious layer means any kind of artificial surfaces which obstructs the p
 List of all possible values for `type` column.
 
 
-| Term | Definition | Source |
-| :-----------: | ------------- | :-------------: |
-| government | Area with government buildings |  -   |
-| entertainment_arts_culture | Area dedicated to entertainment, arts and culture  |  -   |
-| education | Area dedicated to education |  -   |
-| military | Area dedicated to military constructions |  -   |
-| industrial | Area dedicated to industrial constructions |  -   |
-| commercial | Area dedicated to commercial buildings |  -   |
-| healthcare | Area dedicated to healthcare infrastructures |  -   |
-| transport | Area dedicated to transport infrastructures |  -   |
-| building | Area dedicated to any kind of buildings|  -   |
-| sport | Area dedicated to sport infrastructures |  -   |
-| cemetery | Area dedicated to cemetery |  -   |
-| religious | Area dedicated to religious buildings |  -   |
+| Term | Definition | 
+| :-----------: | ------------- | 
+| government | Area with government buildings | 
+| entertainment_arts_culture | Area dedicated to entertainment, arts and culture  |
+| education | Area dedicated to education | 
+| military | Area dedicated to military constructions | 
+| industrial | Area dedicated to industrial constructions |  
+| commercial | Area dedicated to commercial buildings |  
+| healthcare | Area dedicated to healthcare infrastructures |  
+| transport | Area dedicated to transport infrastructures |  
+| building | Area dedicated to any kind of buildings| 
+| sport | Area dedicated to sport infrastructures | 
+| cemetery | Area dedicated to cemetery |  
+| religious | Area dedicated to religious buildings |  
