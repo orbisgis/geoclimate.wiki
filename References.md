@@ -16,7 +16,3 @@ The Sky View Factor calculation at Reference Spatial Unit (RSU):
 The R package used to compare various LCZ classifications : 
 
 > Gousseff, M., Bocher,E., Bernard, J.,Le Saux Wiederhold, E. (2023). lczexplore : an R package to explore Local Climate Zone classifications. Journal of Open Source Software, pre-print https://github.com/openjournals/joss-papers/blob/joss.05445/joss.05445/10.21105.joss.05445.pdf
-
-**There is currently an other publication pending:**
-* Presentation of the method used to calculate the Local Climate Zone using OSM and BDTopo V2
- 
