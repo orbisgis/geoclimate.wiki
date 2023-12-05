@@ -1,4 +1,6 @@
-The urban areas layer qualifies the landuse functional units.
+The urban areas layer qualifies the landuse functional units. 
+
+**Warning: This layer does not represent the entire urban sprawl of the conurbation.**
 
 
 
