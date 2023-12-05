@@ -1,6 +1,6 @@
 The urban areas layer qualifies the landuse functional units. 
 
-**Warning: This layer does not represent the entire urban sprawl of the conurbation.**
+**Warning: This layer is used in the process to tag buildings and build Reference Spatial Unit (RSU). It does not aim to represent the entire urban sprawl of the conurbation.**
 
 
 
