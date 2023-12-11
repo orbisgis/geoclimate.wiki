@@ -16,7 +16,7 @@ The building layer represents the footprint of the building as a set of Polygons
 |    main_use     | VARCHAR |                   *in type list*                                         | Main use of the building. The use of a building corresponds to a de facto element, relating to what it is used for. These values are listed in the  [BUILDING_use_and_type](#BUILDING-use-and-type) section. |
 |     roof_shape      | VARCHAR |             *null allowed*                                             | Defines the shape of the roof according [OSM common values](https://wiki.openstreetmap.org/wiki/Key:roof:shape). |
 |     zindex      | INTEGER |             *not null ; >-4 ; 4<*                                             | Defines the position with respect to the ground. 0 indicates that the object is on the ground. 1 to 4 indicates that the objects above the ground surface. -4 to -1 value indicates that the object is underground. |
-
+|     pop      | FLOAT |                                                          | Number of inhabitants computed from [WorldPop database](https://www.worldpop.org/). This column is optional. |
 
 ### type and main_use column values
 
