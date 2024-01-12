@@ -51,6 +51,7 @@ The table grid_indicators contains the grid cell identifier (id_grid) and a cert
 Two indicators are calculated: average building height and standard deviation building height.
 
 The first:
+
 **Corresponding name in the table**: `AVG_HEIGHT_ROOF_AREA_WEIGHTED`
 
 **Description**: Mean building’s roof height within the RSU (the building heights being weighted by the building areas)
@@ -58,6 +59,7 @@ The first:
 **Method**: `SUM(Bu_Wall_Height * Bu_Area) / SUM(Bu_Area)`
 
 The second:
+
 **Corresponding name in the table**: `STD_HEIGHT_ROOF_AREA_WEIGHTED`
 
 **Description**: Variability of the building’s roof height within the RSU (the building heights being weighted by the building areas)
@@ -73,6 +75,7 @@ The second:
 Two indicators are calculated: average building height and standard deviation building height.
 
 The first:
+
 **Corresponding name in the table**: `AVG_HEIGHT_ROOF`
 
 **Description**: Mean building’s roof height within the grid cell
@@ -80,6 +83,7 @@ The first:
 **Method**: `SUM(Bu_Wall_Height) / SUM(Bu_Area)`
 
 The second:
+
 **Corresponding name in the table**: `STD_HEIGHT_ROOF`
 
 **Description**: Standard deviation building’s roof height within the grid cell
@@ -109,14 +113,16 @@ The second:
 
 Two indicators are calculated: the sea and the land fractions.
 
-The first indicator is the land fraction:
+The first:
+
 **Corresponding name in the table**: `LAND_FRACTION`
 
 **Description**: Sum all patches of land that are in a grid cell (land coming from the sea_land_mask layer) and divide by the cell area
 
 **Method**: ``SUM(Land_Area) / Cell_Area``
 
-The second indicator is the sea fraction:
+The second:
+
 **Corresponding name in the table**: `SEA_FRACTION`
 
 **Description**: Sum all patches of sea that are in a grid cell (sea coming from the sea_land_mask layer) and divide by the cell area
