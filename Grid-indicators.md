@@ -1,1 +1,1 @@
-This is the grid indicators
+The table grid_indicators contains the grid cell identifier (id_grid) and a certain number of indicators described below.
