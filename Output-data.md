@@ -1,6 +1,6 @@
 GeoClimate output data consists both in a set of indicators and classifications.
 
-### Indicators
+### Building, block and reference spatial units Indicators
 
 GeoClimate indicators are used to:
 * measure morphological properties (e.g the form factor), 
@@ -22,3 +22,9 @@ Each indicator will be shortly described and its computation method roughly/simp
 Two classifications are available:
 1. Local Climate Zones (LCZ) classification, at the RSU scale
 2. Urban Typology by Random Forest (UTRF) classification, computed at the building scale and aggregated at the RSU scale
+
+### Noise-related indicators
+
+GeoClimate can also be used to produce spatial informations that can be used for noise-related purpose. Two main types of informations are created:
+- road-traffic indicators: more detail can be found at the page of the [road indicators output](https://github.com/orbisgis/geoclimate/wiki/Road-indicators)
+- ground acoustic informations: more detail can be found at the page of the [ground acoustic output](https://github.com/orbisgis/geoclimate/wiki/Ground-acoustic)
