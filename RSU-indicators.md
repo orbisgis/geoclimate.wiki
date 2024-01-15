@@ -24,7 +24,7 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 **Method**: A simple approach based on the street canyons assumption is used for the calculation. The sum of facade area within a given RSU area is divided by the area of free surfaces of the given RSU (not covered by buildings).
 
-→ `RSU_free_external_facade_density / (1 - RSU_building_density)`
+→ `RSU_free_external_facade_density / (1 - RSU_building_fraction)`
 
 
 
