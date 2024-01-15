@@ -28,6 +28,9 @@ The table grid_indicators contains the grid cell identifier (id_grid) and a cert
 **Method**:  `SUM(Low_veg_Area after superimposition removal) / Cell_Area`
 
 
+[back to top](#the-grid_indicators-table)
+
+
 ### `ROAD_FRACTION`
 
 **Corresponding name in the table**: `ROAD_FRACTION`
@@ -69,6 +72,9 @@ The second:
 → `SUM(Bu_Area*(Bu_Wall_Height - AVG_HEIGHT_ROOF)^2)) / SUM (Bu_Area)`
 
 
+[back to top](#the-grid_indicators-table)
+
+
 
 ### `BUILDING_HEIGHT`
 
@@ -107,6 +113,9 @@ The second:
 **Description**: Sum of all building free facades (roofs are excluded) included in a grid cell, divided by the cell area.
 
 **Method**: `SUM(Bu_TotalFacadeLength * HEIGHT_WALL) - SUM(Bu_SharedFacadeLength * MIN(height_wall_Bu1, height_wall_Bu2)) / cell_Area`
+
+
+[back to top](#the-grid_indicators-table)
 
 
 ### `SEA_LAND_FRACTION`
@@ -158,6 +167,9 @@ Using a grid of regular points, the density of points used for the calculation a
 - Jérémy Bernard, Erwan Bocher, Gwendall Petit, Sylvain Palominos. [Sky View Factor Calculation in Urban Context: Computational Performance and Accuracy Analysis of Two Open and Free GIS Tools.](https://www.mdpi.com/2225-1154/6/3/60) Climate, MDPI, 2018, Urban Overheating - Progress on Mitigation Science and Engineering Applications, 6 (3), pp.60.
 
 
+[back to top](#the-grid_indicators-table)
+
+
 
 ### `EFFECTIVE_TERRAIN_ROUGHNESS_LENGTH`
 
@@ -195,6 +207,9 @@ Using a grid of regular points, the density of points used for the calculation a
 ### `UTRF_AREA_FRACTION`
 
 Several indicators result from this choice. They are identical as the ones described in the [UTRF output table](https://github.com/orbisgis/geoclimate/wiki/UTRF-classification#utrf-at-rsu-scale-based-on-building-area).
+
+
+[back to top](#the-grid_indicators-table)
 
 
 
