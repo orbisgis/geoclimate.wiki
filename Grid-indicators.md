@@ -102,7 +102,7 @@ The second:
 
 ### `FREE_EXTERNAL_FACADE_DENSITY`
 
-**Corresponding name in the table**: `EXACT_FREE_EXTERNAL_FACADE_DENSITY`
+**Corresponding name in the table**: `FREE_EXTERNAL_FACADE_DENSITY`
 
 **Description**: Sum of all building free facades (roofs are excluded) included in a grid cell, divided by the cell area.
 
@@ -131,8 +131,87 @@ The second:
 
 
 
+### `ASPECT_RATIO`
+
+**Corresponding name in the table**: `ASPECT_RATIO`
+
+**Description**: aspect ratio such as defined by Stewart et Oke (2012): mean height-to-width ratio of street canyons (LCZs 1-7), building spacing (LCZs 8-10), and tree spacing (LCZs A - G).
+
+**Method**: A simple approach based on the street canyons assumption is used for the calculation. The sum of facade area within a given grid cell area is divided by the area of free surfaces of the given grid cell (not covered by buildings).
+
+→ `Cell_free_external_facade_density / (1 - Cell_building_fraction)`
+
+
+### `GROUND_SKY_VIEW_FACTOR`
+
+**Corresponding name in the table**: `GROUND_SKY_VIEW_FACTOR`
+
+**Description**: Grid cell ground Sky View Factor such as defined by Stewart et Oke (2012): ratio of the amount of sky hemisphere visible from ground level to that of an unobstructed hemisphere. In our case, only buildings are considered as obstructing the atmosphere.
+
+**Method**: The calculation is based on the [ST_SVF](http://www.h2gis.org/docs/dev/ST_SVF/) function of H2GIS using only buildings as obstacles and with the following parameters: ray length = 100, number of directions = 60. Using a uniform grid mesh of 10 m resolution, the SVF obtained has a standard deviation of the estimate of 0.03 when compared with the most accurate method (according to [Bernard et al. (2018)](https://dx.doi.org/10.3390/cli6030060)).
+
+Using a grid of regular points, the density of points used for the calculation actually depends on building density (higher the building density, lower the density of points). To avoid this phenomenon and have the same density of points per free ground surface, we use an H2GIS function to distribute randomly points within free surfaces (ST_GeneratePoints). This density of points is set by default to 0.008, based on the median of [Bernard et al. (2018)](https://dx.doi.org/10.3390/cli6030060) dataset.
+
+**References**:
+
+- Stewart, Ian D., and Tim R. Oke. "[Local climate zones for urban temperature studies.](https://journals.ametsoc.org/doi/full/10.1175/BAMS-D-11-00019.1)" Bulletin of the American Meteorological Society 93, no. 12 (2012): 1879-1900.
+- Jérémy Bernard, Erwan Bocher, Gwendall Petit, Sylvain Palominos. [Sky View Factor Calculation in Urban Context: Computational Performance and Accuracy Analysis of Two Open and Free GIS Tools.](https://www.mdpi.com/2225-1154/6/3/60) Climate, MDPI, 2018, Urban Overheating - Progress on Mitigation Science and Engineering Applications, 6 (3), pp.60.
 
 
 
-Remains the following to describe:
-"ASPECT_RATIO", "SVF", "HEIGHT_OF_ROUGHNESS_ELEMENTS", "TERRAIN_ROUGHNESS_CLASS", "UTRF_AREA_FRACTION", "UTRF_FLOOR_AREA_FRACTION", "LCZ_PRIMARY"
+### `EFFECTIVE_TERRAIN_ROUGHNESS_LENGTH`
+
+**Corresponding name in the table**: `EFFECTIVE_TERRAIN_ROUGHNESS_LENGTH`
+
+**Description**: Effective terrain roughness length (z0).
+
+**Method**:  The method for z0 calculation is based on the Hanna and Britter (2010) procedure (see equation (17) and examples of calculation p. 156 in the corresponding reference). The `cell_frontal_area_index_distribution_Hx_y_Dw_z` is used to calculate the mean projected facade density (considering all directions) and `z0` is then obtained multiplying the resulting value by the `cell_geometric_mean_height`.
+
+**Warning**: With the current method, if a building facade follows the line separating two grid cells, it will be counted for both grid cells (even though this situation is probably almost impossible with a regular rectangular grid).
+
+**References**:
+
+- Stewart, Ian D., and Tim R. Oke. "[Local climate zones for urban temperature studies.](https://journals.ametsoc.org/doi/full/10.1175/BAMS-D-11-00019.1)" Bulletin of the American Meteorological Society 93, no. 12 (2012): 1879-1900.
+- Hanna, Steven R., and Rex E. Britter. [Wind flow and vapor cloud dispersion at industrial and urban sites](https://www.wiley.com/en-fr/Wind+Flow+and+Vapor+Cloud+Dispersion+at+Industrial+and+Urban+Sites-p-9780816908639). Vol. 7. John Wiley & Sons, 2010.
+
+
+
+### `EFFECTIVE_TERRAIN_ROUGHNESS_CLASS`
+
+**Corresponding name in the table**: `EFFECTIVE_TERRAIN_ROUGHNESS_CLASS`
+
+**Description**: Effective terrain class from the effective terrain roughness length (z0). The classes are defined according to the Davenport lookup Table (cf Table 5 in Stewart and Oke, 2012)
+
+**Method**: The Davenport definition defines a class for a unique z0 value (instead of a range). Then there is no definition of the z0 range corresponding to a certain class. We have arbitrarily defined the boundary between two classes as the arithmetic average between the z0 values of each class.
+
+**Warning**: The choice for the interval boundaries has been made arbitrarily. A definition of the interval based on a log profile of class = f(z0) could lead to different results (especially for classes 3, 4 and 5).
+
+**References**:
+
+- Stewart, Ian D., and Tim R. Oke. "[Local climate zones for urban temperature studies.](https://journals.ametsoc.org/doi/full/10.1175/BAMS-D-11-00019.1)" Bulletin of the American Meteorological Society 93, no. 12 (2012): 1879-1900.
+
+
+
+### `UTRF_AREA_FRACTION`
+
+Several indicators result from this choice. They are identical as the ones described in the [UTRF output table](https://github.com/orbisgis/geoclimate/wiki/UTRF-classification#utrf-at-rsu-scale-based-on-building-area).
+
+
+
+### `UTRF_FLOOR_AREA_FRACTION`
+
+Several indicators result from this choice. They are identical as the ones described in the [UTRF output table](https://github.com/orbisgis/geoclimate/wiki/UTRF-classification#utrf-at-rsu-scale-based-on-building-floor-area).
+
+
+
+### `LCZ_PRIMARY`
+
+Several indicators result from this choice. The LCZ are [calculated at the RSU scale](https://github.com/orbisgis/geoclimate/wiki/LCZ-classification) and then aggregated to the most represented LCZ at grid cell scale. The LCZ fraction corresponding to each type is also an output, as well as the uniqueness. The resulting indicator is the following:
+
+**Corresponding name in the table**: `LCZ_UNIQUENESS_VALUE`
+
+**Description**: Indicates how unique is the LCZ type attributed to a given grid cell
+
+**Range of values**: [0, 1] - the higher the value, the more unique is the LCZ type
+
+**Method**: ` | Area_First_LCZ - Area_Second_LCZ | / (Area_Second_LCZ + Area_First_LCZ) `
