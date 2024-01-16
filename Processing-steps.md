@@ -4,7 +4,7 @@ To compute the whole indicators and classifications, GeoClimate uses the concept
 
 The Workflow is organized in 3 steps (Figure 1). Note that each step or each process within a step can be run individually (cf. [section Coding implementation](https://github.com/orbisgis/geoclimate/wiki/Coding-implementation)). Note also that you can use the workflow even though you do not provide all input data. Partitioning and indicators calculations will be limited to the supplied data.
 
-**1. Building new spatial units**
+**1. New spatial units creation**
 
 The first step of the GeoClimate chain concerns the construction of two new spatial units (block and RSU).
 * a block is defined as an aggregation of buildings that are in contact,
