@@ -109,4 +109,4 @@ If everything runs well, you will obtain a message : `The BDTOPO_V2.2 workflow h
 
 The results of your calculations are located in you `C:\temp` folder.
 
-![Results BDTopo](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/results_bdtopov2_windows.png)
+![Results BDTopo](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/results_osm.png)
