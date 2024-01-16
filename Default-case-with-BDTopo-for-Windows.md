@@ -99,7 +99,7 @@ Then, you can run this command line which presents you the main options of Geocl
 
 `java -jar Geoclimate.jar -h`
 
-![Geoclimate CLI](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_cli_windows.png)
+![Geoclimate CLI](https://raw.githubusercontent.com/orbisgis/geoclimate/master/docs/resources/images/geoclimate_cli.png)
 
 In order to perform your first calculations with the configuration file above, use
 
