@@ -14,7 +14,7 @@
   * [[Water layer]]
   * [[Impervious layer]]
   * [[Urban areas layer]]
-  * [[Sea/land areas layer]]
+  * [Sea/land areas layer](https://github.com/orbisgis/geoclimate/wiki/Sea-land-areas-layer)
 
 * [[Output data]]
   * [[Building indicators]]
