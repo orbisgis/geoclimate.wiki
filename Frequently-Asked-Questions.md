@@ -106,3 +106,5 @@ Install the Github Wikito Converter avaible at https://github.com/yakivmospan/gi
 # Convert the geoclimate.wiki folder
  gwtc -t "GeoClimate 1.0.0 documentation" --pdf-page-count --footer "GeoClimate - documentation 2020 - 2024 - Creative Commons Attribution-ShareAlike 4.0 International. " -f pdf ./geoclimate.wiki/ -n GeoClimate_1.0.0_documentation
 ```
+
+Combine the resulting pdf with the [pdf first page](https://github.com/orbisgis/geoclimate/blob/master/docs/resources/other/geoclimate_first_page.pdf) (first updating versions and dates).
