@@ -11,8 +11,6 @@
 
 
 ## Past contributors
-
-The following persons have contributed in the past:
 |      Person       |  Main affiliation   |
 | :-------------: | :-----: |
 |    Gwendall Petit     | Lab-STICC, CNRS, France |
