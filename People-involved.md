@@ -1,6 +1,6 @@
-The following persons and institutions are currently contributors of GeoClimate:
+## Current contributors
 
-|      Person       |  Institution   |
+|      Person       |  Main affiliation   |
 | :-------------: | :-----: |
 |    Erwan Bocher     | Lab-STICC, CNRS, France |
 |    Jérémy Bernard     | Lab-STICC, CNRS, France |
@@ -10,9 +10,10 @@ The following persons and institutions are currently contributors of GeoClimate:
 |    Emmanuelle Kerjouan     | Lab-STICC, CNRS, France |
 
 
+## Past contributors
 
-The following persons and institutions have contributed in the past:
-|      Person       |  Institution   |
+The following persons have contributed in the past:
+|      Person       |  Main affiliation   |
 | :-------------: | :-----: |
 |    Gwendall Petit     | Lab-STICC, CNRS, France |
 |    Sylvain Palominos     | Lab-STICC, CNRS, France |
