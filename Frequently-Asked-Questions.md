@@ -91,3 +91,18 @@ java  -jar geoclimate.jar -f myconfigFile.json -l off
 Note that the log level info, debug, trace, off is applied for all loggers loaded by GeoClimate including third party libraries.
 
 The default log level is set to info.
+
+
+### How to compile the GeoClimate wiki documentation in PDF ?
+
+Install the Github Wikito Converter avaible at https://github.com/yakivmospan/github-wikito-converter
+
+```
+# Clone the wiki documentation
+ git clone https://github.com/geoclimate/geoclimate.wiki.git
+```
+
+```
+# Convert the geoclimate.wiki folder
+ gwtc -t "GeoClimate 1.0.0 documentation" --pdf-page-count --footer "GeoClimate - documentation 2020 - 2024 - Creative Commons Attribution-ShareAlike 4.0 International. " -f pdf ./geoclimate.wiki/ -n GeoClimate_1.0.0_documentation
+```
