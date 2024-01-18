@@ -1,5 +1,5 @@
 
-All GeoClimate versions are archived on [a Zenodo repository](https://zenodo.org/records/6372337).
+All GeoClimate versions are archived on [a Zenodo repository](https://zenodo.org/records/10528364).
 
  
 
