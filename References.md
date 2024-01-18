@@ -1,3 +1,8 @@
+
+All GeoClimate versions are archived on [a Zenodo repository](https://zenodo.org/records/6372337).
+
+ 
+
 **General presentation of the GeoClimate tool:**
 
 > Bocher, Erwan and Bernard, Jérémy and Le Saux Wiederhold, Elisabeth and Leconte, François and Petit, Gwendall and Palominos, Sylvain and Noûs, Camille. "GeoClimate : a Geospatial processing toolbox for environmental and climate studies". Journal of Open Source Software [https://joss.theoj.org/papers/10.21105/joss.03541](https://joss.theoj.org/papers/10.21105/joss.03541)
