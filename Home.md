@@ -36,6 +36,7 @@ The GeoClimate library has been originally developed within the following resear
 * Chaire GeoTERA (2020), funded by [SNCF Réseau](https://www.sncf-reseau.com) on behalf of the foundation Université Bretagne Sud (https://www.univ-ubs.fr)
 * [DEODE](https://www.ecmwf.int/en/about/what-we-do/environmental-services-and-future-vision/destination-earth) (2022-2024), funded by the [ECMWF](https://www.ecmwf.int/)
 
+GeoClimate is also supported by [GEOMANUM FUNDATION](https://geomanum.org/fr) (2022-2024).
 
 ```
 
