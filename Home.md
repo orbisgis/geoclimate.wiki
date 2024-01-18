@@ -34,6 +34,7 @@ The GeoClimate library has been originally developed within the following resear
 * PAENDORA2 (Pour la gestion du confort estival : Données, Outils et Recherche-Action) (2022 -2025), funded by [ADEME](https://www.ademe.fr/)
 * [CENSE](https://anr.fr/Projet-ANR-16-CE22-0012) (2017 -2021), funded by [ANR](https://anr.fr)
 * Chaire GeoTERA (2020), funded by [SNCF Réseau](https://www.sncf-reseau.com) on behalf of the foundation Université Bretagne Sud (https://www.univ-ubs.fr)
+* [DEODE](https://www.ecmwf.int/en/about/what-we-do/environmental-services-and-future-vision/destination-earth) (2022-2024), funded by the ECMWF
 
 
 ```
