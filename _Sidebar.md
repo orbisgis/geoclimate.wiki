@@ -51,5 +51,3 @@
 ## [[Coding implementation]]
 
 ## [[References]]
-
-## [[Policies]]
