@@ -77,7 +77,7 @@ The configuration file is structured in four main parts.
 
 * "description" is a character string that describes your process. You can name your process here.
 
-* "input" specifies the input data you will use. In this example, we specify "folder" for BDTopo 2.2 version, where the BD Topo 2.2 files are located on the computer ("/home/mydirectory/Geoclimate/BD_TOPO_v2/") and which communes (insee codes) should be run. If you want all communes of your data to be run, remove "id_zones":["12174"].
+* "input" specifies the input data you will use. In this example, we specify "folder" for BDTopo 2.2 version, where the BD Topo 2.2 files are located on the computer ("/home/mydirectory/Geoclimate/BD_TOPO_v2/") and which "locations" (communes using insee codes) should be run. If you want many communes of your data to be run, simply list their insee code:["12174", "12175", etc.].
 
 * "output" specifies the format you expect for your output (here "folder") and where you want to create your output files (here in C:\\temp).
 
