@@ -72,11 +72,19 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 
 
+### `AVG_HEIGHT_ROOF`
+
+**Description**: Mean building’s roof height within the RSU
+
+**Method**: `SUM(Bu_Roof_Height) / Nb_Building`
+
+
+
 ### `AVG_HEIGHT_ROOF_AREA_WEIGHTED`
 
 **Description**: Mean building’s roof height within the RSU (the building heights being weighted by the building areas)
 
-**Method**: `SUM(Bu_Wall_Height * Bu_Area) / SUM(Bu_Area)`
+**Method**: `SUM(Bu_Roof_Height * Bu_Area) / SUM(Bu_Area)`
 
 
 
@@ -448,6 +456,24 @@ Using a grid of regular points, the density of points used for the calculation a
 [back to top](#the-rsu_indicators-table)
 
 
+### `ROOF_FRACTION_DISTRIBUTION_HX_Y`
+
+**Description**: Distribution of (only) horizontal roof area fraction for each layer of the urban canopy (the height being from `x` to `y`).
+
+**Method**: Divide the area of roofs being within `x` and `y` meters from ground level by the RSU area. If the height roof and height wall differ for a given building, take the average value of the building height. Note that this process first cut the buildings according to RSU in order to calculate the exact distribution within a RSU per vertical layer.
+
+
+
+
+### `STD_HEIGHT_ROOF`
+
+**Description**: Variability of the building’s roof height within the RSU
+
+**Method**: By default, the indicator of variability is the Standard Deviation (STD) defined as :
+
+→ `SUM((Bu_Roof_Height - AVG_HEIGHT_ROOF)^2)) / NB_Building`
+
+
 
 ### `STD_HEIGHT_ROOF_AREA_WEIGHTED`
 
@@ -455,7 +481,7 @@ Using a grid of regular points, the density of points used for the calculation a
 
 **Method**: By default, the indicator of variability is the Standard Deviation (STD) defined as :
 
-→ `SUM(Bu_Area*(Bu_Wall_Height - AVG_HEIGHT_ROOF_AREA_WEIGHTED)^2)) / SUM (Bu_Area)`
+→ `SUM(Bu_Area*(Bu_Roof_Height - AVG_HEIGHT_ROOF_AREA_WEIGHTED)^2)) / SUM (Bu_Area)`
 
 
 
