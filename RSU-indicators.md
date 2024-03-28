@@ -12,9 +12,53 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 ### `AREA_FRACTION_x`
 
-**Description**: Footprint fraction within the RSU of [type x building](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values).
+**Description**: Footprint fraction within the RSU of _type x_ building. There are too many [building types](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values) to have a fraction of each one, thus several building types are gathered within a broader _type x_. In the following, the key is the _type x_ and the list of values are the building types described [here](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values):
+* "individual_housing": _["house", "detached", "bungalow", "farm", "villa", "terrace"]_,
+* "collective_housing": _[ "apartments","barracks","abbey", "dormitory",_
+                   _"sheltered_housing", "workers_dormitory",_
+                   _"condominium"]_,
+* "other_residential": _["residential"]_,
+* "commercial"    : _["commercial","internet_cafe","money_transfer","pharmacy",_
+              _"post_office","cinema","arts_centre", "brothel", "casino",_
+              _"sustenance","hotel","restaurant","bar","cafe","fast_food",_
+              _"ice_cream","pub","aquarium"]_,
+* "tertiary"   : _[ "government", "townhall", "retail","gambling","music_venue", "nightclub",_
+            _"shop","store","supermarket","office","terminal","airport_terminal","bank",_
+            _"bureau_de_change","boat_rental","car_rental","research_institute",_
+            _"community_centre", "conference_centre","events_venue",_
+            _"exhibition_centre","social_centre","studio","theatre",_
+            _"library","healthcare","entertainment_arts_culture",_
+            _"hospital", "information"]_,
+* "education"   : _[  "education","swimming-pool", "fitness_centre","sports_centre",_
+              _"college","kindergarten","school","university","museum","gallery"]_,
+* "light_industrial"   : _["industrial", "factory", "warehouse", "port"]_,
+* "heavy_industrial"   : _["refinery"]_,
+* "non_heated"   : _[ "silo", "barn", "cowshed","ruins","church","chapel","military",_
+              _"castle","monument","fortress","synagogue","mosquee","musalla",_
+              _"shrine","cathedral", "agricultural", "farm_auxiliary","digester",_
+              _"horse_riding","stadium","track","pitch", "ice_rink","sports_hall",_
+              _"ammunition","bunker","casemate","shelter","religious","place_of_worship",_
+              _"wayside_shrine","station","stable","sty","greenhouse","kiosk","marketplace",_
+              _"marker","warehouse","planetarium","fire_station","water_tower","grandstand",_
+              _"transportation","toll_booth"]_
 
 **Method**:  `SUM(Bu_AREA of type X) / RSU_Area`
+
+
+
+### `AREA_FRACTION_x_LCZ`
+
+**Description**: Footprint fraction within the RSU of _type x_ building useful for determining LCZ types. There are too many [building types](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values) to have a fraction of each one, thus several building types are gathered within a broader _type x_. In the following, the key is the _type x_ and the list of values are the building types described [here](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values):
+* "light_industry_lcz": _["industrial", "factory", "warehouse", "port"]_,
+* "commercial_lcz": _["commercial", "shop", "retail", "port",_
+              _"exhibition_centre", "cinema"]_,
+* "heavy_industry_lcz": _["refinery"]_,
+* "residential_lcz"   : _["house", "detached", "bungalow", "farm", "apartments", "barracks",_
+                _"abbey", "condominium", "villa", "dormitory", "sheltered_housing",_
+               _"workers_dormitory", "terrace", "residential"]_
+
+**Method**:  `SUM(Bu_AREA of type X) / RSU_Area`
+
 
 
 
@@ -165,7 +209,71 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 
 ### `FLOOR_AREA_FRACTION_X`
 
-**Description**: Floor area fraction within the RSU of [type X building](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values).
+**Description**: Footprint fraction within the RSU of _type x_ building. There are too many [building types](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values) to have a fraction of each one, thus several building types are gathered within a broader _type x_. In the following, the key is the _type x_ and the list of values are the building types described [here](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values):
+* "individual_housing": _["house", "detached", "bungalow", "farm", "villa", "terrace"]_,
+* "collective_housing": _[ "apartments","barracks","abbey", "dormitory",_
+                   _"sheltered_housing", "workers_dormitory",_
+                   _"condominium"]_,
+* "other_residential": _["residential"]_,
+* "commercial"    : _["commercial","internet_cafe","money_transfer","pharmacy",_
+              _"post_office","cinema","arts_centre", "brothel", "casino",_
+              _"sustenance","hotel","restaurant","bar","cafe","fast_food",_
+              _"ice_cream","pub","aquarium"]_,
+* "tertiary"   : _[ "government", "townhall", "retail","gambling","music_venue", "nightclub",_
+            _"shop","store","supermarket","office","terminal","airport_terminal","bank",_
+            _"bureau_de_change","boat_rental","car_rental","research_institute",_
+            _"community_centre", "conference_centre","events_venue",_
+            _"exhibition_centre","social_centre","studio","theatre",_
+            _"library","healthcare","entertainment_arts_culture",_
+            _"hospital", "information"]_,
+* "education"   : _[  "education","swimming-pool", "fitness_centre","sports_centre",_
+              _"college","kindergarten","school","university","museum","gallery"]_,
+* "light_industrial"   : _["industrial", "factory", "warehouse", "port"]_,
+* "heavy_industrial"   : _["refinery"]_,
+* "non_heated"   : _[ "silo", "barn", "cowshed","ruins","church","chapel","military",_
+              _"castle","monument","fortress","synagogue","mosquee","musalla",_
+              _"shrine","cathedral", "agricultural", "farm_auxiliary","digester",_
+              _"horse_riding","stadium","track","pitch", "ice_rink","sports_hall",_
+              _"ammunition","bunker","casemate","shelter","religious","place_of_worship",_
+              _"wayside_shrine","station","stable","sty","greenhouse","kiosk","marketplace",_
+              _"marker","warehouse","planetarium","fire_station","water_tower","grandstand",_
+              _"transportation","toll_booth"]_
+
+**Method**:  `SUM(Bu_FLOOR_AREA of type X) / RSU_Area`
+
+
+
+### `FLOOR_AREA_FRACTION_X_LCZ`
+
+**Description**: Footprint fraction within the RSU of _type x_ building useful for LCZ determining. There are too many [building types](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values) to have a fraction of each one, thus several building types are gathered within a broader _type x_. In the following, the key is the _type x_ and the list of values are the building types described [here](https://github.com/orbisgis/geoclimate/wiki/Building-layer#type-and-main_use-column-values):
+* "individual_housing": _["house", "detached", "bungalow", "farm", "villa", "terrace"]_,
+* "collective_housing": _[ "apartments","barracks","abbey", "dormitory",_
+                   _"sheltered_housing", "workers_dormitory",_
+                   _"condominium"]_,
+* "other_residential": _["residential"]_,
+* "commercial"    : _["commercial","internet_cafe","money_transfer","pharmacy",_
+              _"post_office","cinema","arts_centre", "brothel", "casino",_
+              _"sustenance","hotel","restaurant","bar","cafe","fast_food",_
+              _"ice_cream","pub","aquarium"]_,
+* "tertiary"   : _[ "government", "townhall", "retail","gambling","music_venue", "nightclub",_
+            _"shop","store","supermarket","office","terminal","airport_terminal","bank",_
+            _"bureau_de_change","boat_rental","car_rental","research_institute",_
+            _"community_centre", "conference_centre","events_venue",_
+            _"exhibition_centre","social_centre","studio","theatre",_
+            _"library","healthcare","entertainment_arts_culture",_
+            _"hospital", "information"]_,
+* "education"   : _[  "education","swimming-pool", "fitness_centre","sports_centre",_
+              _"college","kindergarten","school","university","museum","gallery"]_,
+* "light_industrial"   : _["industrial", "factory", "warehouse", "port"]_,
+* "heavy_industrial"   : _["refinery"]_,
+* "non_heated"   : _[ "silo", "barn", "cowshed","ruins","church","chapel","military",_
+              _"castle","monument","fortress","synagogue","mosquee","musalla",_
+              _"shrine","cathedral", "agricultural", "farm_auxiliary","digester",_
+              _"horse_riding","stadium","track","pitch", "ice_rink","sports_hall",_
+              _"ammunition","bunker","casemate","shelter","religious","place_of_worship",_
+              _"wayside_shrine","station","stable","sty","greenhouse","kiosk","marketplace",_
+              _"marker","warehouse","planetarium","fire_station","water_tower","grandstand",_
+              _"transportation","toll_booth"]_
 
 **Method**:  `SUM(Bu_FLOOR_AREA of type X) / RSU_Area`
 
