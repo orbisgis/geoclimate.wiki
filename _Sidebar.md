@@ -27,6 +27,7 @@
   * [[Road indicators]]
   * [[Ground acoustic]]
   * [[Grid indicators]]
+  * [[Sprawl areas]]
 
 ## [[Tutorials for Linux]]
 * [Default case with OSM](https://github.com/orbisgis/geoclimate/wiki/Default-case-with-OSM-for-Linux)
