@@ -17,7 +17,7 @@ The table `rsu_indicators` contains the RSU identifier (id_rsu) and a certain nu
 * "collective_housing": _[ "apartments","barracks","abbey", "dormitory",_
                    _"sheltered_housing", "workers_dormitory",_
                    _"condominium"]_,
-* "other_residential": _["residential"]_,
+* "undefined_residential": _["residential"]_,
 * "commercial"    : _["commercial","internet_cafe","money_transfer","pharmacy",_
               _"post_office","cinema","arts_centre", "brothel", "casino",_
               _"sustenance","hotel","restaurant","bar","cafe","fast_food",_
