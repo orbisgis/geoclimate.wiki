@@ -5,7 +5,7 @@ Set in your pom the following information
 ```xml
 <dependencies>
 <dependency>
-  <groupId>org.orbisgis.orbisprocess</groupId>
+  <groupId>org.orbisgis.geoclimate</groupId>
   <artifactId>geoclimate</artifactId>
   <version>1.0.0</version>
 </dependency
