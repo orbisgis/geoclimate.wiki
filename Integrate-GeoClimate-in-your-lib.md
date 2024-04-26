@@ -7,7 +7,7 @@ Set in your pom the following information
 <dependency>
   <groupId>org.orbisgis.orbisprocess</groupId>
   <artifactId>geoclimate</artifactId>
-  <version>0.0.2-SNAPSHOTT</version>
+  <version>1.0.0</version>
 </dependency
 </dependencies>
 
