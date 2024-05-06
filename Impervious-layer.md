@@ -29,3 +29,4 @@ List of all possible values for `type` column.
 | sport | Area dedicated to sport infrastructures | 
 | cemetery | Area dedicated to cemetery |  
 | religious | Area dedicated to religious buildings |  
+| power | Area dedicated to power generation and distribution | 
