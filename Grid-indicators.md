@@ -1,4 +1,4 @@
-The table grid_indicators contains the grid cell identifier (id_grid) and a certain number of indicators described below. When calculating grid indicators, you can calculate only a subset of these indicators. The whole list is the following: ["BUILDING_FRACTION", "BUILDING_HEIGHT", "BUILDING_POP", "BUILDING_TYPE_FRACTION", "WATER_FRACTION", "VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION", "FREE_EXTERNAL_FACADE_DENSITY", "BUILDING_HEIGHT_WEIGHTED", "BUILDING_SURFACE_DENSITY", "SEA_LAND_FRACTION", "ASPECT_RATIO", "SVF",                               "HEIGHT_OF_ROUGHNESS_ELEMENTS", "TERRAIN_ROUGHNESS_CLASS", "UTRF_AREA_FRACTION", "UTRF_FLOOR_AREA_FRACTION", "LCZ_PRIMARY"].
+The table grid_indicators contains the grid cell identifier (id_grid) and a certain number of indicators described below. When calculating grid indicators, you can calculate only a subset of these indicators. The whole list is the following: ["BUILDING_FRACTION", "BUILDING_HEIGHT", "BUILDING_POP", "BUILDING_TYPE_FRACTION", "WATER_FRACTION", "VEGETATION_FRACTION", "ROAD_FRACTION", "IMPERVIOUS_FRACTION", "FREE_EXTERNAL_FACADE_DENSITY", "BUILDING_HEIGHT_WEIGHTED", "BUILDING_SURFACE_DENSITY", "SEA_LAND_FRACTION", "ASPECT_RATIO", "SVF",                               "HEIGHT_OF_ROUGHNESS_ELEMENTS", "TERRAIN_ROUGHNESS_CLASS", "UTRF_AREA_FRACTION", "UTRF_FLOOR_AREA_FRACTION", "LCZ_PRIMARY", "SPRAWL_AREAS", "SPRAWL_DISTANCES", "SPRAWL_COOL_DISTANCE"].
 
 
 ### `BUILDING_FRACTION`
@@ -217,3 +217,45 @@ Several indicators result from this choice. The LCZ are [calculated at the RSU s
 **Range of values**: [0, 1] - the higher the value, the more unique is the LCZ type
 
 **Method**: ` | Area_First_LCZ - Area_Second_LCZ | / (Area_Second_LCZ + Area_First_LCZ) `
+
+
+
+### `SPRAWL_AREAS`
+
+This does not lead to the calculation of a given indicator but to the creation of a new output file called (urban) [sprawl_areas](https://github.com/orbisgis/geoclimate/wiki/Sprawl-areas). It computes the urban sprawl areas layer from the grid cell geometries, each containing the fraction area of each LCZ type. A sprawl geometry is the union of grid cells having a majority of urban LCZs types (LCZ1 to LCZ10 plus impervious or bare rock soil type - LCZE or LCZ105). Note that for being a an sprawl area, at least two urban grid cells should be adjacent.
+
+
+
+### `SPRAWL_DISTANCES`
+Two columns are created when this key word is in the list of indicators:
+First indicator:
+**Corresponding name in the table**: `SPRAWL_INDIST`
+
+**Description**: Compute the distance of each grid cell located inside the urban sprawl to the urban sprawl boundaries.
+
+**Range of values**: [0, +inf]
+
+**Method**: `distance from cell centroid to sprawl boundaries`
+
+Second indicator:
+**Corresponding name in the table**: `SPRAWL_OUTDIST`
+
+**Description**: Compute the distance of each grid cell located outside the urban sprawl to the urban sprawl boundaries.
+
+**Range of values**: [0, +inf]
+
+**Method**: `distance from cell centroid to sprawl boundaries`
+
+
+
+### `SPRAWL_COOL_DISTANCE`
+
+The method to determine a cool area is quite similar as the one used for determining urban areas. A cool geometry is the union of grid cells having a majority of non-urban LCZs types (LCZA - LCZ 101 - to LCZG - LCZ 107 - except impervious or bare rock soil type - LCZE or LCZ105). Note that for being a cool area, at least two cool grid cells should be adjacent and they should be located within a sprawl area.
+
+**Corresponding name in the table**: `SPRAWL_COOL_INDIST`
+
+**Description**: Compute the distance of each grid cell located inside the urban sprawl to a cool area.
+
+**Range of values**: [0, +inf]
+
+**Method**: `distance from cell centroid to cool area boundaries`
