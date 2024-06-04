@@ -222,7 +222,9 @@ Several indicators result from this choice. The LCZ are [calculated at the RSU s
 
 ### `SPRAWL_AREAS`
 
-This does not lead to the calculation of a given indicator but to the creation of a new output file called (urban) [sprawl_areas](https://github.com/orbisgis/geoclimate/wiki/Sprawl-areas). It computes the urban sprawl areas layer from the grid cell geometries, each containing the fraction area of each LCZ type. A sprawl geometry is the union of grid cells having a majority of urban LCZs types (LCZ1 to LCZ10 plus impervious or bare rock soil type - LCZE or LCZ105). Note that for being a an sprawl area, at least two urban grid cells should be adjacent.
+This does not lead to the calculation of a given indicator but to the creation of a new output file called (urban) [sprawl_areas](https://github.com/orbisgis/geoclimate/wiki/Sprawl-areas). It computes the urban sprawl areas layer from the grid cell geometries, each containing the fraction area of each LCZ type. A sprawl geometry is the union of grid cells having a majority of urban LCZs types (LCZ1 to LCZ10 plus impervious or bare rock soil type - LCZE or LCZ105). Note that:
+- for being a sprawl area, at least two urban grid cells should be adjacent,
+- any non urban grid cell located within a sprawl area will be considered within the sprawl area
 
 
 
@@ -250,7 +252,9 @@ Second indicator:
 
 ### `SPRAWL_COOL_DISTANCE`
 
-The method to determine a cool area is quite similar as the one used for determining urban areas. A cool geometry is the union of grid cells having a majority of non-urban LCZs types (LCZA - LCZ 101 - to LCZG - LCZ 107 - except impervious or bare rock soil type - LCZE or LCZ105). Note that for being a cool area, at least two cool grid cells should be adjacent and they should be located within a sprawl area.
+The method to determine a cool area is quite similar as the one used for determining urban areas. A cool geometry is the union of grid cells having a majority of non-urban LCZs types (LCZA - LCZ 101 - to LCZG - LCZ 107 - except impervious or bare rock soil type - LCZE or LCZ105). Note that for being a cool area:
+- there should be at least 300 m of adjacent cool grid cells in all directions
+- the cool grid cells should be located within a sprawl area
 
 **Corresponding name in the table**: `SPRAWL_COOL_INDIST`
 
