@@ -24,6 +24,15 @@ You are welcome:
 * to contribute to GeoClimate please visit the code source repository : https://github.com/orbisgis/geoclimate
 * to contact members of the team, use the email info@orbisgis.org or let an issue : https://github.com/orbisgis/geoclimate/issues
 
+### Contributing
+
+For legal reasons, contributors are asked to provide a contributor license agreement (CLA).
+
+The message need to include the following statement:
+
+"I wrote the code, it's mine, and I'm contributing it to H2GIS for distribution licensed under the [LGPL 3.0](http://www.gnu.org/copyleft/lgpl.html)."
+
+If you want to contribute send a PR on GitHub and refer the CLA in your message.
 
 ### Fundings
 
