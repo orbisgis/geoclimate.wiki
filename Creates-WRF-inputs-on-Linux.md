@@ -44,7 +44,7 @@ The configuration file below is the config file you may use to calculate WRF inp
                            "IMPERVIOUS_FRACTION",
                            "FREE_EXTERNAL_FACADE_DENSITY",
                            "BUILDING_SURFACE_DENSITY",
-                           "BUILDING_HEIGHT_DIST",
+                           "BUILDING_HEIGHT_DISTRIBUTION",
                            "FRONTAL_AREA_INDEX",
                            "SEA_LAND_FRACTION"]
          }
@@ -94,7 +94,7 @@ The configuration file below is the config file you may use to calculate WRF inp
                            "IMPERVIOUS_FRACTION",
                            "FREE_EXTERNAL_FACADE_DENSITY",
                            "BUILDING_SURFACE_DENSITY",
-                           "BUILDING_HEIGHT_DIST",
+                           "BUILDING_HEIGHT_DISTRIBUTION",
                            "FRONTAL_AREA_INDEX",
                            "SEA_LAND_FRACTION"]
          }
