@@ -141,7 +141,7 @@ The second:
 
 **Method**: A simple approach based on the street canyons assumption is used for the calculation. The sum of facade area within a given grid cell area is divided by the area of free surfaces of the given grid cell (not covered by buildings).
 
-→ `Cell_free_external_facade_density / (1 - Cell_building_fraction)`
+→ `0.5 * Cell_free_external_facade_density / (1 - Cell_building_fraction)`
 
 
 ### `GROUND_SKY_VIEW_FACTOR`
@@ -276,3 +276,16 @@ The method to determine a cool area is quite similar as the one used for determi
 **Range of values**: [0, 1]
 
 **Method**: SUM(Bu_Area_Hx_y) / SUM(Bu_Area)
+
+
+
+
+### `STREET_WIDTH`
+
+**Corresponding name in the table**: `STREET_WIDTH`
+
+**Description**: average street width needed by models such as TARGET
+
+**Method**: A simple approach based on the street canyons assumption is used for the calculation. The area weighted mean building height is divided by the aspect ratio (defined as the sum of facade area within a given RSU area divided by the area of free surfaces of the given RSU (not covered by buildings).
+
+→ `Cell_avg_height_roof_area_weighted / Cell_aspect_ratio`
