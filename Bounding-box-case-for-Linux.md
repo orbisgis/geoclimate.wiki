@@ -45,7 +45,7 @@ The configuration file below uses this bounding box method with OSM.
                                "SEA_LAND_FRACTION", "ASPECT_RATIO", "SVF",
                                "HEIGHT_OF_ROUGHNESS_ELEMENTS", "TERRAIN_ROUGHNESS_CLASS",
                                "UTRF_AREA_FRACTION", "UTRF_FLOOR_AREA_FRACTION",
-                               "LCZ_PRIMARY"]
+                               "LCZ_PRIMARY", "BUILDING_HEIGHT_DISTRIBUTION", "STREET_WIDTH"]
          }
     }
 }
