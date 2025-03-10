@@ -5,9 +5,9 @@ To compute the ground_acoustic table the following parameters must be set to the
 
 
 ```
-"parameters":[
-            "noise_indicators":["ground_acoustic":true]
-             ]
+"parameters": {
+ "noise_indicators": { "ground_acoustic" : true }
+}
 ```
 
 Below is the schema of the ground_acoustic table.
